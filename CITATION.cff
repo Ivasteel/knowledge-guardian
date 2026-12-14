@@ -1,26 +1,30 @@
 cff-version: 1.2.0
 message: "If you use this research prototype or its synthetic data, please cite it as below."
-title: "Knowledge Guardian: research prototype of an AI-supported operational knowledge management mechanism"
+title: "Knowledge Guardian: research prototype for AI-supported management of operational knowledge"
 type: software
 authors:
   - family-names: "Ivchyk"
     given-names: "Vasyl"
+    orcid: "https://orcid.org/0009-0005-2997-8488"
     affiliation: "National Technical University \"Kharkiv Polytechnic Institute\""
 version: "1.0.0-research"
+date-released: "2026-12-14"
 repository-code: "https://github.com/Ivasteel/knowledge-guardian"
+url: "https://github.com/Ivasteel/knowledge-guardian"
 abstract: >-
-  Functioning research prototype developed in connection with a PhD dissertation in Management
-  (specialty 073, NTU "Kharkiv Polytechnic Institute"). It implements an organisational and managerial
-  mechanism of operational knowledge management: capture of employees' experience in text, voice or video,
-  AI-prepared drafts that stay hidden until a designated reviewer approves them, versioned and access-controlled
-  knowledge, an assistant restricted to approved records, and improvement recommendations decided only by a
-  manager. Local models only; synthetic data; controlled experiments without human participants.
-  Not a production system.
+  Research prototype developed for a PhD dissertation in Management (specialty 073, National Technical
+  University "Kharkiv Polytechnic Institute") on business transformation management based on artificial
+  intelligence. It implements an organisational and managerial mechanism of operational knowledge management
+  in small and medium-sized enterprises: capture of employees' experience in text, voice or video; drafts
+  prepared by local AI models that stay hidden until a designated reviewer approves them; versioned,
+  access-controlled knowledge; an assistant restricted to approved records; and improvement proposals decided
+  only by a manager. The repository contains synthetic data sets, controlled experiments without human
+  participants and their frozen results. It is not a production system.
 keywords:
   - knowledge management
   - operational knowledge
   - business transformation
   - artificial intelligence
   - small and medium-sized enterprises
+  - management research
   - research prototype
-  - management

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t">
+  <title id="t">Knowledge Guardian</title>
+  <path d="M32 4 L54 11.5 V29.5 C54 44.5 44.6 54.6 32 60 C19.4 54.6 10 44.5 10 29.5 V11.5 Z"
+        fill="#1E293B" stroke="#CBD5E1" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20.5 31 L29 39.5 L44 22.5" fill="none" stroke="#5EB8AC" stroke-width="3.2"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="20.5" cy="31" r="4.2" fill="#1E293B" stroke="#5EB8AC" stroke-width="2.6"/>
+  <circle cx="29" cy="39.5" r="4.2" fill="#5EB8AC"/>
+  <circle cx="44" cy="22.5" r="4.2" fill="#1E293B" stroke="#5EB8AC" stroke-width="2.6"/>
+</svg>

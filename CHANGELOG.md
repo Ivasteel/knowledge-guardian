@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.0.0-research] - prepared 2026-12-14, not yet released
+## [1.0.0-research] - 2026-12-14
 
 First repository version of the Knowledge Guardian research prototype used in the dissertation
 "Business transformation management based on artificial intelligence" (specialty 073 "Management",
@@ -28,3 +28,6 @@ NTU "Kharkiv Polytechnic Institute").
 - New documentation: `README.md`, `README.uk.md`, `CITATION.cff`, `management_models/README.md`,
   `management_models/check_reproduction.py`.
 - Code logic, synthetic data and frozen results are unchanged.
+- Documentation for publication: README in English and Ukrainian with architecture diagrams, interface
+  screenshots and an evaluation summary; `docs/ARCHITECTURE.md`, `docs/EVALUATION.md`, `docs/REPRODUCIBILITY.md`;
+  logo in `docs/assets/`; author ORCID in `CITATION.cff`. No licence has been granted.

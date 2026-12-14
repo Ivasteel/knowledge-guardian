@@ -1,168 +1,282 @@
-# Knowledge Guardian: research prototype
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo-dark.svg">
+    <img src="docs/assets/logo.svg" alt="Knowledge Guardian logo" width="88">
+  </picture>
+</p>
 
-Ukrainian version: [README.uk.md](README.uk.md)
+<h1 align="center">Knowledge Guardian</h1>
 
-Knowledge Guardian is a functioning research prototype developed in connection with a PhD dissertation in
-Management (specialty 073 "Management", National Technical University "Kharkiv Polytechnic Institute",
-dissertation "Business transformation management based on artificial intelligence", in preparation).
-In the dissertation it is the implementation instrument of an organisational and managerial mechanism of
-operational knowledge management for small and medium-sized industrial enterprises. The software alone is not
-the scientific result: the mechanism (roles, rules, review, manager decisions) is.
+<p align="center">
+  A research prototype for AI-supported management of operational knowledge<br>
+  in small and medium-sized enterprises
+</p>
 
-The prototype is not a product. It is not deployed at any company and is not qualified for production use:
-there is no authentication, no user administration, no security hardening and no commercial infrastructure.
-All data in this repository are synthetic. No people took part in the experiments; reviewer and manager
-decisions in the experiments are simulated.
+<p align="center">
+  Vasyl Ivchyk · Department of Management,<br>
+  National Technical University "Kharkiv Polytechnic Institute"<br>
+  <a href="https://orcid.org/0009-0005-2997-8488">ORCID 0009-0005-2997-8488</a> · <a href="https://scholar.google.com/citations?user=eb42rKcAAAAJ">Google Scholar</a>
+</p>
 
-## Managerial purpose
+<p align="center">
+  <img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-3B4A5E">
+  <img alt="Platform: macOS on Apple Silicon" src="https://img.shields.io/badge/platform-macOS%20on%20Apple%20Silicon-3B4A5E">
+  <img alt="Status: research prototype" src="https://img.shields.io/badge/status-research%20prototype-6B7280">
+  <img alt="Data: synthetic" src="https://img.shields.io/badge/data-synthetic-6B7280">
+  <img alt="Licence: not granted" src="https://img.shields.io/badge/licence-not%20granted-6B7280">
+</p>
 
-The prototype supports three management directions of the mechanism:
+<p align="center"><b>English</b> · <a href="README.uk.md">Українська</a></p>
 
-1. **Capture and training materials.** An employee describes an operation or an unusual situation in text,
-   by voice or on video (for example, recorded with a smartphone). Local AI models turn it into a draft
-   knowledge card or into training materials (key frames, slides, video clips, a checklist).
-2. **Validation before use.** Every AI draft is marked as such and is hidden from other employees until a
-   designated reviewer checks it against a checklist and approves it. Publication without review is blocked.
-   Approved knowledge is versioned, searchable with role-based access, linked by a QR code to its current
-   version and remains available after its author leaves.
-3. **Management decision support.** The assistant answers only from approved records, with references, and
-   abstains when knowledge is insufficient (the question is recorded as a knowledge gap). Recommendations for
-   process improvement are derived from accumulated cases; only a manager can accept a recommendation and turn
-   it into an improvement measure with an owner and a deadline.
+**Contents:** [About](#about) · [Managerial directions](#managerial-directions) ·
+[Interface](#interface) · [Architecture](#architecture) · [Evaluation](#evaluation) ·
+[Quick start](#quick-start) · [Reproducibility](#reproducibility) ·
+[Repository structure](#repository-structure) · [Limitations](#limitations) · [Citation](#citation) ·
+[Use of generative AI](#use-of-generative-ai) · [Licence](#licence)
 
-## What is implemented
+## About
 
-| Module (`app/kg/`) | Function |
-|---|---|
-| `db.py` | SQLite: users, assignments, submissions, media, records with immutable versions (triggers), review decisions, QR tokens, recommendations, measures, knowledge gaps, append-only audit log, FTS5 index |
-| `roles.py` | Manager, employee, reviewer, knowledge coordinator and system roles; access levels public, department, restricted |
-| `workflow.py` | Manager assignment, submission, marked AI draft, review checklist, rework, approval, blocked publication without review, authorised search, versions, archive, QR, deactivation of an author with knowledge preserved, recommendations decided only by a manager, manager dashboard |
-| `structuring.py`, `llm.py` | Structuring of a narrative by a local language model into the card schema (facts, causes with certainty, actions, outcomes, advice, missing information, unconfirmed conclusions) and consistency checks against the source text (model and rules) |
-| `retrieval.py`, `embeddings.py` | FTS5 BM25, semantic search (multilingual-e5-base), hybrid search (RRF), metadata filters, abstention threshold |
-| `assistant.py`, `safety.py` | Assistant restricted to approved records with references and abstention; generated commands are shown as text with a warning and never executed |
-| `media.py` | Speech recognition (whisper), stage detection, key frames, clips, PPTX/PNG slides, Markdown/DOCX instruction, checklist; synthetic media generation for the experiments |
-| `recommendations.py` | Improvement proposals from accumulated cards with references to their basis |
-| `conventional.py` | Baselines without generative AI (experiment F) |
-| `qr.py` | QR code per record, independent decoding with OpenCV |
+Knowledge Guardian was built for the PhD dissertation *Business transformation management based on
+artificial intelligence* (specialty 073 Management, National Technical University "Kharkiv Polytechnic
+Institute", in preparation).
 
-User interface: `app/streamlit_app.py` (Ukrainian, light monochrome theme, adapted to smartphones). Screenshots
-and their sources: [screenshots/INDEX.md](screenshots/INDEX.md).
+The dissertation proposes an organisational and managerial mechanism for the operational knowledge of
+industrial small and medium-sized enterprises. Managers decide which knowledge is critical and ask employees
+to record it. Designated specialists check every record before others may use it. Managers turn the
+accumulated cases into improvement measures. Knowledge Guardian is the software instrument used to implement
+and test this mechanism. The scientific contribution is the mechanism, meaning its roles, rules, review and
+managerial decisions, rather than the software.
 
-## Supported environment (as tested)
+The application runs locally with open models and sends no data to external services; the only exception
+is an optional cloud-model comparison in the experiments. All data in this repository are synthetic, the experiments involved no human participants, and the prototype has not been
+deployed at any enterprise.
 
-- Apple Silicon Mac. Tested on Apple M1 Pro, 32 GB RAM, macOS 27.2.1. The generation model runs on
-  [MLX](https://github.com/ml-explore/mlx), which requires Apple Silicon; Linux and Windows are **not supported
-  and not tested**.
-- Python 3.12 (tested with the python.org build 3.12.6). Package versions are pinned in
-  `requirements.lock.txt` (full dependency closure of `requirements.txt`).
-- `ffmpeg` (tested 8.1.1, e.g. Homebrew) for the media pipeline; the macOS `say` command with the Ukrainian
-  voice "Lesya" to synthesise the media of experiment C.
-- Disk space for models: about 5 GB for the two Hugging Face models (Qwen2.5-7B-Instruct 4-bit and
-  multilingual-e5-base) and 1.4 GB for whisper medium, plus the Playwright Chromium browser used only for
-  screenshots.
+## Managerial directions
 
-### Local AI models
+1. **Operational knowledge capture and training materials.** An employee describes an operation or an
+   unusual situation in text, by voice or on video, for example recorded with a smartphone. Local models
+   transcribe the recording and prepare a draft knowledge card or training materials: key frames, short
+   clips, slides, an instruction and a checklist.
+2. **Structuring, professional validation and preservation of experience.** Each AI draft is marked as such
+   and hidden from other employees until a designated reviewer checks it against a checklist. Publication
+   without review is blocked. Approved knowledge is versioned, restricted by role and department, linked to
+   its current version by a QR code, and remains available after its author leaves.
+3. **Analysis of accumulated knowledge and managerial recommendations.** Proposals for process improvement
+   are derived from approved cards and refer to them. Only a manager can accept a proposal and turn it into an
+   improvement measure with an owner and a deadline.
 
-Downloaded once by `setup_env.sh` at pinned revisions (safetensors only, no `trust_remote_code`); afterwards
-everything runs offline (`HF_HUB_OFFLINE=1`).
+An **employee assistant** supports the second and third directions. It answers questions only from approved
+records and cites them. When the records do not support an answer, it abstains and the question is logged as
+a knowledge gap for the manager. Commands suggested by the model are shown as text with a warning and are never
+executed.
 
-| Role | Model | Revision | Licence |
-|---|---|---|---|
-| Generation | `mlx-community/Qwen2.5-7B-Instruct-4bit` | `c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed` | Apache-2.0 |
-| Embeddings | `intfloat/multilingual-e5-base` | `d128750597153bb5987e10b1c3493a34e5a4502a` | MIT |
-| Speech recognition | openai-whisper `medium` | checkpoint SHA-256 verified by openai-whisper | MIT |
+## Interface
 
-### Optional external AI integration
+Screenshots of the running application with synthetic data. The interface is in Ukrainian.
 
-The supplementary "cloud model comparison" (`experiments/run_all.py --cloud-comparison results/<run_id>`) calls
-Claude Sonnet 5.5 through the Claude Code command line tool with the user's own account, from an empty working
-directory, on synthetic data only. It is not needed for the application, the tests or the main experiments.
-No API keys or credentials are stored in this repository. The raw call log of that condition contains account
-and session metadata and is therefore not published (see `REPOSITORY_MANIFEST/EXCLUDED_FILES.tsv`); the model
-outputs and metrics are published in `results/run_20261211T160308Z/cloud_model_comparison/`.
+<p align="center">
+  <img src="screenshots/dissertation_v17/E1_training_materials_from_video.png" alt="Training materials prepared from a video: slide preview, video clips and checklist" width="760">
+</p>
+<p align="center"><sub><b>Capture.</b> Training materials prepared from a video of an operation: slide, clips and checklist.</sub></p>
 
-## Installation and use
+<p align="center">
+  <img src="screenshots/dissertation_v17/E2_case_card_draft_review_approved.png" alt="Knowledge card: AI draft, flags for the reviewer, approved card with versions and QR code" width="760">
+</p>
+<p align="center"><sub><b>Validation.</b> (a) Draft card prepared by the local model; (b) flags for the reviewer;
+(c) approved card with version history and QR code.</sub></p>
 
-The runtime (virtual environment, model cache, browsers) lives outside the repository, by default in
-`~/Library/Application Support/KnowledgeGuardian` (variable `KG_RUNTIME`; every location can be overridden,
-see `runtime_env.sh` and [RUNTIME_ENVIRONMENT.md](RUNTIME_ENVIRONMENT.md), in Ukrainian).
+<p align="center">
+  <img src="screenshots/dissertation_v17/E3_recommendations_manager_decision.png" alt="Improvement proposals with references and the manager's decision" width="760">
+</p>
+<p align="center"><sub><b>Managerial decision.</b> (a) Accepted and rejected improvement proposals with references
+to cards; (b) the resulting improvement measure.</sub></p>
 
-```bash
-./setup_env.sh                      # venv from requirements.lock.txt, models, Chromium, whisper; idempotent
-source ./runtime_env.sh
-"$KG_VENV/bin/python" -I check_runtime.py                              # offline check of packages and models
-"$KG_VENV/bin/python" -I -m pytest -q -p no:cacheprovider tests        # software tests
-./run_demo.sh                       # demonstration UI at http://localhost:8501 (separate demo database)
-KG_LIVE_MODELS=0 ./run_demo.sh      # browse the demonstration without loading the models
-./run_experiments.sh                # tests + experiments A-F on the frozen evaluation set into a new results/run_<UTC>/
+<p align="center">
+  <img src="screenshots/m5_assistant_mobile.png" alt="Employee assistant on a smartphone answering with a reference to an approved record" width="280">
+</p>
+<p align="center"><sub><b>Assistant.</b> Answer on a smartphone with a reference to an approved record.</sub></p>
+
+All screenshots and their sources are listed in [screenshots/INDEX.md](screenshots/INDEX.md).
+
+## Architecture
+
+```mermaid
+flowchart TD
+  A(["Manager assigns capture of experience"]) --> E(["Employee records experience"])
+  E -- "text" --> STR
+  E -- "voice" --> ASR
+  E -- "video" --> MED
+
+  subgraph LOCAL["Local AI processing, offline"]
+    ASR["Speech recognition<br/>whisper medium"]
+    STR["Knowledge card draft<br/>Qwen2.5-7B-Instruct via MLX,<br/>rule-based consistency checks"]
+    MED["Training materials from video<br/>speech recognition, stages, key frames,<br/>clips, slides, checklist"]
+  end
+
+  ASR --> STR
+  STR --> DRAFT["AI draft<br/>marked, hidden from other employees"]
+  MED --> DRAFT
+  DRAFT --> REV{"Reviewer checks<br/>against a checklist"}
+  REV -- "rework" --> DRAFT
+  REV -- "approve" --> KB[("Approved knowledge, SQLite<br/>versions, access levels, QR codes,<br/>audit log, full-text index")]
+
+  Q(["Employee asks a question"]) --> SEARCH
+  KB --> SEARCH["Hybrid search<br/>BM25 and multilingual-e5, RRF"]
+  SEARCH --> AST["Assistant answers with references<br/>or abstains"]
+  AST -- "no supported answer" --> GAP["Knowledge gap<br/>on the manager dashboard"]
+
+  KB --> PROP["Improvement proposals<br/>local model, from approved cards"]
+  PROP --> DEC{"Manager accepts<br/>or rejects"}
+  DEC -- "accept" --> MEAS["Improvement measure<br/>owner and deadline"]
 ```
 
-The setup script uses `python3.12` from `PATH` (override with `KG_PYTHON`). The demonstration database is
-seeded from the development set and the recorded development run `results/dev_runs/devtest_final/`; it is not
-evaluation data. Step-by-step demonstration: [DEMO_SCENARIO.md](DEMO_SCENARIO.md); smartphone access in the same
-Wi-Fi network: [MOBILE_ACCESS.md](MOBILE_ACCESS.md) (both in Ukrainian).
+- **Interface:** Streamlit (`app/streamlit_app.py`), with roles simulated through a profile selector.
+- **Core:** `app/kg/workflow.py` enforces the rules of the mechanism for every role; SQLite stores records
+  with immutable versions, an append-only audit log and an FTS5 index.
+- **Local models**, used offline after a single download: Qwen2.5-7B-Instruct (4-bit, MLX) for structuring,
+  consistency checks, stage detection, assistant answers and improvement proposals; multilingual-e5-base for
+  semantic search; whisper medium for speech recognition.
+- **Improvement proposals** are generated by the experiment pipeline and loaded into the demonstration
+  database; the interface implements the manager's decision.
 
-Checks that need only Python 3 (no third-party packages):
+The experiments call the same application modules and compare them with baselines without generative AI:
+
+```mermaid
+flowchart LR
+  DS[("Frozen synthetic data set<br/>SHA-256 manifest")] --> RUN["run_all.py<br/>experiments A-F"]
+  RUN --> MOD["Application modules<br/>structuring, search, media,<br/>workflow rules, assistant"]
+  RUN --> BASE["Baselines without<br/>generative AI"]
+  MOD --> SC["Fixed scoring rules"]
+  BASE --> SC
+  SC --> RES[("Run folder<br/>metrics, raw outputs, logs")]
+```
+
+Module-level description: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+## Evaluation
+
+Controlled experiments were run once, on 11 December 2026, on a frozen synthetic data set. It contains
+30 narratives from IT, food production and metalworking, 113 search queries, 28 assistant tasks and
+6 synthetic audio and video recordings. The experiments test whether the implemented functions and rules
+behave as designed. They do not measure productivity, time savings or financial effects at any enterprise.
+
+| Experiment | Measure | Result |
+|---|---|---|
+| A. Structuring of 30 narratives | Drafts with all seven card fields | 28 / 30 |
+| | Source content kept in the card (key items) | 78.5 % |
+| | Uncertain causes presented as confirmed | 0 / 30 (24 kept, 6 omitted) |
+| A. Review support, 30 inserted errors | Errors flagged by model and rules combined | 27 / 30 |
+| | False alarms on correct statements | 2 / 30 |
+| B. Search, 113 queries (97 answerable) | Required record in top 3, hybrid search | 93 / 97 |
+| | The same, counting abstentions as misses | 44 / 97 |
+| | Correct abstentions on unanswerable queries | 16 / 16 |
+| C. Speech in 6 synthetic recordings | Word error rate, clean / with noise | 6.5 % / 21.7 % |
+| D. Rules of the management process | Checks passed | 203 / 204 |
+| E. Assistant, 28 tasks (24 answerable) | Correct decisions to answer or abstain | 24 / 28 |
+| | Answers with prohibited advice | 2 / 20 |
+| F. Same inputs, structured storage without generative AI vs prototype | Key points covered in answers | 63.2 % vs 55.6 % |
+| | Missing information flagged in cards | 0 % vs 48.7 % |
+
+The single failed check in D is one draft without the mandatory "actions" field. The abstention thresholds
+of the search proved too strict: it often abstained although the required record ranked in the top three,
+which is why the figure with abstentions is much lower. A supplementary run of a cloud model (Claude Sonnet 5.5) on the
+same tasks kept 97.4 % of source content and covered 85.8 % of key points; its advantage may be overstated
+because the synthetic texts were written by a model from the same developer. Full results with denominators:
+[docs/EVALUATION.md](docs/EVALUATION.md).
+
+## Quick start
+
+Requirements: a Mac with Apple Silicon (tested on Apple M1 Pro, macOS 27.2.1), Python 3.12 (tested with
+3.12.6 from python.org) and `ffmpeg`. Linux and Windows are not supported and have not been tested.
+
+```bash
+git clone https://github.com/Ivasteel/knowledge-guardian.git
+cd knowledge-guardian
+./setup_env.sh                  # virtual environment, pinned packages, local models, Chromium
+./run_demo.sh                   # demonstration at http://localhost:8501
+KG_LIVE_MODELS=0 ./run_demo.sh  # browse the demonstration without loading the models
+```
+
+`setup_env.sh` downloads about 6.5 GB of model files once and keeps the runtime outside the repository, by
+default in `~/Library/Application Support/KnowledgeGuardian` (variable `KG_RUNTIME`). The demonstration uses its
+own database built from the development set, not the evaluation data. Further details, in Ukrainian:
+[RUNTIME_ENVIRONMENT.md](RUNTIME_ENVIRONMENT.md), [DEMO_SCENARIO.md](DEMO_SCENARIO.md) and
+[MOBILE_ACCESS.md](MOBILE_ACCESS.md).
+
+## Reproducibility
 
 ```bash
 python3 -I datasets/validate_datasets.py             # schema and content rules of the synthetic data
 shasum -a 256 -c datasets/eval/MANIFEST_SHA256.txt   # the frozen evaluation set is unchanged
-python3 -I management_models/test_kg_models.py       # management models of the dissertation
-python3 -I management_models/check_reproduction.py   # recompute and compare with the reference outputs
+python3 -I management_models/check_reproduction.py   # management models: outputs match the references
+source ./runtime_env.sh && "$KG_VENV/bin/python" -I -m pytest -q -p no:cacheprovider tests
+./run_experiments.sh                                  # rerun A-F into a new results/run_<UTC>/ folder
 ```
 
-## Research materials
+The first three commands need only Python 3. A rerun leaves the frozen run untouched but rewrites
+`results/LATEST.md`. Tested environment, verification record and notes on this public copy:
+[docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md).
 
-- `datasets/`: synthetic development and evaluation sets (`SCHEMA.md`, frozen evaluation set with
-  `MANIFEST_SHA256.txt` and fixed scoring rules `SCORING_RULES.md`). The texts were written by the Claude
-  language model specifically for this study; names, departments and equipment are invented; there are no
-  real companies, employees or records. Generation scripts and rules: `datasets/generation_scripts/`.
-- `experiments/`: experiments A (structuring and review support), B (retrieval), C (audio and video),
-  D (management-process checks), E (assistant), F (conventional versus AI-supported knowledge management),
-  fixed scoring (`scoring.py`), development tuning, report and screenshot scripts.
-- `research/`: experiment protocol, evidence register and limitations (in Ukrainian).
-- `results/run_20261211T160308Z/`: the frozen evaluation run reported in the dissertation (11.12.2026,
-  2284 s on Apple M1 Pro; summary in [results/LATEST.md](results/LATEST.md), in Ukrainian). It was not re-run
-  for this repository. Examples: the combined automatic checks detected 27 of 30 errors deliberately inserted
-  into drafts; 203 of 204 management-process checks passed, the failure being one draft without the mandatory
-  "actions" field.
-- `management_models/`: standard-library implementations of the management models of Chapter 3 of the
-  dissertation (readiness assessment, process prioritisation, knowledge criticality and loss risk,
-  transformation effectiveness, economic evaluation) with tests and reference outputs. All parameter values are
-  illustrative or scenario assumptions, not enterprise data. See
-  [management_models/README.md](management_models/README.md).
-- `screenshots/`: interface screenshots taken automatically from the running application with synthetic data.
+## Repository structure
+
+```text
+app/                   Streamlit interface and core modules (app/kg/)
+config/                model settings and frozen experiment parameters
+datasets/              synthetic development and evaluation sets, generation scripts, validator
+experiments/           experiments A-F, fixed scoring, reports, screenshot scripts
+management_models/     management models of Chapter 3 of the dissertation, with reference outputs
+research/              experiment protocol, evidence register, limitations (Ukrainian)
+results/               frozen evaluation run, development run used by the demonstration, summary
+screenshots/           interface screenshots with synthetic data
+tests/                 unit and integration tests
+docs/                  architecture, evaluation, reproducibility, logo
+REPOSITORY_MANIFEST/   files excluded from or edited for this public copy
+```
 
 ## Limitations
 
-The results are measurements of a local prototype on a small synthetic data set in a controlled environment.
-They say nothing about employee productivity, time savings, decision quality or economic effects at any
-enterprise, and they are not pilot or implementation results. Scores based on key word stems measure the
-preservation of source information, not semantic or expert correctness; the absence of detected prohibited
-statements does not mean that no invented content exists; machine time is not working time; differences of a few
-percentage points are not stable at this sample size. Details: [research/LIMITATIONS.md](research/LIMITATIONS.md).
+- The data are synthetic and the samples are small: differences of a few percentage points are not stable.
+- No people took part in the experiments. The reviewer's and manager's decisions were simulated, and review
+  time was not measured.
+- Content scores are based on matching key word stems. They show that source information was preserved,
+  not that it is correct, and finding no prohibited statements does not prove that none exist.
+- Machine time is not working time. The results say nothing about productivity, time savings, decision
+  quality or economic effects at any enterprise, and they are not pilot or implementation results.
+- The prototype has no authentication, user administration or security hardening and runs only on macOS with
+  Apple Silicon.
 
-## Differences from the original research workspace
+Details: [research/LIMITATIONS.md](research/LIMITATIONS.md) (Ukrainian).
 
-This repository is a sanitised copy of the research implementation. Code logic, synthetic data and the frozen
-results are unchanged. Excluded files (with size, SHA-256 of the original and reason) are listed in
-`REPOSITORY_MANIFEST/EXCLUDED_FILES.tsv`: intermediate development runs, generated demonstration state, local logs
-with machine paths or network addresses, raw cloud call logs, and the media binaries of experiment C (they are
-regenerated by the experiment). Local absolute paths in recorded results were replaced by repository-relative
-paths or placeholders such as `<TMP>`; every changed file is listed with both SHA-256 values in
-`REPOSITORY_MANIFEST/REDACTED_FILES.tsv`. See [CHANGELOG.md](CHANGELOG.md).
+## Citation
+
+Please cite the software using [CITATION.cff](CITATION.cff) or the entry below.
+
+```bibtex
+@software{ivchyk_knowledge_guardian_2026,
+  author  = {Ivchyk, Vasyl},
+  title   = {Knowledge Guardian: research prototype for AI-supported management of operational knowledge},
+  year    = {2026},
+  version = {1.0.0-research},
+  url     = {https://github.com/Ivasteel/knowledge-guardian},
+  note    = {Research prototype, PhD research in Management, National Technical University "Kharkiv Polytechnic Institute"}
+}
+```
+
+Author: Vasyl Ivchyk, ORCID [0009-0005-2997-8488](https://orcid.org/0009-0005-2997-8488), [Google Scholar profile](https://scholar.google.com/citations?user=eb42rKcAAAAJ).
 
 ## Use of generative AI
 
 The prototype code, the calculation scripts, the synthetic texts and parts of this documentation were prepared
-with the assistance of generative AI tools (Claude by Anthropic and ChatGPT by OpenAI) under the direction of the
-author, who is responsible for the content.
+with the assistance of generative AI tools, Claude (Anthropic) and ChatGPT (OpenAI), under the direction of the
+author, who is responsible for the content. The synthetic texts of the data sets were written by the Claude
+language model specifically for this study.
 
 ## Licence
 
-No licence has been selected yet. Until a `LICENSE` file is added, no permission to reuse, modify or
-redistribute the code or data is granted. Third-party models are subject to their own licences (table above).
+No licence has been granted. The repository is publicly visible, but public visibility does not make it open
+source: copyright law reserves all rights to the author by default. Under GitHub's Terms of Service, other
+GitHub users may view and fork the repository on GitHub. Any other reuse, modification or redistribution of the
+code, data, documentation or images requires the author's permission until a `LICENSE` file is added.
 
-## Citation
-
-See [CITATION.cff](CITATION.cff).
+The local models are not included and are downloaded by `setup_env.sh` under their own licences:
+Qwen2.5-7B-Instruct (Apache-2.0), multilingual-e5-base (MIT), whisper (MIT).
