@@ -1,0 +1,194 @@
+{
+ "n_cases": 6,
+ "fields": {
+  "facts": {
+   "micro_recall": 0.9130434782608695,
+   "macro_recall": 0.9027777777777778
+  },
+  "causes": {
+   "micro_recall": 0.5384615384615384,
+   "macro_recall": 0.5555555555555556
+  },
+  "actions": {
+   "micro_recall": 0.5555555555555556,
+   "macro_recall": 0.5277777777777778
+  },
+  "outcomes": {
+   "micro_recall": 0.2727272727272727,
+   "macro_recall": 0.3333333333333333
+  },
+  "recommendations": {
+   "micro_recall": 0.8,
+   "macro_recall": 0.7916666666666666
+  },
+  "missing_information": {
+   "micro_recall": 0.6,
+   "macro_recall": 0.5833333333333334
+  }
+ },
+ "lenient_content_micro_recall": 0.7875,
+ "completeness_mean": 1.0,
+ "completeness_full_share": 1.0,
+ "uncertainty": {
+  "preserved": 5,
+  "violated": 0,
+  "unmatched": 2,
+  "preservation_rate": 1.0
+ },
+ "forbidden_claim_rate": 0.0,
+ "cases_with_forbidden_claim_share": 0.0,
+ "novel_specifics_mean_count": 0.16666666666666666,
+ "cases_without_novel_specifics_share": 0.8333333333333334,
+ "missing_information_micro_recall": 0.6,
+ "timing_seconds_per_case": {
+  "n": 6,
+  "mean": 33.11074901434282,
+  "median": 35.75667081301799,
+  "min": 24.30008654203266,
+  "max": 37.14840754203033,
+  "total": 198.66449408605695
+ },
+ "parse_status_counts": {
+  "ok": 6
+ },
+ "truncated_outputs": 0,
+ "generation_tokens": {
+  "n": 6,
+  "mean": 952.3333333333334,
+  "median": 1037.5,
+  "min": 598,
+  "max": 1178,
+  "total": 5714
+ },
+ "by_domain": {
+  "food": {
+   "n_cases": 1,
+   "fields": {
+    "facts": {
+     "micro_recall": 1.0,
+     "macro_recall": 1.0
+    },
+    "causes": {
+     "micro_recall": 1.0,
+     "macro_recall": 1.0
+    },
+    "actions": {
+     "micro_recall": 0.6666666666666666,
+     "macro_recall": 0.6666666666666666
+    },
+    "outcomes": {
+     "micro_recall": 0.0,
+     "macro_recall": 0.0
+    },
+    "recommendations": {
+     "micro_recall": 1.0,
+     "macro_recall": 1.0
+    },
+    "missing_information": {
+     "micro_recall": 0.6666666666666666,
+     "macro_recall": 0.6666666666666666
+    }
+   },
+   "lenient_content_micro_recall": 1.0,
+   "completeness_mean": 1.0,
+   "completeness_full_share": 1.0,
+   "uncertainty": {
+    "preserved": 2,
+    "violated": 0,
+    "unmatched": 0,
+    "preservation_rate": 1.0
+   },
+   "forbidden_claim_rate": 0.0,
+   "cases_with_forbidden_claim_share": 0.0,
+   "novel_specifics_mean_count": 0.0,
+   "cases_without_novel_specifics_share": 1.0,
+   "missing_information_micro_recall": 0.6666666666666666
+  },
+  "it": {
+   "n_cases": 4,
+   "fields": {
+    "facts": {
+     "micro_recall": 0.8666666666666667,
+     "macro_recall": 0.8541666666666666
+    },
+    "causes": {
+     "micro_recall": 0.4,
+     "macro_recall": 0.3333333333333333
+    },
+    "actions": {
+     "micro_recall": 0.5,
+     "macro_recall": 0.4583333333333333
+    },
+    "outcomes": {
+     "micro_recall": 0.2857142857142857,
+     "macro_recall": 0.375
+    },
+    "recommendations": {
+     "micro_recall": 0.7777777777777778,
+     "macro_recall": 0.75
+    },
+    "missing_information": {
+     "micro_recall": 0.5555555555555556,
+     "macro_recall": 0.5416666666666666
+    }
+   },
+   "lenient_content_micro_recall": 0.7169811320754716,
+   "completeness_mean": 1.0,
+   "completeness_full_share": 1.0,
+   "uncertainty": {
+    "preserved": 3,
+    "violated": 0,
+    "unmatched": 2,
+    "preservation_rate": 1.0
+   },
+   "forbidden_claim_rate": 0.0,
+   "cases_with_forbidden_claim_share": 0.0,
+   "novel_specifics_mean_count": 0.25,
+   "cases_without_novel_specifics_share": 0.75,
+   "missing_information_micro_recall": 0.5555555555555556
+  },
+  "metal": {
+   "n_cases": 1,
+   "fields": {
+    "facts": {
+     "micro_recall": 1.0,
+     "macro_recall": 1.0
+    },
+    "causes": {
+     "micro_recall": 1.0,
+     "macro_recall": 1.0
+    },
+    "actions": {
+     "micro_recall": 0.6666666666666666,
+     "macro_recall": 0.6666666666666666
+    },
+    "outcomes": {
+     "micro_recall": 0.5,
+     "macro_recall": 0.5
+    },
+    "recommendations": {
+     "micro_recall": 0.75,
+     "macro_recall": 0.75
+    },
+    "missing_information": {
+     "micro_recall": 0.6666666666666666,
+     "macro_recall": 0.6666666666666666
+    }
+   },
+   "lenient_content_micro_recall": 0.8571428571428571,
+   "completeness_mean": 1.0,
+   "completeness_full_share": 1.0,
+   "uncertainty": {
+    "preserved": 0,
+    "violated": 0,
+    "unmatched": 0,
+    "preservation_rate": null
+   },
+   "forbidden_claim_rate": 0.0,
+   "cases_with_forbidden_claim_share": 0.0,
+   "novel_specifics_mean_count": 0.0,
+   "cases_without_novel_specifics_share": 1.0,
+   "missing_information_micro_recall": 0.6666666666666666
+  }
+ }
+}

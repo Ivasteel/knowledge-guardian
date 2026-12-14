@@ -1,0 +1,474 @@
+[
+ {
+  "media_id": "DMV01",
+  "kind": "video",
+  "n_stages": 4,
+  "wer": {
+   "wer": 0.05555555555555555,
+   "substitutions": 4,
+   "deletions": 0,
+   "insertions": 0,
+   "ref_len": 72,
+   "hyp_len": 72
+  },
+  "stage_coverage": 1.0,
+  "keyframe_correctness": 1.0,
+  "keyframe_precision": 1.0,
+  "materials_completeness": 1.0,
+  "stages": [
+   {
+    "stage_id": 1,
+    "covered": true,
+    "keyframe_inside": true,
+    "components_present": [
+     "clip",
+     "slide",
+     "instruction",
+     "checklist"
+    ],
+    "completeness": 1.0
+   },
+   {
+    "stage_id": 2,
+    "covered": true,
+    "keyframe_inside": true,
+    "components_present": [
+     "clip",
+     "slide",
+     "instruction",
+     "checklist"
+    ],
+    "completeness": 1.0
+   },
+   {
+    "stage_id": 3,
+    "covered": true,
+    "keyframe_inside": true,
+    "components_present": [
+     "clip",
+     "slide",
+     "instruction",
+     "checklist"
+    ],
+    "completeness": 1.0
+   },
+   {
+    "stage_id": 4,
+    "covered": true,
+    "keyframe_inside": true,
+    "components_present": [
+     "clip",
+     "slide",
+     "instruction",
+     "checklist"
+    ],
+    "completeness": 1.0
+   }
+  ],
+  "variant": "clean",
+  "extra": {
+   "boundaries_llm": {
+    "ref_boundaries": 3,
+    "pred_boundaries": 6,
+    "matched": 3,
+    "precision": 0.5,
+    "recall": 1.0,
+    "stage_count_correct": false,
+    "tolerance_s": 1.5
+   },
+   "boundaries_pause": {
+    "ref_boundaries": 3,
+    "pred_boundaries": 3,
+    "matched": 3,
+    "precision": 1.0,
+    "recall": 1.0,
+    "stage_count_correct": true,
+    "tolerance_s": 1.5
+   },
+   "pause_stage_coverage": 1.0,
+   "artifacts": {
+    "instruction_md": true,
+    "checklist_md": true,
+    "instruction_docx": true,
+    "slides_pptx": true,
+    "clips": true,
+    "keyframes": true,
+    "slide_previews": true
+   },
+   "segmentation_parse_status": "ok",
+   "timing": {
+    "transcription_s": 21.57,
+    "segmentation_llm_s": 31.634,
+    "frames_clips_s": 3.137,
+    "materials_s": 0.808,
+    "total_s": 58.071
+   },
+   "audio_duration_s": 42.34,
+   "realtime_factor_asr": 0.509447331128956,
+   "scene_detection": {
+    "ref_changes": 3,
+    "detected": 3,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   "keyframe_slide_identity": [
+    {
+     "pred_stage": 1,
+     "ref_stage": 1,
+     "nearest_slide": 1,
+     "mean_abs_diff": 0.15,
+     "correct": true,
+     "t_mid": 5.0
+    },
+    {
+     "pred_stage": 2,
+     "ref_stage": 2,
+     "nearest_slide": 2,
+     "mean_abs_diff": 0.11,
+     "correct": true,
+     "t_mid": 13.0
+    },
+    {
+     "pred_stage": 3,
+     "ref_stage": 2,
+     "nearest_slide": 2,
+     "mean_abs_diff": 0.11,
+     "correct": true,
+     "t_mid": 17.5
+    },
+    {
+     "pred_stage": 4,
+     "ref_stage": 3,
+     "nearest_slide": 3,
+     "mean_abs_diff": 0.12,
+     "correct": true,
+     "t_mid": 22.5
+    },
+    {
+     "pred_stage": 5,
+     "ref_stage": 3,
+     "nearest_slide": 3,
+     "mean_abs_diff": 0.1,
+     "correct": true,
+     "t_mid": 29.0
+    },
+    {
+     "pred_stage": 6,
+     "ref_stage": 4,
+     "nearest_slide": 4,
+     "mean_abs_diff": 0.12,
+     "correct": true,
+     "t_mid": 35.0
+    },
+    {
+     "pred_stage": 7,
+     "ref_stage": 4,
+     "nearest_slide": 4,
+     "mean_abs_diff": 0.1,
+     "correct": true,
+     "t_mid": 40.0
+    }
+   ],
+   "keyframe_slide_identity_rate": 1.0
+  }
+ },
+ {
+  "media_id": "DMV01",
+  "kind": "video",
+  "n_stages": 4,
+  "wer": {
+   "wer": 0.3472222222222222,
+   "substitutions": 22,
+   "deletions": 1,
+   "insertions": 2,
+   "ref_len": 72,
+   "hyp_len": 73
+  },
+  "stage_coverage": 0.75,
+  "keyframe_correctness": 0.75,
+  "keyframe_precision": 1.0,
+  "materials_completeness": 1.0,
+  "stages": [
+   {
+    "stage_id": 1,
+    "covered": true,
+    "keyframe_inside": false,
+    "components_present": [
+     "clip",
+     "slide",
+     "instruction",
+     "checklist"
+    ],
+    "completeness": 1.0
+   },
+   {
+    "stage_id": 2,
+    "covered": false,
+    "keyframe_inside": true,
+    "components_present": [
+     "clip",
+     "slide",
+     "instruction",
+     "checklist"
+    ],
+    "completeness": 1.0
+   },
+   {
+    "stage_id": 3,
+    "covered": true,
+    "keyframe_inside": true,
+    "components_present": [
+     "clip",
+     "slide",
+     "instruction",
+     "checklist"
+    ],
+    "completeness": 1.0
+   },
+   {
+    "stage_id": 4,
+    "covered": true,
+    "keyframe_inside": true,
+    "components_present": [
+     "clip",
+     "slide",
+     "instruction",
+     "checklist"
+    ],
+    "completeness": 1.0
+   }
+  ],
+  "variant": "noisy",
+  "extra": {
+   "boundaries_llm": {
+    "ref_boundaries": 3,
+    "pred_boundaries": 3,
+    "matched": 1,
+    "precision": 0.3333333333333333,
+    "recall": 0.3333333333333333,
+    "stage_count_correct": true,
+    "tolerance_s": 1.5
+   },
+   "boundaries_pause": {
+    "ref_boundaries": 3,
+    "pred_boundaries": 0,
+    "matched": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "stage_count_correct": false,
+    "tolerance_s": 1.5
+   },
+   "pause_stage_coverage": 1.0,
+   "artifacts": {
+    "instruction_md": true,
+    "checklist_md": true,
+    "instruction_docx": true,
+    "slides_pptx": true,
+    "clips": true,
+    "keyframes": true,
+    "slide_previews": true
+   },
+   "segmentation_parse_status": "ok",
+   "timing": {
+    "transcription_s": 23.334,
+    "segmentation_llm_s": 21.611,
+    "frames_clips_s": 2.022,
+    "materials_s": 0.235,
+    "total_s": 47.437
+   },
+   "audio_duration_s": 42.34,
+   "realtime_factor_asr": 0.5511100614076523,
+   "scene_detection": {
+    "ref_changes": 3,
+    "detected": 3,
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   "keyframe_slide_identity": [
+    {
+     "pred_stage": 1,
+     "ref_stage": 1,
+     "nearest_slide": 2,
+     "mean_abs_diff": 0.11,
+     "correct": false,
+     "t_mid": 6.5
+    },
+    {
+     "pred_stage": 2,
+     "ref_stage": 2,
+     "nearest_slide": 3,
+     "mean_abs_diff": 0.12,
+     "correct": false,
+     "t_mid": 18.0
+    },
+    {
+     "pred_stage": 3,
+     "ref_stage": 3,
+     "nearest_slide": 3,
+     "mean_abs_diff": 0.1,
+     "correct": true,
+     "t_mid": 27.5
+    },
+    {
+     "pred_stage": 4,
+     "ref_stage": 4,
+     "nearest_slide": 4,
+     "mean_abs_diff": 0.12,
+     "correct": true,
+     "t_mid": 37.0
+    }
+   ],
+   "keyframe_slide_identity_rate": 0.5
+  }
+ },
+ {
+  "media_id": "DMA01",
+  "kind": "audio",
+  "n_stages": 2,
+  "wer": {
+   "wer": 0.03076923076923077,
+   "substitutions": 2,
+   "deletions": 0,
+   "insertions": 0,
+   "ref_len": 65,
+   "hyp_len": 65
+  },
+  "stage_coverage": 1.0,
+  "keyframe_correctness": null,
+  "keyframe_precision": null,
+  "materials_completeness": 1.0,
+  "stages": [
+   {
+    "stage_id": 1,
+    "covered": true,
+    "keyframe_inside": null,
+    "components_present": [
+     "instruction",
+     "checklist"
+    ],
+    "completeness": 1.0
+   },
+   {
+    "stage_id": 2,
+    "covered": true,
+    "keyframe_inside": null,
+    "components_present": [
+     "instruction",
+     "checklist"
+    ],
+    "completeness": 1.0
+   }
+  ],
+  "variant": "clean",
+  "extra": {
+   "boundaries_llm": {
+    "ref_boundaries": 1,
+    "pred_boundaries": 3,
+    "matched": 1,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "stage_count_correct": false,
+    "tolerance_s": 1.5
+   },
+   "boundaries_pause": {
+    "ref_boundaries": 1,
+    "pred_boundaries": 1,
+    "matched": 1,
+    "precision": 1.0,
+    "recall": 1.0,
+    "stage_count_correct": true,
+    "tolerance_s": 1.5
+   },
+   "pause_stage_coverage": 1.0,
+   "artifacts": {
+    "instruction_md": true,
+    "checklist_md": true,
+    "instruction_docx": true
+   },
+   "segmentation_parse_status": "ok",
+   "timing": {
+    "transcription_s": 21.335,
+    "segmentation_llm_s": 23.781,
+    "materials_s": 0.044,
+    "total_s": 45.4
+   },
+   "audio_duration_s": 35.82,
+   "realtime_factor_asr": 0.5956169737576773
+  }
+ },
+ {
+  "media_id": "DMA01",
+  "kind": "audio",
+  "n_stages": 2,
+  "wer": {
+   "wer": 0.09230769230769231,
+   "substitutions": 5,
+   "deletions": 1,
+   "insertions": 0,
+   "ref_len": 65,
+   "hyp_len": 64
+  },
+  "stage_coverage": 1.0,
+  "keyframe_correctness": null,
+  "keyframe_precision": null,
+  "materials_completeness": 1.0,
+  "stages": [
+   {
+    "stage_id": 1,
+    "covered": true,
+    "keyframe_inside": null,
+    "components_present": [
+     "instruction",
+     "checklist"
+    ],
+    "completeness": 1.0
+   },
+   {
+    "stage_id": 2,
+    "covered": true,
+    "keyframe_inside": null,
+    "components_present": [
+     "instruction",
+     "checklist"
+    ],
+    "completeness": 1.0
+   }
+  ],
+  "variant": "noisy",
+  "extra": {
+   "boundaries_llm": {
+    "ref_boundaries": 1,
+    "pred_boundaries": 0,
+    "matched": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "stage_count_correct": false,
+    "tolerance_s": 1.5
+   },
+   "boundaries_pause": {
+    "ref_boundaries": 1,
+    "pred_boundaries": 0,
+    "matched": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "stage_count_correct": false,
+    "tolerance_s": 1.5
+   },
+   "pause_stage_coverage": 1.0,
+   "artifacts": {
+    "instruction_md": true,
+    "checklist_md": true,
+    "instruction_docx": true
+   },
+   "segmentation_parse_status": "ok",
+   "timing": {
+    "transcription_s": 24.917,
+    "segmentation_llm_s": 12.842,
+    "materials_s": 0.028,
+    "total_s": 37.99
+   },
+   "audio_duration_s": 35.82,
+   "realtime_factor_asr": 0.6956169737576773
+  }
+ }
+]

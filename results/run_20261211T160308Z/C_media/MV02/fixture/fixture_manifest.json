@@ -1,0 +1,87 @@
+{
+ "media_id": "MV02",
+ "kind": "video",
+ "case_id": "FOOD-01",
+ "synthetic": true,
+ "voice": "Lesya",
+ "sample_rate": 22050,
+ "lead_in_s": 0.6,
+ "stage_pause_s": 1.2,
+ "tail_s": 0.8,
+ "noise": {
+  "type": "white_gaussian",
+  "snr_db": 10.0,
+  "seed": 0
+ },
+ "stage_intervals": [
+  [
+   0.6,
+   14.52
+  ],
+  [
+   15.72,
+   35.7
+  ],
+  [
+   36.9,
+   48.04
+  ],
+  [
+   49.24,
+   61.72
+  ],
+  [
+   62.92,
+   77.56
+  ]
+ ],
+ "duration_s": 78.36,
+ "files": {
+  "audio_clean": "results/run_20261211T160308Z/C_media/MV02/fixture/audio_clean.wav",
+  "audio_noisy": "results/run_20261211T160308Z/C_media/MV02/fixture/audio_noisy.wav",
+  "video_clean": "results/run_20261211T160308Z/C_media/MV02/fixture/video_clean.mp4",
+  "video_noisy": "results/run_20261211T160308Z/C_media/MV02/fixture/video_noisy.mp4"
+ },
+ "tts": [
+  {
+   "stage_id": 1,
+   "tts_seconds": 1.491
+  },
+  {
+   "stage_id": 2,
+   "tts_seconds": 1.21
+  },
+  {
+   "stage_id": 3,
+   "tts_seconds": 1.021
+  },
+  {
+   "stage_id": 4,
+   "tts_seconds": 1.044
+  },
+  {
+   "stage_id": 5,
+   "tts_seconds": 1.04
+  }
+ ],
+ "slide_change_times": [
+  0.0,
+  15.72,
+  36.9,
+  49.24,
+  62.92
+ ],
+ "reference_slides": [
+  "results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_1.png",
+  "results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_2.png",
+  "results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_3.png",
+  "results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_4.png",
+  "results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_5.png"
+ ],
+ "sha256": {
+  "audio_clean": "35493ca9998de336f2a4555c5cf764036aa96d0743408d1461111fc3808bda8d",
+  "audio_noisy": "55652c09f1a12122d534274e2d3f68cc8ca1ba30d3093e391b79dcdd808422e2",
+  "video_clean": "6371aabdbd37ff3626edf61500364db2f9c8daeb133446da429b2046ce2f4591",
+  "video_noisy": "2832af45d8470e61fc783e3c7b1170d27eef8c9bc01bfb1aa7bb20056bd011ef"
+ }
+}

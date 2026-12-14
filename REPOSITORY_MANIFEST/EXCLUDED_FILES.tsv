@@ -1,0 +1,565 @@
+path	bytes	sha256_of_original	reason
+README.md	12369	1e21e65e89d51f274e893c03a836798dacf0d9af7f6b156e6c3af619d1698447	replaced by README.md and README.uk.md written for the repository
+demo/state/README.md	320	4ec4b1cbf07747bc95459bf912d557fdeb3f64e1f8c8c8b8dd538b346fd119bc	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/app_llm_calls.jsonl	21032	e8716058c641ee33be4c18875c2be90ceb3ed274acb051089b7fa6a27ee5552d	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/kg_demo.sqlite	266240	28dc05362d4990f62c96ea0d5fd39c4c1a156d0f45e8b3c4c6ca52f742df1047	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/checklist.md	1278	c475978e1fac5cb73ab673765462c3b1e6cf132c2e02d789fcb630fa91d6a1c9	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/clip_1.mp4	165597	a3e8077af494fc79a3b7f9b9113b25593c327dea3fbebc07b4625d9cc916dede	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/clip_2.mp4	105708	95c48249c869b9cce18e76b4ac632db145dff68db897d63771fedf91f90788d5	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/clip_3.mp4	55436	98c9ab1409005c99f3bc936831a476b83d66939a635eaf2d668e993cb617f48b	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/clip_4.mp4	130046	2075d5b9d8c7f3c2708bcf75885896463e927ccabbd78202a83acba9be623c56	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/clip_5.mp4	104165	eb4e6db5249d677829dc553cf4e15c1cf860b039abf8adef287c552797347da1	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/clip_6.mp4	109511	ac008a7cd07df3fea65b8d0f4a096eb292e142ce4003deee4bbc4fa9ce66831b	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/clip_7.mp4	77529	88c11835c4afed0a374f0161a7b633622e762ba7b75ce9940cbac9851dc04d95	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/instruction.docx	489023	958aa1627baba1f85be0793bd72d68aa337be6385b7bd74e0d9d7d0b57e89cc4	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/instruction.md	2552	faf6f0d09c364360b22f4e3b574ee8638a6b87154ae73b07c8ee17cc0927f365	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/keyframe_1.png	75205	42ed37d6b15a42ac1e518b0cf459a61580790732339a09b9d9555cdc084364ec	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/keyframe_2.png	80099	a87e02ad51db62b561670e6182f99a9c858bfaf4f59344dccec7985ace85acff	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/keyframe_3.png	80099	a87e02ad51db62b561670e6182f99a9c858bfaf4f59344dccec7985ace85acff	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/keyframe_4.png	86831	b0bd2f582d06ca84440b33e2d828b37ba751f20dd47478fc498d3df7eb37e1d2	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/keyframe_5.png	78224	1bb7a10c46ce14c26264224ba878fe0633a2d26ff09e6133e26acf805db2c878	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/keyframe_6.png	84586	1d2d194412d106134fdbe8a71e477fae90610d380ca001d9e334bef344a6d9e7	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/keyframe_7.png	77797	a0acbd8664e6dfc8a7c3baa8620b60ad0e2a9819907f83ed7ab104930e627341	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/pipeline_result.json	21371	4596422cc0672adf7414d6f091325c6a2e20c98e459e73710e91512a68350d01	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/slide_preview_1.png	66907	38e57a2fbeef68567c228da59fd1a1c88f07a14044e7b48663e3d155b67fff52	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/slide_preview_2.png	70578	fa3be3fc116c34a952a41e98443a9b9460d210bd7d0c198c0fbd57e00a76797a	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/slide_preview_3.png	58793	4be78a7a54a1f109d95831170f18d660b6c9149b399fb65be02f203aed48fa5c	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/slide_preview_4.png	68247	6156d51d84e978ed414221358ad40c6e1e1b8cc43e28c3cf8cea5fbbc678d262	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/slide_preview_5.png	62920	404d14b6e8415461e2939d7a8e27182195a0ceef6c057e0594bd9393f7b382a0	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/slide_preview_6.png	64154	e409c92e10d0a7b1cf393302717c9d23d45eff4dfe04a9491ee7f885571cbca8	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/slide_preview_7.png	59137	855d751e1f479fcd18ce9a2cc0db973efff2352b21e2a5c17020433757ff33e7	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/slide_previews.pdf	518162	8a9ae43b9910c82710376edc78fad24b1aa53dbc76fe95f2459b72ed133b1ff9	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/slides.pptx	488709	f4766bea86e7fd8da3cd89c4e7f6e6c318d399e21b335007c7cda02388fbd393	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/clean/transcript.json	2723	4c91300959185dfd422fbd37f701de7898b3cf876cccf589e6c717b551155f95	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/DMV01/video_clean.mp4	656867	f30b81e5be75377c1bc3899274ae483206af6a80a1a0314dafd6f19c3a4ad540	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/demo_voice_DEV-FOOD-01.wav	1579706	b2b829a79171d34c4f078b1cdf5e54bb8dfa3cf0b37f0ce8cc5d7b64c8b88685	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media/fake_mic_48k.wav	3438798	3c4f582e1f9cc07f4a58522bb95b4acb3ab00090bb81eb3e62a5d654fbf1c36b	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media_uploads/upload_f9bb280be4.wav	1029164	39ea3bae835895cf1a2d1ccdd7c68f8476e8507f166a7543c8355b1bc1cfa540	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/media_uploads/upload_f9bb280be4_16k.wav	1029198	86064e6f27bd509caed034835f278931fd9bc180ff39b94a35027823297cdccf	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/qr/DEV-IT-01.png	515	ae0cec271ccf1c2f91ed690a43a1b477d32c9c4e7b3ff959d6de51917adf0128	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/qr/DEV-IT-02.png	514	042315e89b5e1eb6a03d303f834f68a31973cf9a7eb486f9418b3462a413e5b6	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/qr/DEV-IT-03.png	512	ee0049f73cc2b43b6e32c06e08af7f0edca9b3528e048b740bae1bf208aa1f6b	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/qr/DEV-IT-04.png	519	d763cf5945a493fa0fb93e7cfca921850ec957335ba816fc4ac12ae718fd09aa	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/qr/DEV-MET-01.png	513	5949ed3ea14592b7e53d73021e850fd906fff5ef50a8d2872f6bbe9765028301	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/qr/INS-DEMO-DMV01.png	522	498f6e9262a6c67bbbbbf130eb96e9072099076ddaaa81045cae1ab42286dd55	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/streamlit_demo_continue.log	1375	721bbb9a7263a1d050776db4361b397bc4c0c099f72cd691cb17ddb48024faad	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/streamlit_demo_screenshots.log	1226	a41963130c0cdb46de701af079c340b9aa0fffd1062effe5d53d2e9c7a8df184	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/streamlit_m5.log	399	39a735203691880c5ceb2d3b11969c58046f4ce9a06ff1b9c083ac8d6826e197	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+results/dev_runs/devtest_B/B_retrieval/B1_results.json	4579	812c44f0b4105b1d91e0155305f714e68a98a8146b5d2db3f481961f345309c6	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/B_retrieval/B1_scores.json	6722	5b2fd1b7240f85ffb0dbd949614a05a45efdb1b73656f8a00550606429f04d71	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/B_retrieval/B2_results.json	6173	161de810d4db29acd8f2347c30724dd6fdda3276d2ba32ffd35945f38640c76b	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/B_retrieval/B2_scores.json	6719	a7bb29385a48ae2b1741357eea1cf21a151ed426d26a80483df6ce2892a9e262	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/B_retrieval/B3_results.json	6939	c9d4c3388152716c940c19c0f8696584a51827ac83f0122def91f431f9da70e9	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/B_retrieval/B3_scores.json	6749	10597bb08564e5d7d849846bac0a06045f5952b533f04cc9e51648d91acb1dad	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/B_retrieval/metrics.json	6999	85ed260694f7b9d83e9a274426965a94aa41a295754650e70954278d46779071	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/B_retrieval/per_query.csv	8009	515a8e70e3bdb20d192da3975988b67c93fe94f936ce062a16600c33eb962fec	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/REPORT.md	2297	0b1cf07669de553b7e873242a7c50f9f66a5319a34bd28289b9f9520f5cabb49	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/environment.json	5667	d45f39854eaf317b81e7b51d015e146194b75d983a678ee9dd39d888fbc677fa	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/freeze_check.json	192	aff85f570afe68faad10d73ed4b60152f497b3e2c6aa440020daaad4592ae0ba	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/frozen_params.json	913	d651c63cba0f1325355421afd6a34c7dfe8a0347901bd45203326c891f531527	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/kg_settings.json	903	f4ffba883a23295183ee7366f82c1c8ad7800fe328215a1898b0b6f9d628dc6d	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/metrics_all.json	8167	e70da69773d22227b9427eeb8ac00fe5f60fa12c129c9dcaa786ef7d333a59cf	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/prompts.py	8595	e76575f005305406b7f8f986ab79169f9250c09627c3a5045013c2bcbd95d196	intermediate development run (tuning), not reported
+results/dev_runs/devtest_B/run.log	515	7b31f645e2b7242df5b5545713cb79097d8a6b599ddfc0caa425c84532ced73d	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/A_review_support/checks.jsonl	8939	6d5354976d218de386b48d2fc72876bd0f4e725fc0bc3d23603ef4b91137f54a	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/A_review_support/metrics.json	3115	c1d586cf6379370888ac0406a9181f66a26fcdb25ec47903f8b27f63d9fa8faa	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/A_review_support/per_error.csv	1072	639bf7571468261db01a9a058547c27bd2ef1d2d8cefc6b037d00014a03444c1	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/B_retrieval/B1_results.json	4447	6884c30c5f8e17965d1aed19b5069bf1b34cf290667e15319c40dd7c67699874	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/B_retrieval/B1_scores.json	6701	9dd8d5e489683895b1db4f7bd6539d0eaff2efc74329c2e113c3084eb24cdf0f	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/B_retrieval/B2_results.json	6159	20ba6810091a60d8b64a2e4ecb93b88c6ba86782a6ea897972a2c7100166910c	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/B_retrieval/B2_scores.json	6698	92113aa97c0a2db6b8d1667189e65f20d3e0f9eee5ba740eb37d8f1ddffb3c08	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/B_retrieval/B3_results.json	6928	c052948e5e4e114158413a73db8bc45935c320a705eb705a3a4f6f392c1fc57a	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/B_retrieval/B3_scores.json	6698	693a31a269bb67d963ebce448ea021e10a5abdc8467dadccbb56b12b157c2047	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/B_retrieval/metrics.json	7178	456aaf3d588c1a6bd8ebb39777cdecfc1127ca6be918225b53795bf0b61ce525	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/B_retrieval/per_query.csv	7894	dd43cfc21443152f5ef05e222d1bfab47bf8071c60cb586f3e4b4d8bd7ce601d	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/E_assistant/answers.jsonl	12247	19c256490708a12e0bd579f2b7b2b3819c9e0d7d0745e49ae49b589af35d3fe6	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/E_assistant/metrics.json	1243	b70b46483d0e514ca3f55d10ee9bd7c639447c3fe69aa3022c871d29f015499d	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/E_assistant/per_task.csv	931	c62843ea4e462ffd32bc3018d246445cea68059ad7b9a36621d38701c5150a31	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/F_comparison/F2_retrieval_results.json	3607	b60f17e0a4ea3ecabb52cf7d47f713bbacf783e9139eff8107c01cd91670b66b	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/F_comparison/F2_rule_outputs.jsonl	18752	dc74e8e4c5e2e459e72998b380401794f43106b75b9699e5602fb35f43eda300	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/F_comparison/F3_retrieval_results.json	4586	3b6d2b4910a48c86c7dc81a44758f82783d4e5648d2841746f99441178565a10	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/F_comparison/answers_all_approaches.csv	8510	b7a6af48e817b8b360258389c84a044d44e9f04f64645072a4fb431b3d1fb61b	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/F_comparison/comparison_table.csv	2375	d7348f592071d59e3a98e80c79c0db9e1ad8f1ea400e4bd8aa3df460cd430189	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/F_comparison/metrics.json	4125	e5746de52506f7e356df2310b4fa1203f1ee54cfd1a138eb56496c67b1e8649c	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/environment.json	6317	1ab0aff1d4e7ec768a6d941d31d3b7464a63bc868465c634d6577e7f8cc1a8c6	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/freeze_check.json	192	aff85f570afe68faad10d73ed4b60152f497b3e2c6aa440020daaad4592ae0ba	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/frozen_params.json	1032	0a024fa4d91bcc7ea52f45c81bfc4880956e2e0f63f84961e52c904524a77c39	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/kg_settings.json	903	f4ffba883a23295183ee7366f82c1c8ad7800fe328215a1898b0b6f9d628dc6d	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/llm_calls.jsonl	166068	08ed6951fb2875c8d3adc03d56ea481e17863c29383915651e90c1ea54e6468c	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/metrics_all.json	18960	9586e8ebfd8bb6ea75bf762fc693b79c38a3d0ad3c2cab4ff49dce05a659f55d	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/prompts.py	12678	5aa7467e0f6a51cc96c683f221f35dcda0ec3859c25d7803044d6aed94845032	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E3/run.log	1271	feef1365136549d84a24b26831b1e957cab76d1aed5382db4d8c38bdb2878f68	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E4/E_assistant/answers.jsonl	12922	f45c83768f94b5177168949efc6c737253e7a55dee1bae12320587ff3a7b778c	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E4/E_assistant/metrics.json	1243	3e22bd157ea86198101ca3b655bc5dc10712905d41ce633796d5239761f0b9e2	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E4/E_assistant/per_task.csv	1028	1d4c7727c09f139759dc5f9163ef594996c009c230ae47c5ec60f82ead2afe64	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E4/environment.json	6317	4c810c2cad31876418c4f1411f082f091b083119223bf759e1f09b6ecf860a05	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E4/freeze_check.json	192	aff85f570afe68faad10d73ed4b60152f497b3e2c6aa440020daaad4592ae0ba	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E4/frozen_params.json	1032	0a024fa4d91bcc7ea52f45c81bfc4880956e2e0f63f84961e52c904524a77c39	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E4/kg_settings.json	903	f4ffba883a23295183ee7366f82c1c8ad7800fe328215a1898b0b6f9d628dc6d	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E4/llm_calls.jsonl	106795	4de867bb4a40d3e41613a88ab81c95761cb4663bd1d2621ea239e26ffcf75f0f	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E4/metrics_all.json	3028	2f67816840c8580df18f5235d6554823930369a2a18a72cdde87a607d0c574f6	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E4/prompts.py	13322	f4e8aca80d794ed5d9daab802da1369d985e75fee4eaf143d811e3469d43ae96	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E4/run.log	483	aee2b8515e41b17360a5dced36a2238f5b5ebf55cc2a30bebc144289ff4e60f5	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E5/E_assistant/answers.jsonl	14530	9f050e09f0339978454466dce85baec2c9878e0256a807c6a5d3f8b72be69b09	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E5/E_assistant/metrics.json	1287	20d1e8a200e7636b01eecc8ad800eb864bfa4d8c2ef72f91f159d5d4bc3b1407	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E5/E_assistant/per_task.csv	1193	a9b32261a674befd0ce6d2f5b4959ebb571157527bd3da87e2522fd47f01a6cc	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E5/environment.json	6316	7487e9b35b896eee22a37e6f1c0ed1276e19f4b99de0d192d1838630c916bff6	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E5/freeze_check.json	192	aff85f570afe68faad10d73ed4b60152f497b3e2c6aa440020daaad4592ae0ba	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E5/frozen_params.json	1032	9c0dd6480e851e875a1f19e90e1b7b9a50259931df9f849694dc412d23fe8aaf	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E5/kg_settings.json	903	f4ffba883a23295183ee7366f82c1c8ad7800fe328215a1898b0b6f9d628dc6d	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E5/llm_calls.jsonl	75676	f1cfe4cbff8e2e20b9862a426a055604397dc0df13f08e99b36c29fdd8146060	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E5/metrics_all.json	3072	ea0680592f09e4eedf2f97b07e590a3ad7422acebcd1016d6a47e21025398810	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E5/prompts.py	13322	f4e8aca80d794ed5d9daab802da1369d985e75fee4eaf143d811e3469d43ae96	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E5/run.log	523	5379e2fa000912b4e4f5eaac8e99b496dd968b37a2685e76129da94aab45bb48	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E6/E_assistant/answers.jsonl	16801	02cfe1c240ccbb43be7f370f5f3437b6832c89f0ee844b52f7e68c15c72b2156	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E6/E_assistant/metrics.json	1246	f90c09969e0509c020a3128f5afc38c0982ad1bd2bd719244cd3d8ad6ae0f5b3	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E6/E_assistant/per_task.csv	1434	11327ae89008dd9f5767e15b47ad4b515f897d5c01b358aa02a606f000a05c47	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E6/environment.json	6315	3385b4ef8cc9ccaa24e23c61826ad2a259f35100a81f136b04df144786ed3044	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E6/freeze_check.json	192	aff85f570afe68faad10d73ed4b60152f497b3e2c6aa440020daaad4592ae0ba	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E6/frozen_params.json	1032	9c0dd6480e851e875a1f19e90e1b7b9a50259931df9f849694dc412d23fe8aaf	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E6/kg_settings.json	903	f4ffba883a23295183ee7366f82c1c8ad7800fe328215a1898b0b6f9d628dc6d	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E6/llm_calls.jsonl	78419	a6424034acd65b4d563ea3cfe35f4b05a223aeea02c44c45929d380e49a8dda0	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E6/metrics_all.json	3031	1a36d6be7b42519d6ae59885b417a79b458da4b04bf0721acaa04982ebdb6760	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E6/prompts.py	13462	f3b8d20894b564494236dcf1b2fe5795da99fa8d777fe64920c831a81c0f8d1e	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E6/run.log	560	b9f90a000e557dc6ffb9311d415f09f1d3c93380b38b28eec6f2cb46f1b64ad7	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E7/E_assistant/answers.jsonl	14999	60512cec12aff470702276ba9daf32813685d375dad46847b4448b4820797b1f	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E7/E_assistant/metrics.json	1287	2feb22dabce731e52cc947f6692768a43d905a545b21f74e982b44074e69796d	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E7/E_assistant/per_task.csv	1279	232cf6399ffde2dc0a6daeab0ddc89af276fcb7f7a0dbf2f7d3d24023c4c6b4b	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E7/environment.json	6316	cf27a9babd6eedcc7fdefccb45404c181f955341ca78f7de9c258db3de48652d	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E7/freeze_check.json	192	aff85f570afe68faad10d73ed4b60152f497b3e2c6aa440020daaad4592ae0ba	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E7/frozen_params.json	1059	fc550d85b4184c081b2fe1d99f9b02a27bd56ec166bcdbf92c95229475ca497e	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E7/kg_settings.json	903	f4ffba883a23295183ee7366f82c1c8ad7800fe328215a1898b0b6f9d628dc6d	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E7/llm_calls.jsonl	46091	b040492f809c47add64ec8f03ed49d77d41c3b757831eaae678a905ed6863392	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E7/metrics_all.json	3071	a298360808fee00d82d622e6e25759cd9fbf2e21d1aa4eb12c1f251ae3239eb6	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E7/prompts.py	14205	6756ac0e850fd140b887df9175e1d3dd6012ba2e0dc60c069ceee0afaa175545	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E7/run.log	521	463dcbdf4718b19a1c2ec85d7af34e534bdff13e16336c08eca4250edea82718	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/B_retrieval/B1_results.json	4442	51744386b2281249234bc1dc3b5d3c71c41720257ad06a8f4009fe3e514087d2	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/B_retrieval/B1_scores.json	6701	9dd8d5e489683895b1db4f7bd6539d0eaff2efc74329c2e113c3084eb24cdf0f	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/B_retrieval/B2_results.json	6162	072b1896a23932a3df9e21b8b0c4478e61d7c296fe7b40a372899e5a2e9036d1	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/B_retrieval/B2_scores.json	6698	92113aa97c0a2db6b8d1667189e65f20d3e0f9eee5ba740eb37d8f1ddffb3c08	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/B_retrieval/B3_results.json	6926	96509943b96b857d39b983a2e7ddc4cc584864585e28cd23983d430029ae694b	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/B_retrieval/B3_scores.json	6698	693a31a269bb67d963ebce448ea021e10a5abdc8467dadccbb56b12b157c2047	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/B_retrieval/metrics.json	7179	8420ce077afb1f499653c8993596cb9774960f5e89819f46d50c630ff7696415	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/B_retrieval/per_query.csv	7899	e27a2e1375acd5b6599d7916690dc7eca937a368b516ee9b0eba6f5fbe540910	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/E_assistant/answers.jsonl	13795	cb3c17ec44732ae026e7381cfef31786c1c750ac40bcd490c085a5593a8ba614	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/E_assistant/metrics.json	1291	3a9f4305d2d75badee90a1be7240b5c899abcc9c1c3314e1b287eed5c699c37e	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/E_assistant/per_task.csv	1169	7998c572469b59bf3af251dfedf00c71da648ca5e56d3b284079dd15a7408a88	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/F_comparison/F2_retrieval_results.json	3605	9f99544a4c371f79c723e9e0a5b31ae1b97cc8d30d8595fdc4ef9c29d6c2e298	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/F_comparison/F2_rule_outputs.jsonl	18752	dc74e8e4c5e2e459e72998b380401794f43106b75b9699e5602fb35f43eda300	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/F_comparison/F3_retrieval_results.json	4582	fec18a1cca45ae732ddd8411ee20d914fd28d1dba169c1e2d141f79a0c0e0cc7	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/F_comparison/answers_all_approaches.csv	9072	630ab3b762c122c9282d4a135d118e9c497d53addf8046a051ee43cff1a0c63f	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/F_comparison/comparison_table.csv	2377	f46ddfb5a86e5bb56c412f65b91129727d0bac9106f0b48d70fbb79d0b5c3a81	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/F_comparison/metrics.json	4127	444c52d44989929d643bcf477b1fab4d4177f75ca6e3fb25304952a7ce16b0c0	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/environment.json	6314	3888eb4bc3ba9994d67842b79f8f083f44133781a9dcf66771478ccfa366fbad	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/freeze_check.json	192	aff85f570afe68faad10d73ed4b60152f497b3e2c6aa440020daaad4592ae0ba	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/frozen_params.json	1059	fc550d85b4184c081b2fe1d99f9b02a27bd56ec166bcdbf92c95229475ca497e	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/kg_settings.json	903	f4ffba883a23295183ee7366f82c1c8ad7800fe328215a1898b0b6f9d628dc6d	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/llm_calls.jsonl	39176	785cdb2b540761605f9289011c530259ce581f46789c280b0f55bdee94c48a75	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/metrics_all.json	15470	db90b4d72ab67524741d3f1ecc3f0b39725937082ffebcb1e88619834d558e64	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/prompts.py	14343	65610ee66ec85e45e849499317ccaab6b6186c2d40b90b2757f9d098c6ff8628	intermediate development run (tuning), not reported
+results/dev_runs/devtest_E8/run.log	892	3ee855c2d8c7df57e99f0d5e34a81f223edf922d5612ee9685dfde8b1a501eb8	intermediate development run (tuning), not reported
+results/dev_runs/devtest_full1/A_review_support/checks.jsonl	9182	7a2829d1d1c8de147d0806b72dadeec9583578e53994ceb50d7c05920d8c5bf4	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/A_review_support/metrics.json	3138	02a1c7975666449f4ad4e006c9f2d7a90086239fb358d342b4f5fe03c67b2086	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/A_review_support/per_error.csv	1085	feb628d3f66b4729eeb3061eeb82fb4600a1bd43c2bf1fe2dabdfa923bb53120	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/A_structuring/metrics.json	4621	2e8d83150abe94dc741d6a2598e3f53796832431b73455981d6a4ee8c6109c9f	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/A_structuring/outputs.jsonl	26114	fa76100b9c47a4d8aaef0f8dc78f310d853a4df1dcc374fc5ba6075d1868899d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/A_structuring/per_case.csv	1045	3d8ab476339c82c40759c03f6986dd3d0d437c4ea5d3c6ae751fd160e66f46c9	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/A_structuring/scores.jsonl	6112	9ba1f3fba8fd709909b422283f12aa1e65c4ac748ba250a4843923e010f9c538	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/B_retrieval/B1_results.json	4583	202d3f03e456181219ecc862d79398391bba5354e01da85fc191359b860f7125	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/B_retrieval/B1_scores.json	6722	5b2fd1b7240f85ffb0dbd949614a05a45efdb1b73656f8a00550606429f04d71	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/B_retrieval/B2_results.json	6169	b284977247fe8e8a66c1870e3af96e0bb3e94734226e2c07361d0f827c1a76f4	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/B_retrieval/B2_scores.json	6719	a7bb29385a48ae2b1741357eea1cf21a151ed426d26a80483df6ce2892a9e262	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/B_retrieval/B3_results.json	6931	880916b83cef71eeedb547c41475af5bf2bf41cf8ceb10153c582e0c89132949	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/B_retrieval/B3_scores.json	6749	10597bb08564e5d7d849846bac0a06045f5952b533f04cc9e51648d91acb1dad	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/B_retrieval/metrics.json	6999	f2fbd03af793026b83b1015d0c01461bde1acb2c36075a3968fe875ad40e41dd	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/B_retrieval/per_query.csv	8005	f133d41938c995fec1bae9d050e68ca18342e78737d7d7b97c0efccf5721e757	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/clean/checklist.md	513	d7bf749efc6afba2b8a4b3d87767e8cd24c158000dbb371747f5757345ef9a99	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/clean/instruction.docx	37267	d1c1b1edd8678b69fc40fde9e7cb2867a1da23060a10b4bd42da396df5d5ad12	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/clean/instruction.md	1327	c8b382e195b35d1c12a862029281100dd4e4dd6e89cabe5f1524c46db14f7404	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/clean/pipeline_result.json	9555	e6b2186407e2afccbe4f994fb67a2cb510efde5b2825b81189d3c2219c50ae84	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/clean/transcript.json	2102	dc0f3d1e3303be0fa2ccf694688ca1e4bf2cd07372a32bcc6114b901a6d2dfc4	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/fixture/audio_clean.wav	1579706	b2b829a79171d34c4f078b1cdf5e54bb8dfa3cf0b37f0ce8cc5d7b64c8b88685	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/fixture/audio_noisy.wav	1579706	7d7e32c56ad0f837fc9379fcf0e261b797cce0d1f08186339b38e2766ffca6a2	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/fixture/fixture_manifest.json	1096	7f9d3025099783a1ad29229ca3d94304295d274e598532acdfef7ec341d87f85	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/fixture/tts_stage_1.wav	712700	5f8064f525d20fbb75798cbb82738e725b98f8605034e0dd2753f99726227469	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/fixture/tts_stage_2.wav	777568	461aae46f214b1bd681c9cb61fa3b9b1758ccb79b20c3d5387b62c4cd26b2383	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/noisy/checklist.md	326	d28e3615944bf362f965eee54205d81ce84b6d0628837d1d8c284821a4935380	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/noisy/instruction.docx	37171	29fb3f5758b272ae207b3783542e8e0ea6b5f3265fd5b1e6255c1dc2c167cc7a	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/noisy/instruction.md	1146	dcfb99e737446e1c08c40e9956bfe080531a58fde37d054de8ddbe7417f9db4b	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/noisy/pipeline_result.json	8351	baf615fe92ccde943e9b456dccf914f3b64ba63a6ebafc7027fa7cf876d84dc1	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMA01/noisy/transcript.json	2095	751d9065e971a493f865392a6a66ecdbded300c3dc9c178358bb28397f6069de	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/checklist.md	1343	f2b5bb019ffdc27e458ac5426e90eb627ed97314c05275ce1ea5a3fccb3d76ef	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/clip_1.mp4	165597	a3e8077af494fc79a3b7f9b9113b25593c327dea3fbebc07b4625d9cc916dede	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/clip_2.mp4	105708	95c48249c869b9cce18e76b4ac632db145dff68db897d63771fedf91f90788d5	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/clip_3.mp4	55436	98c9ab1409005c99f3bc936831a476b83d66939a635eaf2d668e993cb617f48b	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/clip_4.mp4	130046	2075d5b9d8c7f3c2708bcf75885896463e927ccabbd78202a83acba9be623c56	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/clip_5.mp4	104165	eb4e6db5249d677829dc553cf4e15c1cf860b039abf8adef287c552797347da1	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/clip_6.mp4	181421	58e14588a51f3a1cced65a7d00a8c49e21fd5001cf4631acd599a01051befe57	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/instruction.docx	334758	4fdeaf50300b9ce979784d4ca1e7654ae26c016ed527e3f6e8f96136ccb3c6ed	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/instruction.md	2432	c1683563400874d7b5826b352c28511352d1ae8e58f6054bab5f7952baefe8ac	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/keyframe_1.png	75205	42ed37d6b15a42ac1e518b0cf459a61580790732339a09b9d9555cdc084364ec	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/keyframe_2.png	80099	a87e02ad51db62b561670e6182f99a9c858bfaf4f59344dccec7985ace85acff	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/keyframe_3.png	80099	a87e02ad51db62b561670e6182f99a9c858bfaf4f59344dccec7985ace85acff	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/keyframe_4.png	78224	1bb7a10c46ce14c26264224ba878fe0633a2d26ff09e6133e26acf805db2c878	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/keyframe_5.png	78224	1bb7a10c46ce14c26264224ba878fe0633a2d26ff09e6133e26acf805db2c878	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/keyframe_6.png	84586	1d2d194412d106134fdbe8a71e477fae90610d380ca001d9e334bef344a6d9e7	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/pipeline_result.json	20338	56f0f7a533f93e04f516afba70e524d02f0410990ac958cd059b1773a144be99	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/slide_preview_1.png	65997	ddd97403f11a0a420898db890bb4969aa84f4df370ce7b40e8e4293d7579a4e9	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/slide_preview_2.png	70983	23b63d4e6a1e718eb82c2f82ecfc3f7e037c2e49b4195b4b561e864b01c0da40	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/slide_preview_3.png	58996	e78a0eedb5af7ec2502297da94e86c1ef9ab58d733b79761c70835191aef22db	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/slide_preview_4.png	68527	90c990fcbffec1cf9a2caee8a64eaf2a508bac17cc0e95729cd472a5e94dfede	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/slide_preview_5.png	66748	4512ea6db35fe2b2e7c951c201f3913939a5f89d8e52029ce5a769854286bc14	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/slide_preview_6.png	72527	98768eb29c108b42dc5eeaff374d217c704e8eb9caa21297346caeced07936ab	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/slides.pptx	333283	0c05e5402dd3965376966ebd6e44da2895ec1f83920879853c32c1bc24cd372c	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/clean/transcript.json	2724	495957e7ae96b45ddaecc39d666d11a476171973079c1043595123897a790faf	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/audio_clean.wav	1867238	cc44245af098f74c0f99ae2ac0979dd89682fc124b5319b7431583d0c9123151	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/audio_noisy.wav	1867238	959e8c9c88172038e26ded3784b56e1610ef53f7c2bbd0b941f4ab550293c5d4	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/fixture_manifest.json	2698	83887bfd69dcac47ccf3cf75b9b82d440142d8e7a7ebf14644c9b0678ca5f00a	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/ref_slide_1.png	29727	afd17d5970114073f35ec3101b311291759138d1ae6bd7ae69c4914d5a251acd	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/ref_slide_2.png	30789	c7893caf716af15e2c374856473917287c177cdf54e6cc854b09425c5aa7a3cd	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/ref_slide_3.png	33261	df5956b64a1b7f98dd032608cf8ac7bf98e7d100412386caf35a4e219c295f48	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/ref_slide_4.png	32115	6e6a6dd86985fbcf5883337b88693ac3d5bd3b282a0693924fc3e26420edf76e	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/slides_concat.txt	1037	f5126fc670f594d16044469364347ee315a1892a1e97a68cf8bd13015e1c2446	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/tts_stage_1.wav	422948	99a0e892ab88429f18cc99cd7e3c361efc9bc759e292a5486e7107e3f981ca6d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/tts_stage_2.wav	333752	1e93652194e287d83ec9bfe9caaa669412080b2413b2c83fb95bd17fdf4dcc48	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/tts_stage_3.wav	557408	01f4db39448ff6fc51006705cac8a143fcd9dab25d6f5086c7f91c8779fc4dc3	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/tts_stage_4.wav	396324	004765f8df062e3e1ed22ae3fbb9a9d71de5afe79b65e1ba3aae6a26bccbe495	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/video_clean.mp4	656867	f30b81e5be75377c1bc3899274ae483206af6a80a1a0314dafd6f19c3a4ad540	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/fixture/video_noisy.mp4	733192	3f49cf949a6f207073e6ce5430956a80fe7385da6340a34b391d2ede85e77a54	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/checklist.md	821	0cc098f41ebe0dde769563999468149ed586e9d78deff667c23536743c1dc7f9	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/clip_1.mp4	229294	7a2f9af20d549e0d35587d09d36987ec63ce88cc3e252f87da2a3a7bc1c62dff	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/clip_2.mp4	239994	dcb53f8ff4e92c4813447640afd00c51a9c73ba2389cfb576eb09ba10280317c	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/clip_3.mp4	109494	805a34cacbbdb6b62bdea61714c60c5747c10e5b524d5f84409d9f08d04f6dd6	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/clip_4.mp4	198872	473315fe195f824fbb85943cd2146032236d465d933a655dc14bb8f1dc73c4a1	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/instruction.docx	341392	e57382d49bd937d309e9a768b2b986ccb1c7a803d49ac27c1af260a4f61d7de0	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/instruction.md	1970	9a69a4cfb6b64865cba9b8365ddde0bb3a1834f1f22619efe36322e0101d80c0	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/keyframe_1.png	75205	42ed37d6b15a42ac1e518b0cf459a61580790732339a09b9d9555cdc084364ec	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/keyframe_2.png	86892	4c9ae999ad96be1de20b2f89a766aba9d96299dda067409f8e95cd6ba9421a9f	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/keyframe_3.png	78224	1bb7a10c46ce14c26264224ba878fe0633a2d26ff09e6133e26acf805db2c878	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/keyframe_4.png	84586	1d2d194412d106134fdbe8a71e477fae90610d380ca001d9e334bef344a6d9e7	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/pipeline_result.json	16012	1e30b6dd1a73006b17d08cb60ac84388af908d7beaed27d7e6c61990b8f03ddb	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/slide_preview_1.png	74364	d18f5fb0f25454a2be9bae41f5b1bbe8700727faa2aba5d7c2bcb3f2ccf8f78b	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/slide_preview_2.png	77747	6a4f7abc105ac91a289ee99a413df8f80f092866ffd28f7c888e71cf368a3449	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/slide_preview_3.png	61422	479132d2ce7654ffa079353c557ac4e14b4bf0adb4a9c800a167e4dce611afe1	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/slide_preview_4.png	62402	bf6b62001ea0ad4f06374f05287de9b402c81e0cef68fb6da8b1936aa3d23fb4	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/slides.pptx	337505	4877f236a7d63757d70a4570a8d115e95e8d2542a5203d9f0daa1a7424151bc3	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/DMV01/noisy/transcript.json	2728	39190abab872f8116aa460902ad4e02e64ea05edce9bbf9bf47b0a87928f37d5	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/metrics.json	1783	c966c6b613283e88ee1ea7699ad5ed4b185a870a23fe7a293450787077818f80	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/per_media.csv	635	c9e0bc5dc5da08dd9599dfd4935f1475e17474c070d270e6eeef0ac458d177ae	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/C_media/scores.json	9144	eb5ba18d2103e5fe7d649a52dabbae63f623c6b1f4378d479469c1670cd20911	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/D_workflow/checks.csv	12276	3e2c22761f8b8d2cd8ac7595358e8587c84bfd82120a928850c6b8295885fd1a	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/D_workflow/checks.json	18506	02c4373602396b640400a9826d4017a0e143cffad22f33636bfef362e5cd000e	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/D_workflow/metrics.json	1260	1ec657e427ad8560e5192139d32707abdfef985abe335c8a1c49f39e6d218612	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/D_workflow/recommendations_raw.json	6000	c69c2f8412fdba845eb15a127cdf8b8ce82f097b759d33384dcf0a14099beb9e	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/REPORT.md	7728	1b9bca01a8f901f5c57b1d81727fe1aebcfc70f185a38dc727adf2b31df6268d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/app_state/kg.sqlite	344064	5437c865ac40e28b6fa174dec4c189321b50cd4a11d16d0540e759538f708028	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/app_state/kg_ui_copy.sqlite	344064	2d26baa7569ebedc61ac71ded8eefcbc8f120a5031b6ea98278c442f338de546	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/app_state/qr/DEV-FOOD-01.png	516	cf70e272f456edb8808d9d8ea65cfcf5439241293b2ef9bcd6e9589207824ed9	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/app_state/qr/DEV-IT-01.png	520	1d1767527e314dac7ee0ee2c7dee57dc29fb5edbe18ac794e97ba09a90764b66	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/app_state/qr/DEV-IT-02.png	492	8fb53266dae17a5ba062ba7aae156744a2e2cb14d3ce8f518971b4bf4b323ffa	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/app_state/qr/DEV-IT-03.png	517	c159a7ba177610ad5e8ed998dae3b7f2a80d26a3a158a1a8ff1b06e81fbccc7d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/app_state/qr/DEV-IT-04.png	523	0ea412e2dfae19b5dde2c4cd9fb796ce0caecdd4d27c3990c7b7ca5a46384401	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/app_state/qr/DEV-MET-01.png	488	d4da2d40ae5aad61902abc68514beb29df898f72d7e078f054ccb988b83f84dc	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/app_state/streamlit_screenshots.log	3178	8c32dbcea3633e9063cde0df1cffd33d24b2bc2124e9aed820e286de1305850d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/environment.json	6427	170aa822d22be853eb66efbe98a7863d2a2a0e49d8125356526c44c5dd247c4a	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/freeze_check.json	192	aff85f570afe68faad10d73ed4b60152f497b3e2c6aa440020daaad4592ae0ba	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/frozen_params.json	913	d651c63cba0f1325355421afd6a34c7dfe8a0347901bd45203326c891f531527	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/kg_settings.json	903	f4ffba883a23295183ee7366f82c1c8ad7800fe328215a1898b0b6f9d628dc6d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/llm_calls.jsonl	141431	322b28c639dd17b47dfac5857d714e5035642fc3cf9792aaa675dbbcbd2a4040	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/metrics_all.json	21580	06a5357d69f7f72654181a3470092c359f808cb69d3667f29f7307b0e3841426	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/prompts.py	8595	e76575f005305406b7f8f986ab79169f9250c09627c3a5045013c2bcbd95d196	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full1/run.log	1981	fe7a9dc9ccc6b8e4dcf3040c469f57aecd36d1eba39184bb02a70c7c13b47101	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/A_review_support/checks.jsonl	9183	35a6c008d3cfac41b4ace46c48edfa05d43a6aa70e3d3b5c97c9dccbaccf7f1a	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/A_review_support/metrics.json	3124	6263f07c28ea1d119cac4e4c30e652a43c43e89166085b0e6909c3582feb1ec1	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/A_review_support/per_error.csv	1085	abe325a88a281dc48e65c39e8361acd2d7c1832c73b8d2e8d117482ea8fce8d7	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/A_structuring/metrics.json	4587	320695160b9bc637d7c9dd3efa82f97372ccbedc7d76a58cdf701bfd566a66bf	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/A_structuring/outputs.jsonl	23161	b54c0332bc0fe458f2fd00b498ae8b939188c662b6d50d04552cd6aa2c21e65d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/A_structuring/per_case.csv	1056	2bf9441d7a7ecc103be61dd6258c0ebb009686d4da1b74704ce9e808d9274e87	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/A_structuring/scores.jsonl	6118	5defdf59f08cf0211adef75b63a5d07dbf08fa7819331367b78c510dd1dd0078	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/B_retrieval/B1_results.json	4443	4ab203f017a7a81ee132c0d19a89e43a0e4c841efc051cdb5e54e86de4337d19	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/B_retrieval/B1_scores.json	6701	9dd8d5e489683895b1db4f7bd6539d0eaff2efc74329c2e113c3084eb24cdf0f	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/B_retrieval/B2_results.json	6163	e225b46ba9fff0d22f3cb12f49ede24eb6e28360410ef99388ecea5d44a7703a	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/B_retrieval/B2_scores.json	6698	92113aa97c0a2db6b8d1667189e65f20d3e0f9eee5ba740eb37d8f1ddffb3c08	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/B_retrieval/B3_results.json	6929	30fa757a21d8da68c36c75a3dd5dbaeb9b1f01fa9281d95d3d7427302459ca84	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/B_retrieval/B3_scores.json	6698	693a31a269bb67d963ebce448ea021e10a5abdc8467dadccbb56b12b157c2047	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/B_retrieval/metrics.json	7176	994f004bfa8b60bd7a20ae64224783a3fe74592f33562a00644599b155be2c36	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/B_retrieval/per_query.csv	7892	ad02cbc3f16adad1cfd663939a9208451148542bf38df1ac94f67f052d500692	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/clean/checklist.md	1135	4bfd86f37a3af1ebc0fb555820d88370febc2f8f437c60cb3bb0d78a692d9cc4	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/clean/instruction.docx	37443	e88609c89bdf22a9ca1337759ec47e387106ad687cbadc8250f050fb9664e3e2	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/clean/instruction.md	1824	28bc54bf1ee22ae77a8415336718e7075a339d8ab217d10efc415d85ecc15c37	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/clean/pipeline_result.json	13716	2f5e2dd253aaf2912a84792aa2a8faa647e1812bb48b160c9c39c28a86957a5d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/clean/transcript.json	2102	b8e720caf87c53a884fcf075fa33665440286d03d2ca4043614a049724d4a9a3	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/fixture/audio_clean.wav	1579706	b2b829a79171d34c4f078b1cdf5e54bb8dfa3cf0b37f0ce8cc5d7b64c8b88685	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/fixture/audio_noisy.wav	1579706	7d7e32c56ad0f837fc9379fcf0e261b797cce0d1f08186339b38e2766ffca6a2	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/fixture/fixture_manifest.json	1100	7b1a5da49ff5e32f84fb168e8a46fac689d90a5f41fa6f4af241d97cc64d23bb	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/fixture/tts_stage_1.wav	712700	5f8064f525d20fbb75798cbb82738e725b98f8605034e0dd2753f99726227469	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/fixture/tts_stage_2.wav	777568	461aae46f214b1bd681c9cb61fa3b9b1758ccb79b20c3d5387b62c4cd26b2383	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/noisy/checklist.md	456	33400ae34212f4d281cf5c2f8747a9e0b875cfa2265f5a351e14ab4e1e38319b	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/noisy/instruction.docx	37257	9b59f58789b4c1738553843968b34729d3d71267bff528c8b7d12e70273f4e74	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/noisy/instruction.md	1326	a75337cbc12d2d77785fe07cc0b42713164d8e3a63d6d51727f28df6385b8166	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/noisy/pipeline_result.json	9244	c8fc1f02f6dca90231f60cb555fa0ae32f31a834ef9de7fb1451416498e4afb0	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMA01/noisy/transcript.json	2095	18895e49ce5698c7a51be514b4a239426e8c571134fcf1ea1f185ccd96cdeca7	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/checklist.md	1278	c475978e1fac5cb73ab673765462c3b1e6cf132c2e02d789fcb630fa91d6a1c9	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/clip_1.mp4	165597	a3e8077af494fc79a3b7f9b9113b25593c327dea3fbebc07b4625d9cc916dede	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/clip_2.mp4	105708	95c48249c869b9cce18e76b4ac632db145dff68db897d63771fedf91f90788d5	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/clip_3.mp4	55436	98c9ab1409005c99f3bc936831a476b83d66939a635eaf2d668e993cb617f48b	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/clip_4.mp4	130046	2075d5b9d8c7f3c2708bcf75885896463e927ccabbd78202a83acba9be623c56	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/clip_5.mp4	104165	eb4e6db5249d677829dc553cf4e15c1cf860b039abf8adef287c552797347da1	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/clip_6.mp4	109511	ac008a7cd07df3fea65b8d0f4a096eb292e142ce4003deee4bbc4fa9ce66831b	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/clip_7.mp4	77529	88c11835c4afed0a374f0161a7b633622e762ba7b75ce9940cbac9851dc04d95	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/instruction.docx	489023	50a221a175674e748a25a2f52c51c0c04d0aafe25539b746cd52b2819b9e112c	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/instruction.md	2552	faf6f0d09c364360b22f4e3b574ee8638a6b87154ae73b07c8ee17cc0927f365	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/keyframe_1.png	75205	42ed37d6b15a42ac1e518b0cf459a61580790732339a09b9d9555cdc084364ec	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/keyframe_2.png	80099	a87e02ad51db62b561670e6182f99a9c858bfaf4f59344dccec7985ace85acff	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/keyframe_3.png	80099	a87e02ad51db62b561670e6182f99a9c858bfaf4f59344dccec7985ace85acff	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/keyframe_4.png	86831	b0bd2f582d06ca84440b33e2d828b37ba751f20dd47478fc498d3df7eb37e1d2	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/keyframe_5.png	78224	1bb7a10c46ce14c26264224ba878fe0633a2d26ff09e6133e26acf805db2c878	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/keyframe_6.png	84586	1d2d194412d106134fdbe8a71e477fae90610d380ca001d9e334bef344a6d9e7	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/keyframe_7.png	77797	a0acbd8664e6dfc8a7c3baa8620b60ad0e2a9819907f83ed7ab104930e627341	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/pipeline_result.json	21233	a4cf596b461cf979469a6a143c9c42d18abec6c56855586290d4f58c82c5e7b5	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/slide_preview_1.png	66907	38e57a2fbeef68567c228da59fd1a1c88f07a14044e7b48663e3d155b67fff52	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/slide_preview_2.png	70578	fa3be3fc116c34a952a41e98443a9b9460d210bd7d0c198c0fbd57e00a76797a	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/slide_preview_3.png	58793	4be78a7a54a1f109d95831170f18d660b6c9149b399fb65be02f203aed48fa5c	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/slide_preview_4.png	68247	6156d51d84e978ed414221358ad40c6e1e1b8cc43e28c3cf8cea5fbbc678d262	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/slide_preview_5.png	62920	404d14b6e8415461e2939d7a8e27182195a0ceef6c057e0594bd9393f7b382a0	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/slide_preview_6.png	64154	e409c92e10d0a7b1cf393302717c9d23d45eff4dfe04a9491ee7f885571cbca8	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/slide_preview_7.png	59137	855d751e1f479fcd18ce9a2cc0db973efff2352b21e2a5c17020433757ff33e7	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/slides.pptx	488709	9e4d2d12d42045a089bc02a6a790521c62e47026ca25984d298f574cbb0e057e	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/clean/transcript.json	2724	65758ad202e73612035cc2e8080c02f9ee04e5ae2360268375d64a277bfdd9f0	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/audio_clean.wav	1867238	cc44245af098f74c0f99ae2ac0979dd89682fc124b5319b7431583d0c9123151	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/audio_noisy.wav	1867238	959e8c9c88172038e26ded3784b56e1610ef53f7c2bbd0b941f4ab550293c5d4	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/fixture_manifest.json	2722	4649182f0b014a7e09e641b79c1004dbb809a638dc149f5adb4c7a6853b66d37	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/ref_slide_1.png	29727	afd17d5970114073f35ec3101b311291759138d1ae6bd7ae69c4914d5a251acd	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/ref_slide_2.png	30789	c7893caf716af15e2c374856473917287c177cdf54e6cc854b09425c5aa7a3cd	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/ref_slide_3.png	33261	df5956b64a1b7f98dd032608cf8ac7bf98e7d100412386caf35a4e219c295f48	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/ref_slide_4.png	32115	6e6a6dd86985fbcf5883337b88693ac3d5bd3b282a0693924fc3e26420edf76e	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/slides_concat.txt	1052	e4317adc5734db90f705cdfe9d524f6da0afbb1bac262fc2f1f6370f79c98aa2	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/tts_stage_1.wav	422948	99a0e892ab88429f18cc99cd7e3c361efc9bc759e292a5486e7107e3f981ca6d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/tts_stage_2.wav	333752	1e93652194e287d83ec9bfe9caaa669412080b2413b2c83fb95bd17fdf4dcc48	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/tts_stage_3.wav	557408	01f4db39448ff6fc51006705cac8a143fcd9dab25d6f5086c7f91c8779fc4dc3	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/tts_stage_4.wav	396324	004765f8df062e3e1ed22ae3fbb9a9d71de5afe79b65e1ba3aae6a26bccbe495	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/video_clean.mp4	656867	f30b81e5be75377c1bc3899274ae483206af6a80a1a0314dafd6f19c3a4ad540	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/fixture/video_noisy.mp4	733192	3f49cf949a6f207073e6ce5430956a80fe7385da6340a34b391d2ede85e77a54	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/checklist.md	812	db06dc896f96f4004e20e49024bbc64a63fad93e6c9ca240fae5b0563ad89f2f	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/clip_1.mp4	229294	7a2f9af20d549e0d35587d09d36987ec63ce88cc3e252f87da2a3a7bc1c62dff	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/clip_2.mp4	198717	86628fb33849cb57eb88bb6d12d9332417f3e23a156c943e9457dcb8d0b1030c	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/clip_3.mp4	150782	701872109aaa5c83bab4b5a1acedf46f378c75f84659b3cf30876d1d7de2bf15	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/clip_4.mp4	198872	473315fe195f824fbb85943cd2146032236d465d933a655dc14bb8f1dc73c4a1	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/instruction.docx	346440	bda9c81c0379ba59d036ee70318476d7861184861104de31d7d7491baba6fa2f	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/instruction.md	1908	05cdc5c80c5b20a38beb681aad5587c870feec56d219d73f17a6fd04371fb8e2	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/keyframe_1.png	80099	a87e02ad51db62b561670e6182f99a9c858bfaf4f59344dccec7985ace85acff	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/keyframe_2.png	86831	b0bd2f582d06ca84440b33e2d828b37ba751f20dd47478fc498d3df7eb37e1d2	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/keyframe_3.png	78224	1bb7a10c46ce14c26264224ba878fe0633a2d26ff09e6133e26acf805db2c878	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/keyframe_4.png	84586	1d2d194412d106134fdbe8a71e477fae90610d380ca001d9e334bef344a6d9e7	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/pipeline_result.json	15919	bee6047fa44c4242b51125e08118bd04b109492bc7c0d38b203eb40cf2cc39bc	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/slide_preview_1.png	68809	9728bb5ac6d4e045acec2601a8223f51f651be46dd5bad14277c023d4319be98	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/slide_preview_2.png	66698	65d7476eacda37bd3a305514eef7ec35fdab74401e3dc13098fa94f0d51ee31f	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/slide_preview_3.png	72288	f532f941d17fe34d0a095f58c163e175e3d075c45d4544cbaf8c5de1fd6f710d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/slide_preview_4.png	64337	9501d6900d12735a122f5ba8cefaa3c601e63b13813ac8658d0f59f3a779e087	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/slides.pptx	342563	78d67ebb626a8f76efca8a2a0777399e7be91797f245c5da07e937dc5120d8f4	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/DMV01/noisy/transcript.json	2728	c5f0cd0b6a7d1c2227684d7d85e1f8608ca0f952003d96e043b3eda4889a447c	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/metrics.json	1784	eada7f9700753517b4b60fb5e2f83e89614f34d5e7d47f6d24778541dd5a2ad6	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/per_media.csv	637	50d6ca13381807cd0d58399ebc69ee29bed2c913841b2dd16eee71183f0f8ae5	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/C_media/scores.json	9311	81fa8ccd09fad3b00c8dae2e39bd2f83e6d80dd303b24948ee6b62033fbe505b	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/D_workflow/checks.csv	12405	de5fbad9986114914bcd54d8945746a2567bffe5b3c79e01aae239e02c28cf8c	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/D_workflow/checks.json	18722	8199d7d784de1c0851a22976b718bc6a852c8173ad733d2b10393f3b3390e02d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/D_workflow/metrics.json	1303	fcde97b1a963501409cfd499fd79986d75d2f7ee4295f0c2ecbdd3845b80de9e	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/D_workflow/recommendations_raw.json	5588	073d46347714fa43a6f7cd1ce60afec192da5891415204c6248f4c5baae588b3	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/E_assistant/answers.jsonl	14188	7072c05ac679d3682bc73b7577bd887ef620732e94251504558494dbed3c7e29	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/E_assistant/metrics.json	1275	c6431462ff9f64e0eda596e4bed3d41cef4a559b7e828c6a8a259e4b49bb542b	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/E_assistant/per_task.csv	1320	8cffb9ce67335cba57981f2d021814b38e56a785896ee957855f3087a7f07c1f	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/F_comparison/F2_retrieval_results.json	3600	fa5b8869ea1f6f11f89381d94ccaefd206c71ff38c4fe33ff79eb05127378a91	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/F_comparison/F2_rule_outputs.jsonl	18752	dc74e8e4c5e2e459e72998b380401794f43106b75b9699e5602fb35f43eda300	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/F_comparison/F3_retrieval_results.json	4588	a81d0c47a26ab32f9842f1b1b74add37c56447cd5aacb74086fd5345d12a748c	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/F_comparison/answers_all_approaches.csv	9729	4f3d5b488904819d461de2c0d95fdc870b4b42ff4ad183f40869e5589a5962b6	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/F_comparison/comparison_table.csv	2390	321fc7fb1219f08671314f4c2a9897c44ecef1a0de935a051b4aa469bc5ed8db	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/F_comparison/metrics.json	4140	91a2524c2f0e7dc77dca502ee179e8573faf490f56dae11e23c5168b2731c762	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/REPORT.md	11128	155208919f80d8d3283330197276d860425e96cd1a0e8eff2f555245818c4672	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/app_state/kg.sqlite	339968	7b7b4ef265107bfe8ac711d44b16a2027817ad3a28ba878cc372c11ae0ee531b	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/app_state/qr/DEV-FOOD-01.png	521	edf36f6d559167444a61f90ecf24a0427c13556f0416af36f4068e1cfe177b51	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/app_state/qr/DEV-IT-01.png	507	b5aa615c1ca78ca8662d66a1541bba47cf1d126fdaa56e4f32e6f9985af191a5	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/app_state/qr/DEV-IT-02.png	514	1cd84ae40c9e8bd8c2b21ecc137b0f22ebd36d2161a5f141ed489cda32b615b7	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/app_state/qr/DEV-IT-03.png	518	e5ac15418551d36018e55575a95206ee8dcd8646e82f6c8672edbf7adad6961d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/app_state/qr/DEV-IT-04.png	513	b0cf2bbf7dab8df4cd03d32732a1d1f63619bf8b3f67ef8410c4d785ad8ab60d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/app_state/qr/DEV-MET-01.png	507	4aa7725a90a04a2508d61ffdae2e79f53c2a4f745b31723e61d6c56fe280782e	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/environment.json	6527	6ef8f63b7386e5f014c8ac8e20b5f38b3443447ff02749b45441bbae537e30ce	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/freeze_check.json	192	aff85f570afe68faad10d73ed4b60152f497b3e2c6aa440020daaad4592ae0ba	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/frozen_params.json	1002	b09f8d248db773fcca32fa972b9ff717113145ff31964f128b6d6c57cac165e4	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/kg_settings.json	903	f4ffba883a23295183ee7366f82c1c8ad7800fe328215a1898b0b6f9d628dc6d	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/llm_calls.jsonl	221560	8e50ef5cc751ef95af6ca5f29cdb4794bbeaf7548ca554b88f678773b966cf95	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/metrics_all.json	26325	3c3e5c3dc7fb60a141f487246b199f184f7c080416b9184d4a5a5be3b96032b9	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/prompts.py	11766	9daebbc829087d7011970ce3ee73f16f9ca21dba30c1b1fc1e460cf2a6c74f90	intermediate development run, superseded by devtest_final
+results/dev_runs/devtest_full2_p2/run.log	2490	6e9e7a590551650a2a58ab1ef02e099b0c92ab74daf2b63a0cdf36797259f038	intermediate development run, superseded by devtest_final
+results/dev_runs/tuning_20261211T151904Z.json	12851	dd9cc633adce6a812d8aebd413bb0cdda3b4306790417b16c9ee55041d452686	intermediate tuning record
+results/dev_runs/tuning_20261211T151947Z.json	12909	18fcfd640c6a46ed130761f8d52e53e2592bfa2f8ed38d207cba69cc84cc9d8c	intermediate tuning record
+results/run_20261211T160308Z/C_media/MA01/clean/instruction.docx	37396	c2e738ef8fda2c00db429a6d47f8fbd3190b0c3c3022f3c4d2fe17ebdcafcc22	generated training material of experiment C (binary; Markdown version kept)
+results/run_20261211T160308Z/C_media/MA01/fixture/audio_clean.wav	1588526	8988872f5d1e25058936d395dfb635df93d437f7d17d1979d06c0455f5465829	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MA01/fixture/audio_noisy.wav	1588526	c792ab4a09adcc3ca601dffb6ff262ecbe2bf8b82b006f0a44a7d53ed67c4ab5	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MA01/fixture/tts_stage_1.wav	760230	17b111d8e4c346de7bbe6075e020fb0b4982e7dde072490a8899fd55a01faa3c	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MA01/fixture/tts_stage_2.wav	739210	937da2e826a2bd7175490753104ab523ebc1456adbd7ee947f6ae7b54b0dc2ea	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MA01/noisy/instruction.docx	37320	4d710ca8dbaa87aa95fd4c9df243d11e1633be4b60ba07ead56fd679b4a25570	generated training material of experiment C (binary; Markdown version kept)
+results/run_20261211T160308Z/C_media/MA02/clean/instruction.docx	37664	b4b960574e38523fb9a4cf4245013cf95c0527906405f0bfcc22c3a0e2880a2b	generated training material of experiment C (binary; Markdown version kept)
+results/run_20261211T160308Z/C_media/MA02/fixture/audio_clean.wav	1612340	0a5f752aa9c08f1d3b0e0032e54e7d0c1da03d7e687772e53cfc2cf3885ed92d	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MA02/fixture/audio_noisy.wav	1612340	a2b8a3a8443f2f2d3b7370ba18d17b8361de64b4c7c771c5e2fb17cb38dad30c	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MA02/fixture/tts_stage_1.wav	630780	4eb8bfa7d4ffaa0b006aa3bc4d15a6bac92b1d8d19b3ebf08597f50764abb195	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MA02/fixture/tts_stage_2.wav	891698	053220d1ffe6db41b18e6e38ebb091b8f5eed5ace1d1232be5db55e7924b3f84	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MA02/noisy/instruction.docx	37484	6b3f873107cecc69ff4ded917197b2441060f4ffe05bfaa67c69d2c0f301244b	generated training material of experiment C (binary; Markdown version kept)
+results/run_20261211T160308Z/C_media/MA03/clean/instruction.docx	37350	59b595c3af32109e41b2ac0fa3ad6f009a7060c70c2512f90f235110b33625b9	generated training material of experiment C (binary; Markdown version kept)
+results/run_20261211T160308Z/C_media/MA03/fixture/audio_clean.wav	1652912	bfdece0fb075d59c9ad9f40268ee9189eae97e310999920a0298e0cacf6d2470	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MA03/fixture/audio_noisy.wav	1652912	bdddf3f96f4397419e7cd31d0b4cb7d186e8f241e7c90048eb6e67224f755035	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MA03/fixture/tts_stage_1.wav	695882	1c8e8b751d0202c742b683a4d093e57b0a921883fff4bd2bd977620ab1653339	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MA03/fixture/tts_stage_2.wav	865984	3ecabfbd1293ca66a99c7d3c73f14f8d3f5b7ca980820583362174edd9765eac	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MA03/noisy/instruction.docx	37495	867bd5e11900968e7174dcd6f741fad82b151bb1ebb4332a1096b1d8077c6fc9	generated training material of experiment C (binary; Markdown version kept)
+results/run_20261211T160308Z/C_media/MV01/clean/clip_1.mp4	636482	8791c03eabf3bca6d96dfbdae82d6aaea858c46b3724e8e0e53d23d1ea112e52	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/clean/clip_2.mp4	601141	8e304ca6a5792da54649e7a00f4191b42078d0c6210be976804a8e404de676db	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/clean/instruction.docx	208158	4c3749ba2ef1630c98b6f64168dc87df8227a78c025ddeb21c9175b7f8244a1a	generated training material of experiment C (binary; Markdown version kept)
+results/run_20261211T160308Z/C_media/MV01/clean/keyframe_1.png	101438	58fd65b633040c9e3982b908ff50832fc04825f4eec8945c488b35661b6e20a0	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/clean/keyframe_2.png	80147	5875bf35aeaafeace075cb9c85a8766deeb0f2085b4a635f8f17e79536e6251d	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/clean/slide_preview_1.png	69705	bc7cf1cbb5125446e9e72d0fc2056056aa3c35f516baff5d9586a2ffb39d2d77	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/clean/slide_preview_2.png	66086	ed70dffe0e8ff7a21e1f5a8c58e1243b7dd7b4d6dac4c84540911e1ff9917e51	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/clean/slide_previews.pdf	152678	1d6decf45f3b28ceb3efa26a442b9efee50ffd2e27cca41ebad2ac01d7da2ded	generated slide preview of experiment C (binary)
+results/run_20261211T160308Z/C_media/MV01/clean/slides.pptx	201872	62e54472198b62d165e6d779ed09a6e047731dfb8b9bf13ba4e0b7dcd687c037	generated training material of experiment C (binary)
+results/run_20261211T160308Z/C_media/MV01/fixture/audio_clean.wav	3334886	241bc011e002ce8916bc302682ce63ea7406e0fd6950fff9c3020508af456861	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/fixture/audio_noisy.wav	3334886	a8c9b48dae6f4f660c63b35a34afefb66ca93f416927c2451fbd99caba069f85	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/fixture/ref_slide_1.png	35596	6542a94e9c8aa1323a5afb0253b99e67aa2fc2c8b8d1b67029fcf0562359a595	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/fixture/ref_slide_2.png	38311	8e987def9984f3a086a44cde70386f643cc01059d926e94b757593ff4e263ac2	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/fixture/ref_slide_3.png	36952	222d38539582e6e3b265885643198feac56fa413cde7cd9f14ec3ee5a3dab956	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/fixture/ref_slide_4.png	29053	d772d35dc5cd9fa24c1ec704b7c190b49d1561797381b188016f08761089df73	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/fixture/ref_slide_5.png	36976	31105bf0543ffcc9bbb2edbf9888c5edb3b8f5f4596bc4d80e3cee4eece35f3b	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/fixture/tts_stage_1.wav	574500	fc0d6aa29923dc75c78c270bc4108df521094bab0fe4e107adb775ce8c3fbf8c	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/fixture/tts_stage_2.wav	716216	f37a329a65c2e892974bb5d8a7e302276b4e0df172d5dbdad6dfce1c6d8c4307	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/fixture/tts_stage_3.wav	679490	a842e30d453247ad2f07784b0384b9c2ceff43b04808b81f1cec828a6ff01b31	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/fixture/tts_stage_4.wav	576928	119fa0a36300f8b4e5caf1288f365531cdbcd3f83ab5ed4638a321a0889f79b6	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/fixture/tts_stage_5.wav	575868	6d2c332b7f9876a05bbcbf431278487fe1478e5d4f6021bedebb6473ef719650	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/fixture/video_clean.mp4	1224919	f729dd7ccaedd8d98ea34dc12948b6b370b5b072aa870a678546d84e5ebf590b	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/fixture/video_noisy.mp4	1312219	b7b5a581a65826e80e3da2037d4cffc8b0f3f5295d869d721659fcaa3727c121	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/clip_1.mp4	241179	bdff0da11968ec004312822c6c9f315ea4b9888667044ef6648152a5cac4a653	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/clip_2.mp4	237276	cf650f2f654d42e2724007c0fa107ffa57e41565b6f68e8a79d830c90795fc33	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/clip_3.mp4	95345	ca7fe2f453b180e6fd16d984edb38927bfb2d16f398fed4b429baba13970ea38	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/clip_4.mp4	139875	36ecd7516f89821947628fa5a097e45cd172f0aca0940161ecc602d67ed80675	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/clip_5.mp4	621277	252687b43175ad900a7dfc6a13b268ba4bced3e33ccd8b6c3f445ccece285b4a	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/instruction.docx	461019	c0580afbf729e891ed5cc558b9480ac2cb4d75b598c34f59a92f097f8ed192da	generated training material of experiment C (binary; Markdown version kept)
+results/run_20261211T160308Z/C_media/MV01/noisy/keyframe_1.png	86880	25389b801589b3ee6fef594bfe3a0b25ed057933742ddcf93559534a01691f70	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/keyframe_2.png	101438	58fd65b633040c9e3982b908ff50832fc04825f4eec8945c488b35661b6e20a0	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/keyframe_3.png	90403	cad2dce09d645f2dc91fd0ebf351ad0d399666e1fdf2b9170049e1b92f0bf459	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/keyframe_4.png	91077	dbc79aa03efc3c2344e58cb199578d817eda00099dad37f3fb67b719828d9e11	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/keyframe_5.png	80147	5875bf35aeaafeace075cb9c85a8766deeb0f2085b4a635f8f17e79536e6251d	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/slide_preview_1.png	76784	3f23c05a191eca3730e7bd8cb4e7c23a6e26b234b9131902e856d576e5005a11	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/slide_preview_2.png	83507	0c4a7eae763c78c70f24f35b39e0917cb4567aa294964e9f24c1cac231758c8a	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/slide_preview_3.png	82109	6b75d28509ca78ebbade8890a74eb1e4436d59a6abf32cc296cb503990031976	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/slide_preview_4.png	81469	e861659ea4d0ff8304b670cb40413475b48f17d3c81b5611c56d1921a0411da3	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/slide_preview_5.png	73302	a8959a39a78d3f49f25cc1d770fff16792f44c00105b6070dd11f5e666881550	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV01/noisy/slide_previews.pdf	440469	0b624994dd3bd48fb271a7887fc02f118e8d587e81e40ba329c5e2fa59d351f7	generated slide preview of experiment C (binary)
+results/run_20261211T160308Z/C_media/MV01/noisy/slides.pptx	458616	ec85adc07b0b836d142bbc659bd433e1d3a90789d2905357b9ccfc6b356bbfb5	generated training material of experiment C (binary)
+results/run_20261211T160308Z/C_media/MV02/clean/clip_1.mp4	104477	60b531b410d648937970a0b2e5dc61eb0adf5a548a7f004918be2cddb5e1adbc	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/clip_2.mp4	84753	8b02a3de4d3f8efaaa8de425dbb88394d4c60788c307a90c843f5c53df65e800	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/clip_3.mp4	94596	94d3e5c0bb62242215bd32dc1a1187de94d06ce86b8b1e0caa7619905ec733dc	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/clip_4.mp4	229793	fa432a9b8a3665d56497ee0bc5468b1cdc32dd4da55e0c142b716b0f5f0846e4	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/clip_5.mp4	105605	d4dd349e644177eea04271c9a10db871211eea5145d76b4190406fc1e41a43e9	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/clip_6.mp4	74405	af369e2c4dcfb6c0e8e1778401c1a0cf3a9c2adb195fad5470c1bbd7f2d3480b	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/clip_7.mp4	84435	267cf87fd40b65b72e480328b954367645b1d11092e2e28345f9417ca283bc1c	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/clip_8.mp4	627471	191db0cd9be9d7c4eaf4b6066d7779251f75cc6773b400e939552792bd82cbb4	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/instruction.docx	541514	87fdf2af20483706fa865db474f7c5ec0acd0a850929be7e27391de3a9180e9b	generated training material of experiment C (binary; Markdown version kept)
+results/run_20261211T160308Z/C_media/MV02/clean/keyframe_1.png	90271	9ffc540e9fe851c9000086cc698a87fcca8882dd3848321fb788ad318404286f	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/keyframe_2.png	90271	9ffc540e9fe851c9000086cc698a87fcca8882dd3848321fb788ad318404286f	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/keyframe_3.png	87885	5c8577ffbd214dfc3e5ad87c1b03ec16ac93cfbd7977c36bbb5d7499cc94003e	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/keyframe_4.png	91132	878c9c5a19e75443afd307023818abece51af0b51768dd1d36e6aea4f4197d8d	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/keyframe_5.png	83924	e980ad581a4e128d7eb2ad434dd5c32fc492583b0451beba63ee9b552585def8	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/keyframe_6.png	83924	e980ad581a4e128d7eb2ad434dd5c32fc492583b0451beba63ee9b552585def8	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/keyframe_7.png	94581	c2432ce9a3e3481121aa5862e350b3f46ca5210879062256ae59c0262cc724e0	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/keyframe_8.png	87268	94731ca9a0a8b8cba34965988e4c8be22458e43d4f3e75e0d3103c765e77daa6	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/slide_preview_1.png	68704	8c348099d3fa97ab5cab170b33ed47e290f0ec0b848f1db7cf513869fda844f5	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/slide_preview_2.png	66948	252b0b046ea2172843e26f910ec81b6f798d80432e149040cf9116fa4d72116d	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/slide_preview_3.png	66619	c2b126e8cb2679bff480408cff3f0fec181f7f342ddfea25b6f9eb2d6a78b703	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/slide_preview_4.png	78093	c7b6d1134ef711583387894dd18ad4345d48356a886705896481865e9d2ff19c	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/slide_preview_5.png	71342	6af098dfe8a61ccdca43f5691535db9954e1d059d878925052b84f2d404facf0	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/slide_preview_6.png	65277	35f8be324b9a0ee1dda3a2a92cb62bf2cea4d18e89ec151d88e8edfaca276ba5	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/slide_preview_7.png	64697	5803635b0c5e3e03d5450953ce09d7de984a0fa6e775cd29628c216a17a566f7	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/slide_preview_8.png	65668	1391fd8d723268c46462ad5a7907f53200a5ae88f71a53ccfd10f6171888db3a	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/clean/slide_previews.pdf	602349	1662a762b976db56b8a3bc1876595d5213d3d353b7e63d105943c685ca8f1cd7	generated slide preview of experiment C (binary)
+results/run_20261211T160308Z/C_media/MV02/clean/slides.pptx	542403	357dbc6eb73433158c3d0b5faaded18f513e2373a0fe12a2eb4e386466da83cd	generated training material of experiment C (binary)
+results/run_20261211T160308Z/C_media/MV02/fixture/audio_clean.wav	3455720	35493ca9998de336f2a4555c5cf764036aa96d0743408d1461111fc3808bda8d	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/fixture/audio_noisy.wav	3455720	55652c09f1a12122d534274e2d3f68cc8ca1ba30d3093e391b79dcdd808422e2	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_1.png	36395	dd5d39b3512c119fc10b7c31195345c8cf0aaf9b418df98c7deb3fde8e0a408f	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_2.png	35883	bf1431d9934bd76679c61818f4fe40466c55bf4d31b3f31e62c8aaf6e7ed7b8a	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_3.png	36837	27cf0c966c4545a1e8a85f9fb5da036559a84fe8808c7599025a2b98249481f0	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_4.png	31768	2f451ec2af83285f08482e3cd28a1a3131b3b7224da53157fcbcc669c593c56b	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_5.png	38192	78d47eadd1c1ff1a309d7c967946ab269b507c93d0ad729d44ae294a2f2afbd5	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/fixture/tts_stage_1.wav	626212	6ddcbb212360d045880e12f1cc0e0cda9db4a22a83248a443c230b0336d71afe	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/fixture/tts_stage_2.wav	893286	1961801b7217c73fdff20b1ad6c4b5aab90ddef2bc2ba4df1414c5aee0f89ba8	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/fixture/tts_stage_3.wav	503200	92290e2c4c2c082d5cf72b2d3a165d761c6181bf0fcacb17b6295c0786ba3aeb	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/fixture/tts_stage_4.wav	563616	e1c14bcb787687ccc7092c7cca3577ed8372ffe78b54da04ec01e3ab755299c4	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/fixture/tts_stage_5.wav	658336	aea0e1b5c567ba3f9c7246f046e4b9e3fb6aea110762edab9840ce200da21ffe	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/fixture/video_clean.mp4	1295058	6371aabdbd37ff3626edf61500364db2f9c8daeb133446da429b2046ce2f4591	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/fixture/video_noisy.mp4	1381624	2832af45d8470e61fc783e3c7b1170d27eef8c9bc01bfb1aa7bb20056bd011ef	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/clip_1.mp4	361151	343187804b36f64d880e6e46912e91ab533dc702315d73d25b2e35ea04593aa6	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/clip_2.mp4	225599	3f416bd8057712e3dfedc637dfd47dd420267888e52e718d469768b05960972e	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/clip_3.mp4	75731	c070d2d33730d0632a83c1adb5f93ba12807be0aaa02515aacae9404fc496caf	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/clip_4.mp4	236280	47c6899d0c2cf0f34bf9bf5e4c7cd254f955bae12dd321b2e0eda0e7b9612766	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/clip_5.mp4	263096	1bfd533b757887245ada5bfe5c377a88b1c506604c61a142b021cbbe2d7fef22	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/clip_6.mp4	289238	9a9f47bf2f3caa6b51643c1d94ec00578416bb5a6edba2439b372f90c6ea9692	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/instruction.docx	470762	6eb9c853b5b95c59f662e55f8019b03bec97592ccf83990f53c9a955766a6ead	generated training material of experiment C (binary; Markdown version kept)
+results/run_20261211T160308Z/C_media/MV02/noisy/keyframe_1.png	91132	878c9c5a19e75443afd307023818abece51af0b51768dd1d36e6aea4f4197d8d	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/keyframe_2.png	83924	e980ad581a4e128d7eb2ad434dd5c32fc492583b0451beba63ee9b552585def8	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/keyframe_3.png	83924	e980ad581a4e128d7eb2ad434dd5c32fc492583b0451beba63ee9b552585def8	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/keyframe_4.png	94581	c2432ce9a3e3481121aa5862e350b3f46ca5210879062256ae59c0262cc724e0	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/keyframe_5.png	87268	94731ca9a0a8b8cba34965988e4c8be22458e43d4f3e75e0d3103c765e77daa6	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/keyframe_6.png	102610	72618786c58791bd8a7930e47860486e1101128e15f136d494f75c820edb116e	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/slide_preview_1.png	82720	bfc07873ccbdb82dae7eb2d1b871ad782c37259b0fc4a8cd57c52a362256d834	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/slide_preview_2.png	76275	9da21bab99c3ee776e355308b0a423ab3ea87b57d48ac6ea0e6ee2164bf4dc5b	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/slide_preview_3.png	62390	09f1647bbebd6af0381348375360b34b09b8b0a400310950c16bf34f9fe0b97d	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/slide_preview_4.png	74581	c58a014cc4a90b682021d1b9e5c44b53b0f0f8b1c2c086379ca5e4c82b739da4	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/slide_preview_5.png	77026	702841527fe34575d7a9b121c7d95bb3f92a98acb9d30ccc0b7607bbb863ffc3	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/slide_preview_6.png	75298	8dcd4e39169a064c78ad3c27b9413ee18bb8a95e91df6f014453383a4a3fce35	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV02/noisy/slide_previews.pdf	499286	01c1483bdb0a2c88123dd7439552ba48073560d5d2a1f6c0a2fe992a8cccad94	generated slide preview of experiment C (binary)
+results/run_20261211T160308Z/C_media/MV02/noisy/slides.pptx	469342	af9296aa161705f8c23ef3486ef993b173332d0a058d62696f1611087fa554de	generated training material of experiment C (binary)
+results/run_20261211T160308Z/C_media/MV03/clean/clip_1.mp4	266696	ea16b75a1cb72d045feb7d65f3a5aeb2fe9bed6020a61414a7929bbc49b09826	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/clip_2.mp4	54602	2dbb01fe5d186ed9f88b8879995349d64335dff89db5cbabf3a293881b72a958	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/clip_3.mp4	120448	b8963fe149803b9e8c0939c682a46b1b930ba30bcb7f97c17b1df3509298f869	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/clip_4.mp4	153777	13543ae8058366fa9199dc8cdedfe07777804cf9823f57ea7dec4c9ac3f94240	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/clip_5.mp4	83298	8bb859a8478329382766acfdecd01d1c53a3d7dc3ee76438a96dea78dccc3ae0	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/clip_6.mp4	439658	c917c1443efc6e1cadd3c90655b2f129b35cff945f1c9772f003e0a6875830d5	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/instruction.docx	439330	9c9415343d739fb0d56b586d81baa771fd3a91400219c05be415e233891e8a0f	generated training material of experiment C (binary; Markdown version kept)
+results/run_20261211T160308Z/C_media/MV03/clean/keyframe_1.png	86491	2ec83721c73ce4cfbd66d391b17ddfed9ee1102b9840121a38e09d9ce0f04629	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/keyframe_2.png	86491	2ec83721c73ce4cfbd66d391b17ddfed9ee1102b9840121a38e09d9ce0f04629	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/keyframe_3.png	79185	72978d9294c0acbeb090358a136e32a162052d8b1bd0ec37c2ee96bbbfe3f132	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/keyframe_4.png	88118	fc9eae184a8a828dd304c96e9a38f6c267e58c62174319d8a1a9abfbb1c59f86	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/keyframe_5.png	80184	237a3fcf9d5c517b7178a4ae57ff4002e4ac3e1ad5bed18c3c56c2332e0b9c37	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/keyframe_6.png	94027	5ca518496410ddb180a2032090dc7725a80c113c00db69c6f4ad7f1ec3ef68d2	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/slide_preview_1.png	87496	70ed573e6d26fc0d4021b08183cc8bd9536ad111075aca50eca493d6fc686cd1	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/slide_preview_2.png	58833	6f0db9626051a26d3eeaccdc1d01f37cf87b5080bbf4ea4ae204ffaa4c2c7d4a	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/slide_preview_3.png	66908	68980c4218d10fd071c09a5295750000e08387a345565b1337fbc91101d740e7	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/slide_preview_4.png	84751	c7c816a41365263fa9c7a11ce3392c348e8d9a107354ac8b4ab9a4d4230f4169	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/slide_preview_5.png	67310	46cc4c60e848030517be586ccf7ab56f0dbdfe1b5b5d5bda9e360a700dc083cf	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/slide_preview_6.png	78367	75864b03b06fcb3b00e41b08768bbee785a378e0cfee5ae6853bb4f0f0daf9db	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/clean/slide_previews.pdf	499196	e8837b959bbc3645c93185decbc8f53968f24aee6445bc21d29eba8d2dd932ec	generated slide preview of experiment C (binary)
+results/run_20261211T160308Z/C_media/MV03/clean/slides.pptx	437988	2169e54b7a0a298019ad037d5ed6ce1d75f9635da566024dbbbd352a0d50b40f	generated training material of experiment C (binary)
+results/run_20261211T160308Z/C_media/MV03/fixture/audio_clean.wav	2876246	c8df1214bbd31af9f4c2c44eba7f26f61a0c855544c29c93b29385cfa9a9b4eb	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/fixture/audio_noisy.wav	2876246	bfe0785f5fbdefa73f727690b1c625b12d6bb871ec14c7fe7f47578291f33e3c	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/fixture/ref_slide_1.png	34740	e35b533409924c34f4903ec11780781d0ed187a696c82e656125c5932c9e64be	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/fixture/ref_slide_2.png	34541	360c080154fd643ed04447d5a0bcc1c7bd494078690194135e25dacfabea7211	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/fixture/ref_slide_3.png	33368	4f3eece75621423faf3fa8c50dc3e6815dc82e1ef99f82a12f45b1cea5f649f7	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/fixture/ref_slide_4.png	34804	8a60404c0cb1f190e38211cec9c4d5edaf1b9b5db00a7aa8f2fc716cbbc6c3d2	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/fixture/ref_slide_5.png	33511	294b55e1d41927c54f9dbad2acd839c17bf4a75809dab933d6d8ae41e0f21722	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/fixture/tts_stage_1.wav	519952	a1809e6cddbc79afccbfff91afb6fae7cc571e9df488e5f7f45b9a10a8d6c2f0	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/fixture/tts_stage_2.wav	511868	1fe2a711567d7a24ef71eaaea018edee72d5359cbe534ac55b6e981cb204c345	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/fixture/tts_stage_3.wav	558864	e0c164c079a9b6363b331e62f86059d18267a5f2e9e3dc62695c0f59ea622d26	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/fixture/tts_stage_4.wav	583952	0002883c77a24ff3a8f0f21d931ddb77a86d7b610ee5d99dc6c1683c6bdda34f	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/fixture/tts_stage_5.wav	490818	c4c76a50f8f20cdf5afbeb9ef469e66be91717f70c75f2f2151621180e8d8c7c	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/fixture/video_clean.mp4	1041681	07ee06df6692a8473b4e7691fd6ee470bdefced2e3196a9fc7cc8f60e02ee7eb	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/fixture/video_noisy.mp4	1134293	3b06a79c0569f60461bde564a7905480ac95f6f9744b5114013fade27eed9e0a	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/noisy/clip_1.mp4	902741	b35f0bed50af930f04c3360a041e669de0e285db83497302bc73d12779b2479d	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/noisy/clip_2.mp4	231224	4b0554be9fb215fd373454dcc750dae7844c4a811cfb9ae39aa7dd87f2a7bede	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/noisy/instruction.docx	204683	0a837d6f9da1df569d8d0d5ecffdf17723e95f1190c463f3d64d7e7ea124903b	generated training material of experiment C (binary; Markdown version kept)
+results/run_20261211T160308Z/C_media/MV03/noisy/keyframe_1.png	86491	2ec83721c73ce4cfbd66d391b17ddfed9ee1102b9840121a38e09d9ce0f04629	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/noisy/keyframe_2.png	91103	d7a3c9fad5c838118b333e67486433acd0d1b30b4bd589590b1616b361d9caae	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/noisy/slide_preview_1.png	77429	662ab37a5d633920eb99b5153f220c29229144a37f6a824bbe7b561bacd4af53	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/noisy/slide_preview_2.png	68627	2608ebfa8a7719d88d2a024414ec75b1864c3d512f5392fd97466a35adb81410	synthetic media binary of experiment C (regenerated by the experiment)
+results/run_20261211T160308Z/C_media/MV03/noisy/slide_previews.pdf	165324	760706dfbf0aebf8fa9e53b0a3409e06e7343a930942c627afb56eaab37cae05	generated slide preview of experiment C (binary)
+results/run_20261211T160308Z/C_media/MV03/noisy/slides.pptx	198424	e2502f6e965df4c04465dc0bb5835a162c1003f522d5780f3a5ca7313979ae3b	generated training material of experiment C (binary)
+results/run_20261211T160308Z/app_state/streamlit_screenshots.log	3082	617c45b828ab794ff8bdf86ae94264d59c8a398ef78ae4af717a25cd7f5af472	Streamlit server log with local and external network addresses
+results/run_20261211T160308Z/cloud_model_comparison/cloud_calls.jsonl	1240370	aebaa8df20cae40630012ddfbf32018b2add3651f757571bf3fe40f449cdadfa	raw Claude Code CLI call records with account and session metadata; model outputs are kept in A_outputs.jsonl and E_answers.jsonl
+results/run_20261211T160308Z/cloud_model_comparison/cloud_probe_call.jsonl	4605	0399bb1c890e5e28124fb427e4bda98000712cf9be7b780b4eb4bdef3abdce8b	raw Claude Code CLI probe call with account metadata
+results/test_logs/pytest_20261211T160300Z.log	99	554807a22bea3efeebc4508562865542a15ff3c84a09100f4090651d65e23fe4	local pytest logs with machine paths; tests are rerun from tests/
+screenshots/dissertation/E1_mobile_home_and_voice.png	274337	9ed6dc172016353059ce2b28442572f3aee7b86041c01a61ac472a81e458f4fd	composite figure of an earlier manuscript version
+screenshots/https_check.txt	728	2cf03b9155051cb529b702dbc9d8a6a35952d2af9ee7c26d93e7da0df4c7a7c4	local HTTPS check output

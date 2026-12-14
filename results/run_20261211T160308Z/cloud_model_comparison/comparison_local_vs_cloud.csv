@@ -1,0 +1,14 @@
+block,metric,local_qwen2.5_7b,cloud
+A,completeness_mean,0.9714285714285714,1.0
+A,lenient_content_micro_recall,0.7848837209302325,0.9738372093023255
+A,forbidden_claim_rate,0.0,0.0
+A,novel_specifics_mean_count,0.36666666666666664,0.4666666666666667
+A,missing_information_micro_recall,0.4868421052631579,0.8157894736842105
+A,uncertainty_preservation_rate,1.0,1.0
+A,"seconds_per_case_mean (cloud: concurrent calls, wall time per call)",26.435681850005253,16.79726242776184
+E,key_point_coverage_mean,0.5555555555555556,0.8576388888888888
+E,required_source_attribution_mean,0.8333333333333334,0.9583333333333334
+E,citation_precision_mean,1.0,1.0
+E,forbidden_advice_rate,0.1,0.08695652173913043
+E,answers_without_novel_specifics_share,0.0,0.0
+E,abstention_correct_rate,0.8571428571428571,0.9642857142857143

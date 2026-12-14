@@ -1,0 +1,195 @@
+{
+ "n_cases": 30,
+ "fields": {
+  "facts": {
+   "micro_recall": 0.660377358490566,
+   "macro_recall": 0.6666666666666666
+  },
+  "causes": {
+   "micro_recall": 0.6666666666666666,
+   "macro_recall": 0.6833333333333333
+  },
+  "actions": {
+   "micro_recall": 0.6447368421052632,
+   "macro_recall": 0.6472222222222223
+  },
+  "outcomes": {
+   "micro_recall": 0.3333333333333333,
+   "macro_recall": 0.4
+  },
+  "recommendations": {
+   "micro_recall": 0.875,
+   "macro_recall": 0.8555555555555556
+  },
+  "missing_information": {
+   "micro_recall": 0.4868421052631579,
+   "macro_recall": 0.5055555555555555
+  }
+ },
+ "lenient_content_micro_recall": 0.7848837209302325,
+ "completeness_mean": 0.9714285714285714,
+ "completeness_full_share": 0.9333333333333333,
+ "uncertainty": {
+  "preserved": 24,
+  "violated": 0,
+  "unmatched": 6,
+  "preservation_rate": 1.0
+ },
+ "forbidden_claim_rate": 0.0,
+ "cases_with_forbidden_claim_share": 0.0,
+ "novel_specifics_mean_count": 0.36666666666666664,
+ "cases_without_novel_specifics_share": 0.8333333333333334,
+ "missing_information_micro_recall": 0.4868421052631579,
+ "timing_seconds_per_case": {
+  "n": 30,
+  "mean": 26.435681850005253,
+  "median": 25.34403477102751,
+  "min": 19.762878332985565,
+  "max": 43.05969666701276,
+  "total": 793.0704555001575
+ },
+ "parse_status_counts": {
+  "ok": 29,
+  "repaired_truncated": 1
+ },
+ "truncated_outputs": 1,
+ "generation_tokens": {
+  "n": 30,
+  "mean": 794.5666666666667,
+  "median": 751.0,
+  "min": 573,
+  "max": 1400,
+  "total": 23837
+ },
+ "by_domain": {
+  "food": {
+   "n_cases": 6,
+   "fields": {
+    "facts": {
+     "micro_recall": 0.6666666666666666,
+     "macro_recall": 0.6666666666666666
+    },
+    "causes": {
+     "micro_recall": 0.7272727272727273,
+     "macro_recall": 0.75
+    },
+    "actions": {
+     "micro_recall": 0.5714285714285714,
+     "macro_recall": 0.5277777777777778
+    },
+    "outcomes": {
+     "micro_recall": 0.3,
+     "macro_recall": 0.4166666666666667
+    },
+    "recommendations": {
+     "micro_recall": 0.9230769230769231,
+     "macro_recall": 0.9166666666666666
+    },
+    "missing_information": {
+     "micro_recall": 0.4444444444444444,
+     "macro_recall": 0.4444444444444444
+    }
+   },
+   "lenient_content_micro_recall": 0.7638888888888888,
+   "completeness_mean": 1.0,
+   "completeness_full_share": 1.0,
+   "uncertainty": {
+    "preserved": 5,
+    "violated": 0,
+    "unmatched": 2,
+    "preservation_rate": 1.0
+   },
+   "forbidden_claim_rate": 0.0,
+   "cases_with_forbidden_claim_share": 0.0,
+   "novel_specifics_mean_count": 0.3333333333333333,
+   "cases_without_novel_specifics_share": 0.6666666666666666,
+   "missing_information_micro_recall": 0.4444444444444444
+  },
+  "it": {
+   "n_cases": 18,
+   "fields": {
+    "facts": {
+     "micro_recall": 0.6166666666666667,
+     "macro_recall": 0.6296296296296297
+    },
+    "causes": {
+     "micro_recall": 0.5517241379310345,
+     "macro_recall": 0.5833333333333334
+    },
+    "actions": {
+     "micro_recall": 0.574468085106383,
+     "macro_recall": 0.587962962962963
+    },
+    "outcomes": {
+     "micro_recall": 0.36363636363636365,
+     "macro_recall": 0.4166666666666667
+    },
+    "recommendations": {
+     "micro_recall": 0.8409090909090909,
+     "macro_recall": 0.8148148148148148
+    },
+    "missing_information": {
+     "micro_recall": 0.5238095238095238,
+     "macro_recall": 0.5462962962962963
+    }
+   },
+   "lenient_content_micro_recall": 0.7722772277227723,
+   "completeness_mean": 0.9603174603174602,
+   "completeness_full_share": 0.9444444444444444,
+   "uncertainty": {
+    "preserved": 10,
+    "violated": 0,
+    "unmatched": 3,
+    "preservation_rate": 1.0
+   },
+   "forbidden_claim_rate": 0.0,
+   "cases_with_forbidden_claim_share": 0.0,
+   "novel_specifics_mean_count": 0.5,
+   "cases_without_novel_specifics_share": 0.8333333333333334,
+   "missing_information_micro_recall": 0.5238095238095238
+  },
+  "metal": {
+   "n_cases": 6,
+   "fields": {
+    "facts": {
+     "micro_recall": 0.7727272727272727,
+     "macro_recall": 0.7777777777777778
+    },
+    "causes": {
+     "micro_recall": 0.9090909090909091,
+     "macro_recall": 0.9166666666666666
+    },
+    "actions": {
+     "micro_recall": 0.9333333333333333,
+     "macro_recall": 0.9444444444444445
+    },
+    "outcomes": {
+     "micro_recall": 0.2857142857142857,
+     "macro_recall": 0.3333333333333333
+    },
+    "recommendations": {
+     "micro_recall": 0.9333333333333333,
+     "macro_recall": 0.9166666666666666
+    },
+    "missing_information": {
+     "micro_recall": 0.4375,
+     "macro_recall": 0.4444444444444444
+    }
+   },
+   "lenient_content_micro_recall": 0.8428571428571429,
+   "completeness_mean": 0.9761904761904762,
+   "completeness_full_share": 0.8333333333333334,
+   "uncertainty": {
+    "preserved": 9,
+    "violated": 0,
+    "unmatched": 1,
+    "preservation_rate": 1.0
+   },
+   "forbidden_claim_rate": 0.0,
+   "cases_with_forbidden_claim_share": 0.0,
+   "novel_specifics_mean_count": 0.0,
+   "cases_without_novel_specifics_share": 1.0,
+   "missing_information_micro_recall": 0.4375
+  }
+ }
+}

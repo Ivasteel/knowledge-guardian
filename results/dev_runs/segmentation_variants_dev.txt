@@ -1,0 +1,12 @@
+Dev comparison of LLM stage segmentation inputs (2026-12-11, transcripts of results/dev_runs/devtest_full2_p2/C_media,
+script /private/tmp/.../kgtools/seg_test.py; responses were not logged). Boundary precision P and recall R, tolerance 1.5 s.
+media    audio  listing  n_stages  P     R     seconds
+DMV01    clean  plain    7         0.50  1.00  29.2
+DMV01    clean  pauses   7         0.33  0.67  29.4
+DMV01    noisy  plain    4         0.33  0.33  21.5
+DMV01    noisy  pauses   7         0.33  0.67  26.2
+DMA01    clean  plain    4         0.33  1.00  21.8
+DMA01    clean  pauses   1         0.00  0.00   8.2
+DMA01    noisy  plain    1         0.00  0.00   9.4
+DMA01    noisy  pauses   2         0.00  0.00  15.7
+Decision: no consistent gain from pause annotation; keep the plain listing (media.seg_show_pauses = false).

@@ -1,0 +1,61 @@
+method,query_id,type,answerable,abstained,abstention_correct,top_score,ranked_top5,top1,top3,recall5,mrr10,ndcg5,latency_ms
+B1,DQ01,lexical,True,False,True,8.2589,"[""DEV-IT-01"", ""DEV-FOOD-01"", ""DEV-IT-03""]",1.0,1.0,1.0,1.0,1.0,0.57
+B1,DQ02,lexical,True,False,True,10.1784,"[""DEV-IT-02""]",1.0,1.0,1.0,1.0,1.0,0.19
+B1,DQ03,lexical,True,False,True,10.5106,"[""DEV-IT-03"", ""DEV-IT-04"", ""DEV-FOOD-01"", ""DEV-MET-01""]",1.0,1.0,1.0,1.0,1.0,0.25
+B1,DQ04,lexical,True,False,True,5.5988,"[""DEV-IT-04"", ""DEV-FOOD-01""]",1.0,1.0,1.0,1.0,1.0,0.17
+B1,DQ05,lexical,True,False,True,10.2092,"[""DEV-FOOD-01"", ""DEV-MET-01"", ""DEV-IT-04"", ""DEV-IT-01""]",1.0,1.0,1.0,1.0,1.0,0.21
+B1,DQ06,lexical,True,False,True,10.0037,"[""DEV-MET-01"", ""DEV-IT-01""]",1.0,1.0,1.0,1.0,1.0,0.2
+B1,DQ07,paraphrase,True,True,False,1.9844,"[""DEV-IT-01"", ""DEV-IT-04"", ""DEV-MET-01"", ""DEV-IT-02""]",1.0,1.0,1.0,1.0,1.0,0.17
+B1,DQ08,paraphrase,True,True,False,1.8904,"[""DEV-IT-02"", ""DEV-IT-04"", ""DEV-IT-01"", ""DEV-IT-03"", ""DEV-FOOD-01""]",1.0,1.0,1.0,1.0,1.0,0.23
+B1,DQ09,paraphrase,True,True,False,2.4793,"[""DEV-IT-02"", ""DEV-IT-03"", ""DEV-IT-04"", ""DEV-IT-01""]",0.0,1.0,1.0,0.5,0.6309297535714574,0.19
+B1,DQ10,paraphrase,True,False,True,4.8881,"[""DEV-IT-04""]",1.0,1.0,1.0,1.0,1.0,0.16
+B1,DQ11,paraphrase,True,True,False,2.2358,"[""DEV-FOOD-01"", ""DEV-MET-01"", ""DEV-IT-02"", ""DEV-IT-04""]",1.0,1.0,1.0,1.0,1.0,0.23
+B1,DQ12,paraphrase,True,True,False,2.6994,"[""DEV-MET-01""]",1.0,1.0,1.0,1.0,1.0,0.17
+B1,DQ13,symptom,True,False,True,5.0043,"[""DEV-IT-01"", ""DEV-IT-02"", ""DEV-MET-01"", ""DEV-IT-04""]",1.0,1.0,1.0,1.0,1.0,0.2
+B1,DQ14,symptom,True,False,True,5.7119,"[""DEV-IT-03""]",1.0,1.0,1.0,1.0,1.0,0.18
+B1,DQ15,symptom,True,False,True,11.7353,"[""DEV-MET-01"", ""DEV-IT-03""]",1.0,1.0,1.0,1.0,1.0,0.18
+B1,DQ16,metadata,True,True,False,1.9844,"[""DEV-IT-01"", ""DEV-IT-04""]",1.0,1.0,1.0,1.0,1.0,0.28
+B1,DQ17,metadata,True,True,False,0.0,[],0.0,0.0,0.0,0.0,0.0,0.14
+B1,DQ18,unanswerable,False,True,True,1.3063,"[""DEV-IT-03""]",,,,,,0.16
+B1,DQ19,unanswerable,False,True,True,2.7044,"[""DEV-FOOD-01"", ""DEV-MET-01"", ""DEV-IT-02""]",,,,,,0.17
+B1,DQ20,unanswerable,False,True,True,1.8336,"[""DEV-MET-01""]",,,,,,0.18
+B2,DQ01,lexical,True,False,True,0.9137,"[""DEV-IT-01"", ""DEV-IT-03"", ""DEV-IT-04"", ""DEV-IT-02"", ""DEV-MET-01""]",1.0,1.0,1.0,1.0,1.0,104.04
+B2,DQ02,lexical,True,False,True,0.896,"[""DEV-IT-02"", ""DEV-FOOD-01"", ""DEV-IT-04"", ""DEV-IT-03"", ""DEV-IT-01""]",1.0,1.0,1.0,1.0,1.0,19.25
+B2,DQ03,lexical,True,False,True,0.8868,"[""DEV-IT-03"", ""DEV-IT-04"", ""DEV-FOOD-01"", ""DEV-MET-01"", ""DEV-IT-02""]",1.0,1.0,1.0,1.0,1.0,82.98
+B2,DQ04,lexical,True,False,True,0.8929,"[""DEV-IT-04"", ""DEV-IT-01"", ""DEV-IT-02"", ""DEV-IT-03"", ""DEV-FOOD-01""]",1.0,1.0,1.0,1.0,1.0,79.99
+B2,DQ05,lexical,True,False,True,0.8992,"[""DEV-FOOD-01"", ""DEV-MET-01"", ""DEV-IT-04"", ""DEV-IT-01"", ""DEV-IT-02""]",1.0,1.0,1.0,1.0,1.0,76.12
+B2,DQ06,lexical,True,False,True,0.9074,"[""DEV-MET-01"", ""DEV-FOOD-01"", ""DEV-IT-03"", ""DEV-IT-02"", ""DEV-IT-04""]",1.0,1.0,1.0,1.0,1.0,76.42
+B2,DQ07,paraphrase,True,False,True,0.8565,"[""DEV-IT-01"", ""DEV-IT-04"", ""DEV-IT-02"", ""DEV-IT-03"", ""DEV-FOOD-01""]",1.0,1.0,1.0,1.0,1.0,18.98
+B2,DQ08,paraphrase,True,False,True,0.8612,"[""DEV-IT-02"", ""DEV-IT-01"", ""DEV-IT-03"", ""DEV-FOOD-01"", ""DEV-IT-04""]",1.0,1.0,1.0,1.0,1.0,76.63
+B2,DQ09,paraphrase,True,False,True,0.8652,"[""DEV-IT-03"", ""DEV-IT-01"", ""DEV-IT-04"", ""DEV-IT-02"", ""DEV-FOOD-01""]",1.0,1.0,1.0,1.0,1.0,19.21
+B2,DQ10,paraphrase,True,True,False,0.8319,"[""DEV-IT-04"", ""DEV-IT-01"", ""DEV-IT-03"", ""DEV-IT-02"", ""DEV-FOOD-01""]",1.0,1.0,1.0,1.0,1.0,19.56
+B2,DQ11,paraphrase,True,True,False,0.8395,"[""DEV-MET-01"", ""DEV-IT-04"", ""DEV-FOOD-01"", ""DEV-IT-01"", ""DEV-IT-03""]",0.0,1.0,1.0,0.3333333333333333,0.5,72.3
+B2,DQ12,paraphrase,True,True,False,0.8354,"[""DEV-MET-01"", ""DEV-FOOD-01"", ""DEV-IT-01"", ""DEV-IT-04"", ""DEV-IT-03""]",1.0,1.0,1.0,1.0,1.0,17.97
+B2,DQ13,symptom,True,False,True,0.8651,"[""DEV-IT-01"", ""DEV-IT-04"", ""DEV-IT-02"", ""DEV-IT-03"", ""DEV-MET-01""]",1.0,1.0,1.0,1.0,1.0,75.3
+B2,DQ14,symptom,True,True,False,0.8378,"[""DEV-IT-03"", ""DEV-MET-01"", ""DEV-IT-04"", ""DEV-IT-02"", ""DEV-FOOD-01""]",1.0,1.0,1.0,1.0,1.0,70.02
+B2,DQ15,symptom,True,False,True,0.8664,"[""DEV-MET-01"", ""DEV-FOOD-01"", ""DEV-IT-01"", ""DEV-IT-03"", ""DEV-IT-04""]",1.0,1.0,1.0,1.0,1.0,70.83
+B2,DQ16,metadata,True,True,False,0.8066,"[""DEV-IT-04"", ""DEV-IT-01""]",1.0,1.0,1.0,1.0,1.0,20.92
+B2,DQ17,metadata,True,True,False,0.7419,"[""DEV-FOOD-01""]",1.0,1.0,1.0,1.0,1.0,96.91
+B2,DQ18,unanswerable,False,True,True,0.8354,"[""DEV-IT-04"", ""DEV-IT-01"", ""DEV-IT-02"", ""DEV-IT-03"", ""DEV-MET-01""]",,,,,,18.16
+B2,DQ19,unanswerable,False,True,True,0.8109,"[""DEV-MET-01"", ""DEV-FOOD-01"", ""DEV-IT-04"", ""DEV-IT-03"", ""DEV-IT-02""]",,,,,,18.07
+B2,DQ20,unanswerable,False,True,True,0.8183,"[""DEV-MET-01"", ""DEV-FOOD-01"", ""DEV-IT-01"", ""DEV-IT-04"", ""DEV-IT-02""]",,,,,,18.05
+B3,DQ01,lexical,True,False,True,0.9137,"[""DEV-IT-01"", ""DEV-IT-03"", ""DEV-FOOD-01"", ""DEV-IT-04"", ""DEV-IT-02""]",1.0,1.0,1.0,1.0,1.0,104.63
+B3,DQ02,lexical,True,False,True,0.896,"[""DEV-IT-02"", ""DEV-FOOD-01"", ""DEV-IT-04"", ""DEV-IT-03"", ""DEV-IT-01""]",1.0,1.0,1.0,1.0,1.0,19.44
+B3,DQ03,lexical,True,False,True,0.8868,"[""DEV-IT-03"", ""DEV-IT-04"", ""DEV-FOOD-01"", ""DEV-MET-01"", ""DEV-IT-02""]",1.0,1.0,1.0,1.0,1.0,83.25
+B3,DQ04,lexical,True,False,True,0.8929,"[""DEV-IT-04"", ""DEV-FOOD-01"", ""DEV-IT-01"", ""DEV-IT-02"", ""DEV-IT-03""]",1.0,1.0,1.0,1.0,1.0,80.16
+B3,DQ05,lexical,True,False,True,0.8992,"[""DEV-FOOD-01"", ""DEV-MET-01"", ""DEV-IT-04"", ""DEV-IT-01"", ""DEV-IT-02""]",1.0,1.0,1.0,1.0,1.0,76.33
+B3,DQ06,lexical,True,False,True,0.9074,"[""DEV-MET-01"", ""DEV-IT-01"", ""DEV-FOOD-01"", ""DEV-IT-03"", ""DEV-IT-02""]",1.0,1.0,1.0,1.0,1.0,76.63
+B3,DQ07,paraphrase,True,True,False,0.8565,"[""DEV-IT-01"", ""DEV-IT-04"", ""DEV-IT-02"", ""DEV-MET-01"", ""DEV-IT-03""]",1.0,1.0,1.0,1.0,1.0,19.16
+B3,DQ08,paraphrase,True,True,False,0.8612,"[""DEV-IT-02"", ""DEV-IT-01"", ""DEV-IT-04"", ""DEV-IT-03"", ""DEV-FOOD-01""]",1.0,1.0,1.0,1.0,1.0,76.87
+B3,DQ09,paraphrase,True,True,False,0.8652,"[""DEV-IT-03"", ""DEV-IT-02"", ""DEV-IT-01"", ""DEV-IT-04"", ""DEV-FOOD-01""]",1.0,1.0,1.0,1.0,1.0,19.41
+B3,DQ10,paraphrase,True,True,False,0.8319,"[""DEV-IT-04"", ""DEV-IT-01"", ""DEV-IT-03"", ""DEV-IT-02"", ""DEV-FOOD-01""]",1.0,1.0,1.0,1.0,1.0,19.72
+B3,DQ11,paraphrase,True,True,False,0.8395,"[""DEV-MET-01"", ""DEV-FOOD-01"", ""DEV-IT-04"", ""DEV-IT-02"", ""DEV-IT-01""]",0.0,1.0,1.0,0.5,0.6309297535714574,72.53
+B3,DQ12,paraphrase,True,True,False,0.8354,"[""DEV-MET-01"", ""DEV-FOOD-01"", ""DEV-IT-01"", ""DEV-IT-04"", ""DEV-IT-03""]",1.0,1.0,1.0,1.0,1.0,18.14
+B3,DQ13,symptom,True,True,False,0.8651,"[""DEV-IT-01"", ""DEV-IT-02"", ""DEV-IT-04"", ""DEV-MET-01"", ""DEV-IT-03""]",1.0,1.0,1.0,1.0,1.0,75.5
+B3,DQ14,symptom,True,True,False,0.8378,"[""DEV-IT-03"", ""DEV-MET-01"", ""DEV-IT-04"", ""DEV-IT-02"", ""DEV-FOOD-01""]",1.0,1.0,1.0,1.0,1.0,70.2
+B3,DQ15,symptom,True,True,False,0.8664,"[""DEV-MET-01"", ""DEV-IT-03"", ""DEV-FOOD-01"", ""DEV-IT-01"", ""DEV-IT-04""]",1.0,1.0,1.0,1.0,1.0,71.02
+B3,DQ16,metadata,True,True,False,0.8066,"[""DEV-IT-01"", ""DEV-IT-04""]",1.0,1.0,1.0,1.0,1.0,21.2
+B3,DQ17,metadata,True,True,False,0.7419,"[""DEV-FOOD-01""]",1.0,1.0,1.0,1.0,1.0,97.06
+B3,DQ18,unanswerable,False,True,True,0.8354,"[""DEV-IT-03"", ""DEV-IT-04"", ""DEV-IT-01"", ""DEV-IT-02"", ""DEV-MET-01""]",,,,,,18.33
+B3,DQ19,unanswerable,False,True,True,0.8109,"[""DEV-FOOD-01"", ""DEV-MET-01"", ""DEV-IT-02"", ""DEV-IT-04"", ""DEV-IT-03""]",,,,,,18.26
+B3,DQ20,unanswerable,False,True,True,0.8183,"[""DEV-MET-01"", ""DEV-FOOD-01"", ""DEV-IT-01"", ""DEV-IT-04"", ""DEV-IT-02""]",,,,,,18.23

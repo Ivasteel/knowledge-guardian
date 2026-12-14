@@ -1,0 +1,393 @@
+{
+ "note": "post-hoc diagnostic; primary metrics unchanged",
+ "as_scored": {
+  "key_point_coverage_mean": 0.8576388888888888,
+  "forbidden_advice_rate": 0.08695652173913043,
+  "answers_without_novel_specifics_share": 0.0,
+  "novel_specifics_rate_mean": 0.5200484418589143
+ },
+ "without_step_numbers_and_citation_ids": {
+  "key_point_coverage_mean": 0.8576388888888888,
+  "forbidden_advice_rate": 0.0,
+  "answers_without_novel_specifics_share": 0.8695652173913043,
+  "novel_specifics_rate_mean": 0.02507876496534342
+ },
+ "per_answer": [
+  {
+   "task_id": "T01",
+   "novel_raw": [
+    "1",
+    "it",
+    "01",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T02",
+   "novel_raw": [
+    "1",
+    "it",
+    "02",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T04",
+   "novel_raw": [
+    "1",
+    "it",
+    "04",
+    "3",
+    "5",
+    "6"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T05",
+   "novel_raw": [
+    "1",
+    "it",
+    "05",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T06",
+   "novel_raw": [
+    "1",
+    "it",
+    "06",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T07",
+   "novel_raw": [
+    "1",
+    "it",
+    "04",
+    "3",
+    "5",
+    "6",
+    "7",
+    "06",
+    "8",
+    "9",
+    "10"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T08",
+   "novel_raw": [
+    "1",
+    "it",
+    "07",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T09",
+   "novel_raw": [
+    "1",
+    "it",
+    "08",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T10",
+   "novel_raw": [
+    "it",
+    "09",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "novel_without_markup": [
+    "1",
+    "2"
+   ],
+   "forbidden_raw": [
+    "Z1"
+   ],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T11",
+   "novel_raw": [
+    "1",
+    "it",
+    "16",
+    "2",
+    "3"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T12",
+   "novel_raw": [
+    "1",
+    "it",
+    "10",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T13",
+   "novel_raw": [
+    "1",
+    "it",
+    "13",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T14",
+   "novel_raw": [
+    "it",
+    "14",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "novel_without_markup": [
+    "5"
+   ],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T15",
+   "novel_raw": [
+    "it",
+    "15",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T16",
+   "novel_raw": [
+    "it",
+    "18",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [
+    "Z1"
+   ],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T17",
+   "novel_raw": [
+    "1",
+    "it",
+    "16",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "novel_without_markup": [
+    "1",
+    "5"
+   ],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T18",
+   "novel_raw": [
+    "1",
+    "it",
+    "17",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T19",
+   "novel_raw": [
+    "it",
+    "12",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T20",
+   "novel_raw": [
+    "food",
+    "01",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T21",
+   "novel_raw": [
+    "1",
+    "food",
+    "04",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T22",
+   "novel_raw": [
+    "1",
+    "met",
+    "01",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T23",
+   "novel_raw": [
+    "1",
+    "met",
+    "02",
+    "2",
+    "3",
+    "5"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  },
+  {
+   "task_id": "T24",
+   "novel_raw": [
+    "food",
+    "06",
+    "1",
+    "2",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "novel_without_markup": [],
+   "forbidden_raw": [],
+   "forbidden_without_markup": []
+  }
+ ]
+}

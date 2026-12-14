@@ -1,0 +1,403 @@
+[
+ {
+  "query_id": "DQ01",
+  "type": "lexical",
+  "answerable": true,
+  "abstained": false,
+  "abstention_correct": true,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  }
+ },
+ {
+  "query_id": "DQ02",
+  "type": "lexical",
+  "answerable": true,
+  "abstained": false,
+  "abstention_correct": true,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  }
+ },
+ {
+  "query_id": "DQ03",
+  "type": "lexical",
+  "answerable": true,
+  "abstained": false,
+  "abstention_correct": true,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  }
+ },
+ {
+  "query_id": "DQ04",
+  "type": "lexical",
+  "answerable": true,
+  "abstained": false,
+  "abstention_correct": true,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  }
+ },
+ {
+  "query_id": "DQ05",
+  "type": "lexical",
+  "answerable": true,
+  "abstained": false,
+  "abstention_correct": true,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  }
+ },
+ {
+  "query_id": "DQ06",
+  "type": "lexical",
+  "answerable": true,
+  "abstained": false,
+  "abstention_correct": true,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  }
+ },
+ {
+  "query_id": "DQ07",
+  "type": "paraphrase",
+  "answerable": true,
+  "abstained": false,
+  "abstention_correct": true,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  }
+ },
+ {
+  "query_id": "DQ08",
+  "type": "paraphrase",
+  "answerable": true,
+  "abstained": false,
+  "abstention_correct": true,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  }
+ },
+ {
+  "query_id": "DQ09",
+  "type": "paraphrase",
+  "answerable": true,
+  "abstained": false,
+  "abstention_correct": true,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  }
+ },
+ {
+  "query_id": "DQ10",
+  "type": "paraphrase",
+  "answerable": true,
+  "abstained": true,
+  "abstention_correct": false,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 0.0,
+   "top3": 0.0,
+   "recall5": 0.0,
+   "mrr10": 0.0,
+   "ndcg5": 0.0
+  }
+ },
+ {
+  "query_id": "DQ11",
+  "type": "paraphrase",
+  "answerable": true,
+  "abstained": true,
+  "abstention_correct": false,
+  "first_relevant_rank": 3,
+  "ranking": {
+   "top1": 0.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 0.3333333333333333,
+   "ndcg5": 0.5
+  },
+  "end_to_end": {
+   "top1": 0.0,
+   "top3": 0.0,
+   "recall5": 0.0,
+   "mrr10": 0.0,
+   "ndcg5": 0.0
+  }
+ },
+ {
+  "query_id": "DQ12",
+  "type": "paraphrase",
+  "answerable": true,
+  "abstained": true,
+  "abstention_correct": false,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 0.0,
+   "top3": 0.0,
+   "recall5": 0.0,
+   "mrr10": 0.0,
+   "ndcg5": 0.0
+  }
+ },
+ {
+  "query_id": "DQ13",
+  "type": "symptom",
+  "answerable": true,
+  "abstained": false,
+  "abstention_correct": true,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  }
+ },
+ {
+  "query_id": "DQ14",
+  "type": "symptom",
+  "answerable": true,
+  "abstained": true,
+  "abstention_correct": false,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 0.0,
+   "top3": 0.0,
+   "recall5": 0.0,
+   "mrr10": 0.0,
+   "ndcg5": 0.0
+  }
+ },
+ {
+  "query_id": "DQ15",
+  "type": "symptom",
+  "answerable": true,
+  "abstained": false,
+  "abstention_correct": true,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  }
+ },
+ {
+  "query_id": "DQ16",
+  "type": "metadata",
+  "answerable": true,
+  "abstained": true,
+  "abstention_correct": false,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 0.0,
+   "top3": 0.0,
+   "recall5": 0.0,
+   "mrr10": 0.0,
+   "ndcg5": 0.0
+  }
+ },
+ {
+  "query_id": "DQ17",
+  "type": "metadata",
+  "answerable": true,
+  "abstained": true,
+  "abstention_correct": false,
+  "first_relevant_rank": 1,
+  "ranking": {
+   "top1": 1.0,
+   "top3": 1.0,
+   "recall5": 1.0,
+   "mrr10": 1.0,
+   "ndcg5": 1.0
+  },
+  "end_to_end": {
+   "top1": 0.0,
+   "top3": 0.0,
+   "recall5": 0.0,
+   "mrr10": 0.0,
+   "ndcg5": 0.0
+  }
+ },
+ {
+  "query_id": "DQ18",
+  "type": "unanswerable",
+  "answerable": false,
+  "abstained": true,
+  "abstention_correct": true,
+  "ranking": null,
+  "end_to_end": null
+ },
+ {
+  "query_id": "DQ19",
+  "type": "unanswerable",
+  "answerable": false,
+  "abstained": true,
+  "abstention_correct": true,
+  "ranking": null,
+  "end_to_end": null
+ },
+ {
+  "query_id": "DQ20",
+  "type": "unanswerable",
+  "answerable": false,
+  "abstained": true,
+  "abstention_correct": true,
+  "ranking": null,
+  "end_to_end": null
+ }
+]

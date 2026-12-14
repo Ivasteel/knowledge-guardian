@@ -1,0 +1,9 @@
+file 'results/dev_runs/devtest_final/C_media/DMV01/fixture/ref_slide_1.png'
+duration 11.040
+file 'results/dev_runs/devtest_final/C_media/DMV01/fixture/ref_slide_2.png'
+duration 8.280
+file 'results/dev_runs/devtest_final/C_media/DMV01/fixture/ref_slide_3.png'
+duration 13.520
+file 'results/dev_runs/devtest_final/C_media/DMV01/fixture/ref_slide_4.png'
+duration 9.500
+file 'results/dev_runs/devtest_final/C_media/DMV01/fixture/ref_slide_4.png'

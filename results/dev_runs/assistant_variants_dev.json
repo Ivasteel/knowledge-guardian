@@ -1,0 +1,57 @@
+{
+ "selection_criterion": "mean of key-point coverage (answerable) and correct-abstention rate on dev; highest wins",
+ "variants": [
+  {
+   "run": "devtest_E3",
+   "key_point_coverage_mean": 0.1,
+   "abstention_correct_rate": 0.3333333333333333,
+   "criterion": 0.21666666666666667
+  },
+  {
+   "run": "devtest_E4",
+   "key_point_coverage_mean": 0.2333333333333333,
+   "abstention_correct_rate": 0.5,
+   "criterion": 0.36666666666666664
+  },
+  {
+   "run": "devtest_E5",
+   "key_point_coverage_mean": 0.3,
+   "abstention_correct_rate": 0.6666666666666666,
+   "criterion": 0.4833333333333333
+  },
+  {
+   "run": "devtest_E6",
+   "key_point_coverage_mean": 0.16666666666666666,
+   "abstention_correct_rate": 1.0,
+   "criterion": 0.5833333333333334
+  },
+  {
+   "run": "devtest_E7",
+   "key_point_coverage_mean": 0.5166666666666666,
+   "abstention_correct_rate": 0.8333333333333334,
+   "criterion": 0.675
+  },
+  {
+   "run": "devtest_E8",
+   "key_point_coverage_mean": 0.31666666666666665,
+   "abstention_correct_rate": 0.6666666666666666,
+   "criterion": 0.49166666666666664
+  },
+  {
+   "run": "devtest_full2_p2",
+   "key_point_coverage_mean": 0.4333333333333333,
+   "abstention_correct_rate": 0.8333333333333334,
+   "criterion": 0.6333333333333333
+  }
+ ],
+ "variant_notes": {
+  "devtest_full2_p2": "p1 answer prompt, 1800 chars/card, no relevance check",
+  "devtest_E3": "integrated strict abstention instruction, 4000 chars",
+  "devtest_E4": "positive-framed abstention, 4000 chars",
+  "devtest_E5": "positive-framed abstention, 1800 chars",
+  "devtest_E6": "'Доречні записи' first line, 1800 chars",
+  "devtest_E7": "separate relevance check (strict wording) + answer prompt, 2500 chars",
+  "devtest_E8": "separate relevance check (relaxed wording) + answer prompt, 2500 chars"
+ },
+ "selected": "devtest_E7"
+}

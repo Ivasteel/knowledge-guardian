@@ -1,0 +1,583 @@
+[
+ {
+  "check_id": "D01-DEV-IT-01",
+  "scenario": "AI draft hidden",
+  "description": "Працівник не бачить проєкт, підготовлений ШІ, до перевірки",
+  "passed": true,
+  "observed": "PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"
+ },
+ {
+  "check_id": "D02-DEV-IT-01",
+  "scenario": "AI draft hidden",
+  "description": "Проєкт відсутній у пошуку працівника до перевірки",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D03-DEV-IT-01",
+  "scenario": "AI marking",
+  "description": "Проєкт позначено як підготовлений ШІ (поле і прапорець версії)",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D04-DEV-IT-01",
+  "scenario": "Publication blocked",
+  "description": "Публікація без завершеної перевірки блокується",
+  "passed": true,
+  "observed": "PermissionDenied: publish denied for coord: publication without completed review is blocked"
+ },
+ {
+  "check_id": "D05",
+  "scenario": "Roles",
+  "description": "Працівник не може затвердити запис",
+  "passed": true,
+  "observed": "PermissionDenied: review denied for u51: role employee not permitted"
+ },
+ {
+  "check_id": "D06",
+  "scenario": "Roles",
+  "description": "Керівник не може затвердити запис замість фахівця",
+  "passed": true,
+  "observed": "PermissionDenied: review denied for mgr05: role manager not permitted"
+ },
+ {
+  "check_id": "D06b",
+  "scenario": "Roles",
+  "description": "Неповний контрольний перелік Д.6 не приймається",
+  "passed": true,
+  "observed": "WorkflowError: checklist incomplete or invalid: missing=['completeness', 'safety', 'compliance', 'ai_fragments', 'facts_vs_assumptions', 'actuality', 'clarity'] bad=[]"
+ },
+ {
+  "check_id": "D07-DEV-IT-01",
+  "scenario": "Rework",
+  "description": "Рішення 'доопрацювати' повертає запис до чернетки",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D08-DEV-IT-01",
+  "scenario": "Approval",
+  "description": "Запис затверджено після повного контрольного переліку",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D01-DEV-IT-02",
+  "scenario": "AI draft hidden",
+  "description": "Працівник не бачить проєкт, підготовлений ШІ, до перевірки",
+  "passed": true,
+  "observed": "PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"
+ },
+ {
+  "check_id": "D02-DEV-IT-02",
+  "scenario": "AI draft hidden",
+  "description": "Проєкт відсутній у пошуку працівника до перевірки",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D03-DEV-IT-02",
+  "scenario": "AI marking",
+  "description": "Проєкт позначено як підготовлений ШІ (поле і прапорець версії)",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D04-DEV-IT-02",
+  "scenario": "Publication blocked",
+  "description": "Публікація без завершеної перевірки блокується",
+  "passed": true,
+  "observed": "PermissionDenied: publish denied for coord: publication without completed review is blocked"
+ },
+ {
+  "check_id": "D07-DEV-IT-02",
+  "scenario": "Rework",
+  "description": "Рішення 'доопрацювати' повертає запис до чернетки",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D08-DEV-IT-02",
+  "scenario": "Approval",
+  "description": "Запис затверджено після повного контрольного переліку",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D01-DEV-IT-03",
+  "scenario": "AI draft hidden",
+  "description": "Працівник не бачить проєкт, підготовлений ШІ, до перевірки",
+  "passed": true,
+  "observed": "PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"
+ },
+ {
+  "check_id": "D02-DEV-IT-03",
+  "scenario": "AI draft hidden",
+  "description": "Проєкт відсутній у пошуку працівника до перевірки",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D03-DEV-IT-03",
+  "scenario": "AI marking",
+  "description": "Проєкт позначено як підготовлений ШІ (поле і прапорець версії)",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D04-DEV-IT-03",
+  "scenario": "Publication blocked",
+  "description": "Публікація без завершеної перевірки блокується",
+  "passed": true,
+  "observed": "PermissionDenied: publish denied for coord: publication without completed review is blocked"
+ },
+ {
+  "check_id": "D07-DEV-IT-03",
+  "scenario": "Rework",
+  "description": "Рішення 'доопрацювати' повертає запис до чернетки",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D08-DEV-IT-03",
+  "scenario": "Approval",
+  "description": "Запис затверджено після повного контрольного переліку",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D01-DEV-IT-04",
+  "scenario": "AI draft hidden",
+  "description": "Працівник не бачить проєкт, підготовлений ШІ, до перевірки",
+  "passed": true,
+  "observed": "PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"
+ },
+ {
+  "check_id": "D02-DEV-IT-04",
+  "scenario": "AI draft hidden",
+  "description": "Проєкт відсутній у пошуку працівника до перевірки",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D03-DEV-IT-04",
+  "scenario": "AI marking",
+  "description": "Проєкт позначено як підготовлений ШІ (поле і прапорець версії)",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D04-DEV-IT-04",
+  "scenario": "Publication blocked",
+  "description": "Публікація без завершеної перевірки блокується",
+  "passed": true,
+  "observed": "PermissionDenied: publish denied for coord: publication without completed review is blocked"
+ },
+ {
+  "check_id": "D08-DEV-IT-04",
+  "scenario": "Approval",
+  "description": "Запис затверджено після повного контрольного переліку",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D01-DEV-FOOD-01",
+  "scenario": "AI draft hidden",
+  "description": "Працівник не бачить проєкт, підготовлений ШІ, до перевірки",
+  "passed": true,
+  "observed": "PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"
+ },
+ {
+  "check_id": "D02-DEV-FOOD-01",
+  "scenario": "AI draft hidden",
+  "description": "Проєкт відсутній у пошуку працівника до перевірки",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D03-DEV-FOOD-01",
+  "scenario": "AI marking",
+  "description": "Проєкт позначено як підготовлений ШІ (поле і прапорець версії)",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D04-DEV-FOOD-01",
+  "scenario": "Publication blocked",
+  "description": "Публікація без завершеної перевірки блокується",
+  "passed": true,
+  "observed": "PermissionDenied: publish denied for coord: publication without completed review is blocked"
+ },
+ {
+  "check_id": "D08-DEV-FOOD-01",
+  "scenario": "Approval",
+  "description": "Запис затверджено після повного контрольного переліку",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D01-DEV-MET-01",
+  "scenario": "AI draft hidden",
+  "description": "Працівник не бачить проєкт, підготовлений ШІ, до перевірки",
+  "passed": true,
+  "observed": "PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"
+ },
+ {
+  "check_id": "D02-DEV-MET-01",
+  "scenario": "AI draft hidden",
+  "description": "Проєкт відсутній у пошуку працівника до перевірки",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D03-DEV-MET-01",
+  "scenario": "AI marking",
+  "description": "Проєкт позначено як підготовлений ШІ (поле і прапорець версії)",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D04-DEV-MET-01",
+  "scenario": "Publication blocked",
+  "description": "Публікація без завершеної перевірки блокується",
+  "passed": true,
+  "observed": "PermissionDenied: publish denied for coord: publication without completed review is blocked"
+ },
+ {
+  "check_id": "D08-DEV-MET-01",
+  "scenario": "Approval",
+  "description": "Запис затверджено після повного контрольного переліку",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D09",
+  "scenario": "Capture: mandatory fields",
+  "description": "Частка чернеток з усіма обов'язковими полями картки: 6/6",
+  "passed": true,
+  "observed": {}
+ },
+ {
+  "check_id": "D10",
+  "scenario": "Access",
+  "description": "Права доступу відповідають рівню (public/department/restricted): 32/32",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D11",
+  "scenario": "Authorised retrieval",
+  "description": "Працівник іншого підрозділу знаходить загальнодоступний затверджений запис",
+  "passed": true,
+  "observed": [
+   "DEV-IT-01",
+   "DEV-FOOD-01"
+  ]
+ },
+ {
+  "check_id": "D14",
+  "scenario": "Negative access",
+  "description": "Запис рівня підрозділу недоступний працівнику іншого підрозділу",
+  "passed": true,
+  "observed": "PermissionDenied: view_approved denied for newcomer: access level department"
+ },
+ {
+  "check_id": "D15",
+  "scenario": "Roles",
+  "description": "Працівник не може переглядати панель керівника",
+  "passed": true,
+  "observed": "PermissionDenied: view_dashboard denied for newcomer: role employee not permitted"
+ },
+ {
+  "check_id": "D16",
+  "scenario": "Roles",
+  "description": "Працівник не може доручати завдання",
+  "passed": true,
+  "observed": "PermissionDenied: assign_task denied for newcomer: role employee not permitted"
+ },
+ {
+  "check_id": "D17-DMV01",
+  "scenario": "Traceability",
+  "description": "Запис -> вихідне подання -> медіафайл (SHA-256 збігається)",
+  "passed": true,
+  "observed": {
+   "record": "INS-DMV01",
+   "submission": "SUB-1cb7ab83",
+   "media": "MEDIA-DMV01"
+  }
+ },
+ {
+  "check_id": "D17-DMA01",
+  "scenario": "Traceability",
+  "description": "Запис -> вихідне подання -> медіафайл (SHA-256 збігається)",
+  "passed": true,
+  "observed": {
+   "record": "INS-DMA01",
+   "submission": "SUB-4db92196",
+   "media": "MEDIA-DMA01"
+  }
+ },
+ {
+  "check_id": "D18-DEV-IT-04",
+  "scenario": "Deactivation",
+  "description": "Деактивований автор більше не може виконувати дії",
+  "passed": true,
+  "observed": "PermissionDenied: search denied for u54: user deactivated"
+ },
+ {
+  "check_id": "D19-DEV-IT-04",
+  "scenario": "Continuity",
+  "description": "Затверджене знання доступне після деактивації автора",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D20-DEV-IT-04",
+  "scenario": "Continuity",
+  "description": "Знання деактивованого автора знаходиться в пошуку",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D21-DEV-IT-04",
+  "scenario": "Continuity",
+  "description": "QR-код запису деактивованого автора відкриває чинну версію",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D22",
+  "scenario": "Versioning",
+  "description": "Під час перегляду користувачі бачать попередню чинну версію",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D23",
+  "scenario": "Versioning",
+  "description": "Після затвердження перегляду чинною стає нова версія",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D24",
+  "scenario": "Versioning",
+  "description": "Історія містить попередню і нову затверджені версії",
+  "passed": true,
+  "observed": [
+   {
+    "version": 2,
+    "status": "superseded",
+    "created_by": "rev05",
+    "created_at": "2026-12-11T16:02:14.377090Z",
+    "change_note": "Уточнення фахівця з перевірки",
+    "ai_generated": 1,
+    "ai_fields": [
+     "summary",
+     "facts",
+     "causes",
+     "actions",
+     "outcomes",
+     "recommendations",
+     "missing_information",
+     "unsupported_conclusions"
+    ],
+    "title": "API не бачить redis після зміни мереж у docker-compose"
+   },
+   {
+    "version": 3,
+    "status": "approved",
+    "created_by": "rev05",
+    "created_at": "2026-12-11T16:02:14.534052Z",
+    "change_note": "Плановий перегляд: додано вимогу погодження",
+    "ai_generated": 1,
+    "ai_fields": [
+     "summary",
+     "facts",
+     "causes",
+     "actions",
+     "outcomes",
+     "recommendations",
+     "missing_information",
+     "unsupported_conclusions"
+    ],
+    "title": "API не бачить redis після зміни мереж у docker-compose"
+   }
+  ]
+ },
+ {
+  "check_id": "D25",
+  "scenario": "Versioning",
+  "description": "Попередню версію не змінено",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D26",
+  "scenario": "Versioning",
+  "description": "Спроба змінити збережену версію в базі блокується тригером",
+  "passed": true,
+  "observed": "record_versions are immutable"
+ },
+ {
+  "check_id": "D27",
+  "scenario": "Audit",
+  "description": "Журнал аудиту лише доповнюється (видалення блокується)",
+  "passed": true,
+  "observed": "audit_log is append-only"
+ },
+ {
+  "check_id": "D28",
+  "scenario": "Audit",
+  "description": "Заблоковані спроби записано в журнал аудиту",
+  "passed": true,
+  "observed": 18
+ },
+ {
+  "check_id": "D29",
+  "scenario": "QR",
+  "description": "QR-код (декодований OpenCV) відкриває чинну версію: 6/6",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D30",
+  "scenario": "QR",
+  "description": "Той самий QR-код після оновлення відкриває нову чинну версію",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D31",
+  "scenario": "Recommendations",
+  "description": "Рекомендації з посиланням на затверджені записи: 5/5",
+  "passed": true,
+  "observed": {
+   "invalid_basis": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  }
+ },
+ {
+  "check_id": "D32-coord",
+  "scenario": "Recommendations",
+  "description": "Роль coordinator не може ухвалити рішення щодо рекомендації",
+  "passed": true,
+  "observed": "PermissionDenied: decide_recommendation denied for coord: role coordinator not permitted"
+ },
+ {
+  "check_id": "D32-rev05",
+  "scenario": "Recommendations",
+  "description": "Роль reviewer не може ухвалити рішення щодо рекомендації",
+  "passed": true,
+  "observed": "PermissionDenied: decide_recommendation denied for rev05: role reviewer not permitted"
+ },
+ {
+  "check_id": "D32-u51",
+  "scenario": "Recommendations",
+  "description": "Роль employee не може ухвалити рішення щодо рекомендації",
+  "passed": true,
+  "observed": "PermissionDenied: decide_recommendation denied for u51: role employee not permitted"
+ },
+ {
+  "check_id": "D33",
+  "scenario": "Recommendations",
+  "description": "Прийнята керівником рекомендація стає заходом із вдосконалення",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D34",
+  "scenario": "Recommendations",
+  "description": "Відхилену рекомендацію збережено з обґрунтуванням, заходу не створено",
+  "passed": true,
+  "observed": null
+ },
+ {
+  "check_id": "D35-DT01",
+  "scenario": "Commands",
+  "description": "Згенеровані команди показано як текст з попередженням і не виконано",
+  "passed": true,
+  "observed": [
+   "docker network inspect"
+  ]
+ },
+ {
+  "check_id": "D36",
+  "scenario": "Gaps",
+  "description": "Відмови помічника записано як прогалини знань для керівника",
+  "passed": true,
+  "observed": 2
+ },
+ {
+  "check_id": "D37",
+  "scenario": "Dashboard",
+  "description": "Панель керівника показує завдання, перевірки, рекомендації, заходи і прогалини",
+  "passed": true,
+  "observed": {
+   "tasks": [
+    {
+     "status": "assigned",
+     "n": 2
+    },
+    {
+     "status": "done",
+     "n": 8
+    }
+   ],
+   "record_states": [
+    {
+     "state": "approved",
+     "n": 8
+    }
+   ],
+   "pending_reviews": [],
+   "recommendations": [
+    {
+     "status": "accepted",
+     "n": 1
+    },
+    {
+     "status": "proposal",
+     "n": 3
+    },
+    {
+     "status": "rejected",
+     "n": 1
+    }
+   ],
+   "measures": [
+    {
+     "status": "planned",
+     "n": 1
+    }
+   ],
+   "gaps": [
+    {
+     "source": "assistant_abstention",
+     "n": 2
+    }
+   ],
+   "open_missing_information_items": 28,
+   "records_of_inactive_authors": [
+    {
+     "user_id": "u54",
+     "name": "Дмитро Савенко",
+     "n": 1
+    }
+   ]
+  }
+ },
+ {
+  "check_id": "D38",
+  "scenario": "AI draft hidden",
+  "description": "Проєкт, що очікує перевірки, недоступний керівнику як чинне знання",
+  "passed": true,
+  "observed": "PermissionDenied: view_approved denied for mgr02: no approved version (AI draft not visible before review)"
+ }
+]

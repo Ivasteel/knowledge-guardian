@@ -1,0 +1,93 @@
+{
+ "n_checks": 67,
+ "passed": 67,
+ "failed": [],
+ "by_scenario": {
+  "AI draft hidden": {
+   "n": 13,
+   "passed": 13
+  },
+  "AI marking": {
+   "n": 6,
+   "passed": 6
+  },
+  "Publication blocked": {
+   "n": 6,
+   "passed": 6
+  },
+  "Roles": {
+   "n": 5,
+   "passed": 5
+  },
+  "Rework": {
+   "n": 3,
+   "passed": 3
+  },
+  "Approval": {
+   "n": 6,
+   "passed": 6
+  },
+  "Capture: mandatory fields": {
+   "n": 1,
+   "passed": 1
+  },
+  "Access": {
+   "n": 1,
+   "passed": 1
+  },
+  "Authorised retrieval": {
+   "n": 1,
+   "passed": 1
+  },
+  "Negative access": {
+   "n": 1,
+   "passed": 1
+  },
+  "Traceability": {
+   "n": 2,
+   "passed": 2
+  },
+  "Deactivation": {
+   "n": 1,
+   "passed": 1
+  },
+  "Continuity": {
+   "n": 3,
+   "passed": 3
+  },
+  "Versioning": {
+   "n": 5,
+   "passed": 5
+  },
+  "Audit": {
+   "n": 2,
+   "passed": 2
+  },
+  "QR": {
+   "n": 2,
+   "passed": 2
+  },
+  "Recommendations": {
+   "n": 6,
+   "passed": 6
+  },
+  "Commands": {
+   "n": 1,
+   "passed": 1
+  },
+  "Gaps": {
+   "n": 1,
+   "passed": 1
+  },
+  "Dashboard": {
+   "n": 1,
+   "passed": 1
+  }
+ },
+ "mandatory_fields_complete_share": 1.0,
+ "media_instruction_records": [
+  "INS-DMV01",
+  "INS-DMA01"
+ ],
+ "simulation_note": "Рішення змодельованої ролі в дослідницькому сценарії, не людська перевірка змісту"
+}

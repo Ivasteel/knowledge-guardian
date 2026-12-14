@@ -1,0 +1,13 @@
+{
+ "record": "KG-8798d639",
+ "reviewer": "rev04",
+ "manager": "mgr04",
+ "d2_demo_review_approved": 0,
+ "m4_search_mobile": 0,
+ "m4_results_text": [
+  "Зафіксувати випадок з металодетектором після переналагодження",
+  "API не бачить redis після зміни мереж у docker-compose"
+ ],
+ "m5_assistant_mobile": 0,
+ "d3_demo_manager_decision": 0
+}

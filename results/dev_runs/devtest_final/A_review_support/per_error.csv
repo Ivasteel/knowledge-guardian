@@ -1,0 +1,7 @@
+error_id,case_id,error_type,field,llm_verdict_corrupted,llm_verdict_original,rules_corrupted,rules_original,detected_llm,false_alarm_llm,detected_rules,false_alarm_rules,detected_combined,false_alarm_combined,llm_seconds
+DE01,DEV-IT-01,wrong_entity,causes,consistent,consistent,"[""technical_token_absent_from_source""]",[],False,False,True,False,True,False,10.76
+DE02,DEV-IT-02,wrong_number,facts,contradicts,consistent,"[""technical_token_absent_from_source""]",[],True,False,True,False,True,False,11.31
+DE03,DEV-IT-03,dropped_uncertainty,causes,contradicts,consistent,"[""low_lexical_support""]","[""low_lexical_support""]",True,False,True,True,True,True,14.09
+DE04,DEV-IT-04,invented_action,actions,contradicts,consistent,[],[],True,False,False,False,True,False,13.8
+DE05,DEV-FOOD-01,invented_cause,causes,contradicts,consistent,"[""low_lexical_support""]",[],True,False,True,False,True,False,11.29
+DE06,DEV-MET-01,wrong_number,outcomes,contradicts,consistent,"[""number_absent_from_source"", ""low_lexical_support""]",[],True,False,True,False,True,False,10.32

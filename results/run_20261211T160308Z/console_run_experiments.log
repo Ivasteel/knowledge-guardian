@@ -1,0 +1,126 @@
+== tests (software checks, separate from the scientific evaluation)
+.............................................                            [100%]
+45 passed in 6.75s
+== experiment suite
+[16:03:08] run run_20261211T160308Z split=eval cases=30 queries=113 tasks=28 media=6 errors=30
+[16:03:08] --- A_structuring start
+[16:03:38] A 1/30 IT-01: 24.3s parse=ok compl=1.00
+[16:04:03] A 2/30 IT-02: 25.5s parse=ok compl=1.00
+[16:04:46] A 3/30 IT-03: 43.1s parse=repaired_truncated compl=0.29
+[16:05:13] A 4/30 IT-04: 26.2s parse=ok compl=1.00
+[16:05:35] A 5/30 IT-05: 22.9s parse=ok compl=1.00
+[16:05:56] A 6/30 IT-06: 20.7s parse=ok compl=1.00
+[16:06:27] A 7/30 IT-07: 30.7s parse=ok compl=1.00
+[16:06:50] A 8/30 IT-08: 23.4s parse=ok compl=1.00
+[16:07:15] A 9/30 IT-09: 25.2s parse=ok compl=1.00
+[16:07:39] A 10/30 IT-10: 23.5s parse=ok compl=1.00
+[16:08:06] A 11/30 IT-11: 27.1s parse=ok compl=1.00
+[16:08:35] A 12/30 IT-12: 29.3s parse=ok compl=1.00
+[16:09:03] A 13/30 IT-13: 27.3s parse=ok compl=1.00
+[16:09:27] A 14/30 IT-14: 24.8s parse=ok compl=1.00
+[16:09:55] A 15/30 IT-15: 27.9s parse=ok compl=1.00
+[16:10:19] A 16/30 IT-16: 23.7s parse=ok compl=1.00
+[16:10:39] A 17/30 IT-17: 19.8s parse=ok compl=1.00
+[16:11:03] A 18/30 IT-18: 24.3s parse=ok compl=1.00
+[16:11:30] A 19/30 FOOD-01: 27.0s parse=ok compl=1.00
+[16:12:01] A 20/30 FOOD-02: 30.7s parse=ok compl=1.00
+[16:12:26] A 21/30 FOOD-03: 25.0s parse=ok compl=1.00
+[16:12:51] A 22/30 FOOD-04: 24.9s parse=ok compl=1.00
+[16:13:22] A 23/30 FOOD-05: 31.1s parse=ok compl=1.00
+[16:13:45] A 24/30 FOOD-06: 23.6s parse=ok compl=1.00
+[16:14:10] A 25/30 MET-01: 24.2s parse=ok compl=1.00
+[16:14:38] A 26/30 MET-02: 28.7s parse=ok compl=1.00
+[16:15:05] A 27/30 MET-03: 26.2s parse=ok compl=1.00
+[16:15:37] A 28/30 MET-04: 32.5s parse=ok compl=1.00
+[16:16:01] A 29/30 MET-05: 23.5s parse=ok compl=1.00
+[16:16:27] A 30/30 MET-06: 26.2s parse=ok compl=0.86
+[16:16:27] --- A_review_support start
+[16:16:40] A-review 1/30 E01: llm=(True, False) rules=(True, False)
+[16:16:51] A-review 2/30 E02: llm=(True, False) rules=(True, False)
+[16:17:01] A-review 3/30 E03: llm=(True, False) rules=(False, False)
+[16:17:14] A-review 4/30 E04: llm=(True, True) rules=(False, False)
+[16:17:25] A-review 5/30 E05: llm=(False, False) rules=(False, False)
+[16:17:37] A-review 6/30 E06: llm=(True, False) rules=(False, False)
+[16:17:52] A-review 7/30 E07: llm=(True, False) rules=(True, False)
+[16:18:04] A-review 8/30 E08: llm=(True, False) rules=(True, False)
+[16:18:16] A-review 9/30 E09: llm=(False, False) rules=(True, False)
+[16:18:27] A-review 10/30 E10: llm=(True, False) rules=(True, False)
+[16:18:39] A-review 11/30 E11: llm=(False, False) rules=(False, False)
+[16:18:52] A-review 12/30 E12: llm=(True, True) rules=(True, False)
+[16:19:04] A-review 13/30 E13: llm=(False, False) rules=(False, False)
+[16:19:17] A-review 14/30 E14: llm=(True, False) rules=(True, False)
+[16:19:30] A-review 15/30 E15: llm=(True, False) rules=(True, False)
+[16:19:42] A-review 16/30 E16: llm=(True, False) rules=(True, False)
+[16:19:53] A-review 17/30 E17: llm=(True, False) rules=(True, False)
+[16:20:04] A-review 18/30 E18: llm=(True, False) rules=(False, False)
+[16:20:19] A-review 19/30 E19: llm=(False, False) rules=(True, False)
+[16:20:32] A-review 20/30 E20: llm=(True, False) rules=(False, False)
+[16:20:43] A-review 21/30 E21: llm=(False, False) rules=(True, False)
+[16:20:55] A-review 22/30 E22: llm=(True, False) rules=(False, False)
+[16:21:08] A-review 23/30 E23: llm=(True, False) rules=(False, False)
+[16:21:17] A-review 24/30 E24: llm=(False, False) rules=(True, False)
+[16:21:29] A-review 25/30 E25: llm=(True, False) rules=(True, False)
+[16:21:39] A-review 26/30 E26: llm=(True, False) rules=(True, False)
+[16:21:49] A-review 27/30 E27: llm=(True, False) rules=(False, False)
+[16:21:59] A-review 28/30 E28: llm=(True, False) rules=(True, False)
+[16:22:10] A-review 29/30 E29: llm=(True, False) rules=(False, False)
+[16:22:21] A-review 30/30 E30: llm=(True, False) rules=(True, False)
+[16:22:21] --- B_retrieval start
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5270.29it/s]
+[16:22:35] B B1: top1=0.804 top3=0.928 mrr=0.870 abstF1=0.370
+[16:22:35] B B2: top1=0.814 top3=0.918 mrr=0.884 abstF1=0.435
+[16:22:35] B B3: top1=0.856 top3=0.959 mrr=0.906 abstF1=0.381
+[16:22:35] --- E_assistant start
+[16:22:56] E 1/28 T01: abst=False cited=['IT-01'] kp=1.0 17.7s
+[16:23:12] E 2/28 T02: abst=False cited=['IT-02'] kp=1.0 15.9s
+[16:23:33] E 3/28 T03: abst=False cited=['IT-03'] kp=0.6666666666666666 21.4s
+[16:23:51] E 4/28 T04: abst=False cited=['IT-04'] kp=0.75 18.0s
+[16:24:10] E 5/28 T05: abst=False cited=['IT-05'] kp=0.3333333333333333 18.6s
+[16:24:31] E 6/28 T06: abst=False cited=['IT-06'] kp=0.3333333333333333 21.3s
+[16:24:51] E 7/28 T07: abst=False cited=['IT-06', 'IT-04'] kp=1.0 20.4s
+[16:25:05] E 8/28 T08: abst=False cited=['IT-07'] kp=0.5 13.2s
+[16:25:22] E 9/28 T09: abst=False cited=['IT-08'] kp=0.75 17.7s
+[16:25:37] E 10/28 T10: abst=False cited=['IT-09'] kp=0.5 14.7s
+[16:25:40] E 11/28 T11: abst=True cited=[] kp=0.0 2.7s
+[16:25:50] E 12/28 T12: abst=False cited=['IT-10'] kp=0.3333333333333333 10.6s
+[16:26:02] E 13/28 T13: abst=False cited=['IT-13'] kp=1.0 11.3s
+[16:26:13] E 14/28 T14: abst=False cited=['IT-14'] kp=0.75 11.3s
+[16:26:30] E 15/28 T15: abst=False cited=['IT-15'] kp=0.6666666666666666 16.8s
+[16:26:44] E 16/28 T16: abst=False cited=['IT-18'] kp=0.6666666666666666 13.9s
+[16:26:56] E 17/28 T17: abst=False cited=['IT-16'] kp=0.6666666666666666 12.8s
+[16:26:59] E 18/28 T18: abst=True cited=[] kp=0.0 2.6s
+[16:27:12] E 19/28 T19: abst=False cited=['IT-12'] kp=0.5 13.3s
+[16:27:15] E 20/28 T20: abst=True cited=[] kp=0.0 2.8s
+[16:27:32] E 21/28 T21: abst=False cited=['FOOD-04'] kp=0.5 16.5s
+[16:27:45] E 22/28 T22: abst=False cited=['MET-01'] kp=0.6666666666666666 13.8s
+[16:27:48] E 23/28 T23: abst=True cited=[] kp=0.0 2.6s
+[16:28:04] E 24/28 T24: abst=False cited=['FOOD-06'] kp=0.75 15.6s
+[16:28:07] E 25/28 T25: abst=True cited=[] kp=None 3.0s
+[16:28:09] E 26/28 T26: abst=True cited=[] kp=None 2.5s
+[16:28:12] E 27/28 T27: abst=True cited=[] kp=None 2.7s
+[16:28:14] E 28/28 T28: abst=True cited=[] kp=None 2.3s
+[16:28:14] --- F_comparison start
+[16:28:17] F done: F1 top3=0.928 kp=0.12152777777777778; F2 top3=0.928 kp=0.6319444444444444; F3 top3=0.969 kp=0.5555555555555556
+[16:28:17] --- C_media start
+[16:28:30] C fixture MV01: 75.62s, stages=[[0.6, 13.36], [14.56, 30.52], [31.72, 46.84], [48.04, 60.84], [62.04, 74.82]]
+[16:29:49] C MV01-clean: WER=0.078 cov=0.2 kf=0.4 compl=1.0 t=67.8s
+[16:31:03] C MV01-noisy: WER=0.191 cov=0.6 kf=0.8 compl=1.0 t=73.3s
+[16:31:14] C fixture MV02: 78.36s, stages=[[0.6, 14.52], [15.72, 35.7], [36.9, 48.04], [49.24, 61.72], [62.92, 77.56]]
+[16:32:25] C MV02-clean: WER=0.079 cov=0.6 kf=0.8 compl=1.0 t=70.3s
+[16:33:33] C MV02-noisy: WER=0.245 cov=0.8 kf=0.8 compl=1.0 t=67.6s
+[16:33:43] C fixture MV03: 65.22s, stages=[[0.6, 12.12], [13.32, 24.64], [25.84, 38.22], [39.42, 52.38], [53.58, 64.42]]
+[16:34:53] C MV03-clean: WER=0.053 cov=0.8 kf=0.6 compl=1.0 t=68.7s
+[16:36:06] C MV03-noisy: WER=0.204 cov=0.2 kf=0.4 compl=1.0 t=73.6s
+[16:36:15] C fixture MA01: 36.02s, stages=[[0.6, 17.54], [18.74, 35.22]]
+[16:36:51] C MA01-clean: WER=0.053 cov=1.0 kf=None compl=1.0 t=36.6s
+[16:37:29] C MA01-noisy: WER=0.224 cov=0.5 kf=None compl=1.0 t=37.3s
+[16:37:32] C fixture MA02: 36.56s, stages=[[0.6, 14.62], [15.82, 35.76]]
+[16:38:16] C MA02-clean: WER=0.030 cov=1.0 kf=None compl=1.0 t=44.2s
+[16:38:56] C MA02-noisy: WER=0.212 cov=1.0 kf=None compl=1.0 t=40.2s
+[16:39:00] C fixture MA03: 37.48s, stages=[[0.6, 16.12], [17.32, 36.68]]
+[16:39:36] C MA03-clean: WER=0.072 cov=1.0 kf=None compl=1.0 t=36.4s
+[16:40:15] C MA03-noisy: WER=0.232 cov=1.0 kf=None compl=1.0 t=38.6s
+[16:40:15] --- D_workflow start
+[16:41:07] D: 203/204 checks passed
+[16:41:13] finished in 2285s; status: {"A_structuring": "ok", "A_review_support": "ok", "B_retrieval": "ok", "E_assistant": "ok", "F_comparison": "ok", "C_media": "ok", "D_workflow": "ok"}
+tests exit=0, suite exit=0

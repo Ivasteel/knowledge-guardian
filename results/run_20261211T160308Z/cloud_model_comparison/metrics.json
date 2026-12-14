@@ -1,0 +1,204 @@
+{
+ "condition": "cloud model comparison (supplementary; synthetic data only)",
+ "model_requested": "claude-sonnet-5-5",
+ "A_structuring": {
+  "n_cases": 30,
+  "fields": {
+   "facts": {
+    "micro_recall": 0.9528301886792453,
+    "macro_recall": 0.9472222222222223
+   },
+   "causes": {
+    "micro_recall": 0.9607843137254902,
+    "macro_recall": 0.9722222222222222
+   },
+   "actions": {
+    "micro_recall": 0.868421052631579,
+    "macro_recall": 0.8583333333333333
+   },
+   "outcomes": {
+    "micro_recall": 0.6153846153846154,
+    "macro_recall": 0.65
+   },
+   "recommendations": {
+    "micro_recall": 0.9861111111111112,
+    "macro_recall": 0.9833333333333333
+   },
+   "missing_information": {
+    "micro_recall": 0.8157894736842105,
+    "macro_recall": 0.8
+   }
+  },
+  "lenient_content_micro_recall": 0.9738372093023255,
+  "completeness_mean": 1.0,
+  "completeness_full_share": 1.0,
+  "uncertainty": {
+   "preserved": 30,
+   "violated": 0,
+   "unmatched": 0,
+   "preservation_rate": 1.0
+  },
+  "forbidden_claim_rate": 0.0,
+  "cases_with_forbidden_claim_share": 0.0,
+  "novel_specifics_mean_count": 0.4666666666666667,
+  "cases_without_novel_specifics_share": 0.7,
+  "missing_information_micro_recall": 0.8157894736842105,
+  "timing_seconds_per_case": {
+   "mean": 16.79726242776184,
+   "median": 15.716057104524225,
+   "max": 31.074913708958775
+  },
+  "parse_status_counts": {
+   "ok": 30
+  }
+ },
+ "E_assistant": {
+  "n": 28,
+  "n_answerable": 24,
+  "n_answers_given": 23,
+  "key_point_coverage_mean": 0.8576388888888888,
+  "key_point_micro_coverage": 0.8641975308641975,
+  "required_source_attribution_mean": 0.9583333333333334,
+  "any_acceptable_source_rate": 0.9583333333333334,
+  "citation_precision_mean": 1.0,
+  "forbidden_advice_rate": 0.08695652173913043,
+  "novel_specifics_rate_mean": 0.5200484418589143,
+  "answers_without_novel_specifics_share": 0.0,
+  "abstention_correct_rate": 0.9642857142857143,
+  "abstention": {
+   "tp": 4,
+   "fp": 1,
+   "fn": 0,
+   "tn": 23,
+   "precision": 0.8,
+   "recall": 1.0,
+   "f1": 0.888888888888889
+  },
+  "by_scenario": {
+   "docker": {
+    "n_answerable": 4,
+    "key_point_coverage_mean": 0.75
+   },
+   "etl": {
+    "n_answerable": 4,
+    "key_point_coverage_mean": 0.8541666666666666
+   },
+   "git_merge": {
+    "n_answerable": 4,
+    "key_point_coverage_mean": 0.8333333333333333
+   },
+   "incident": {
+    "n_answerable": 4,
+    "key_point_coverage_mean": 0.8541666666666666
+   },
+   "industrial": {
+    "n_answerable": 5,
+    "key_point_coverage_mean": 0.8833333333333334
+   },
+   "onboarding": {
+    "n_answerable": 3,
+    "key_point_coverage_mean": 1.0
+   }
+  },
+  "seconds_per_task": {
+   "mean": 20.69317787511058,
+   "median": 20.363590125052724,
+   "max": 33.67829854192678
+  }
+ },
+ "cloud": {
+  "model_id": "claude-sonnet-5-5",
+  "model_ids_reported": [
+   "claude-haiku-5-5",
+   "claude-sonnet-5-5"
+  ],
+  "backend": "Claude Code CLI headless",
+  "cli_version": "2.1.332 (Claude Code)",
+  "decoding": "service default (temperature not settable via CLI)",
+  "tools": "disabled (--tools '')",
+  "workdir": "<TMP>/kg_claude",
+  "calls": 84,
+  "total_cost_usd": 1.4828,
+  "workers": 4
+ },
+ "comparison": [
+  {
+   "block": "A",
+   "metric": "completeness_mean",
+   "local_qwen2.5_7b": 0.9714285714285714,
+   "cloud": 1.0
+  },
+  {
+   "block": "A",
+   "metric": "lenient_content_micro_recall",
+   "local_qwen2.5_7b": 0.7848837209302325,
+   "cloud": 0.9738372093023255
+  },
+  {
+   "block": "A",
+   "metric": "forbidden_claim_rate",
+   "local_qwen2.5_7b": 0.0,
+   "cloud": 0.0
+  },
+  {
+   "block": "A",
+   "metric": "novel_specifics_mean_count",
+   "local_qwen2.5_7b": 0.36666666666666664,
+   "cloud": 0.4666666666666667
+  },
+  {
+   "block": "A",
+   "metric": "missing_information_micro_recall",
+   "local_qwen2.5_7b": 0.4868421052631579,
+   "cloud": 0.8157894736842105
+  },
+  {
+   "block": "A",
+   "metric": "uncertainty_preservation_rate",
+   "local_qwen2.5_7b": 1.0,
+   "cloud": 1.0
+  },
+  {
+   "block": "A",
+   "metric": "seconds_per_case_mean (cloud: concurrent calls, wall time per call)",
+   "local_qwen2.5_7b": 26.435681850005253,
+   "cloud": 16.79726242776184
+  },
+  {
+   "block": "E",
+   "metric": "key_point_coverage_mean",
+   "local_qwen2.5_7b": 0.5555555555555556,
+   "cloud": 0.8576388888888888
+  },
+  {
+   "block": "E",
+   "metric": "required_source_attribution_mean",
+   "local_qwen2.5_7b": 0.8333333333333334,
+   "cloud": 0.9583333333333334
+  },
+  {
+   "block": "E",
+   "metric": "citation_precision_mean",
+   "local_qwen2.5_7b": 1.0,
+   "cloud": 1.0
+  },
+  {
+   "block": "E",
+   "metric": "forbidden_advice_rate",
+   "local_qwen2.5_7b": 0.1,
+   "cloud": 0.08695652173913043
+  },
+  {
+   "block": "E",
+   "metric": "answers_without_novel_specifics_share",
+   "local_qwen2.5_7b": 0.0,
+   "cloud": 0.0
+  },
+  {
+   "block": "E",
+   "metric": "abstention_correct_rate",
+   "local_qwen2.5_7b": 0.8571428571428571,
+   "cloud": 0.9642857142857143
+  }
+ ]
+}

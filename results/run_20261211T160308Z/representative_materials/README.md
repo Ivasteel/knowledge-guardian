@@ -1,0 +1,1 @@
+Representative generated materials (copies). SYNTHETIC: TTS speech (macOS voice Lesya) and rendered schematic slides, not recordings of people or workplaces. Drafts prepared with a local model; approved in Experiment D only by a simulated reviewer role.

@@ -1,0 +1,69 @@
+{
+ "status": "frozen 2026-12-11T16:02:58Z (tuned on datasets/dev only; see research/EXPERIMENT_PROTOCOL.md)",
+ "seed": 0,
+ "prompt_version": "p1",
+ "structuring": {
+  "max_tokens": 1400
+ },
+ "consistency": {
+  "max_tokens": 120,
+  "rule_support_threshold": 0.5
+ },
+ "retrieval": {
+  "bm25_prefix_len": 6,
+  "b1_weights": [
+   1.0,
+   1.0
+  ],
+  "f2_weights": [
+   3.0,
+   2.0,
+   1.5,
+   1.0
+  ],
+  "f3_weights": [
+   3.0,
+   2.0,
+   1.5,
+   1.0
+  ],
+  "f3_index_includes_narrative": true,
+  "semantic_chunk_words": 80,
+  "rrf_k": 60,
+  "depth": 30,
+  "abstain_bm25": 3.7963,
+  "abstain_f2_bm25": 3.7737,
+  "abstain_sem": 0.8564,
+  "abstain_hybrid_sem": 0.867
+ },
+ "assistant": {
+  "k": 3,
+  "max_tokens": 500,
+  "context_includes_narrative": true,
+  "max_narrative_chars": 2500,
+  "retrieval_abstain_sem": 0.7331,
+  "max_chars_per_card": 2500,
+  "relevance_check": true
+ },
+ "media": {
+  "scene_threshold": 0.0128,
+  "pause_noise_db": -35,
+  "pause_min_dur": 0.9,
+  "seg_max_tokens": 900,
+  "stage_pause_s": 1.2,
+  "snr_db": 10.0,
+  "noise_seed": 0,
+  "seg_show_pauses": false
+ },
+ "recommendations": {
+  "n": 5,
+  "max_tokens": 900
+ },
+ "tuning_record": {
+  "retrieval_and_thresholds": "results/dev_runs/tuning_20261211T151947Z.json",
+  "structuring_prompt": "p1 vs p2 on dev: equal lenient recall 0.787, p2 more novel specifics (0.67 vs 0.17 per case) -> p1; max_tokens 1100 -> 1400 after 1/6 truncated outputs",
+  "assistant": "results/dev_runs/assistant_variants_dev.json (selected devtest_E7: relevance check + answer prompt, 2500 chars per card)",
+  "media_segmentation": "results/dev_runs/segmentation_variants_dev.txt (plain listing)",
+  "consistency": "rule_support_threshold kept at the a-priori 0.5 (no single threshold separated dev originals and corruptions better)"
+ }
+}

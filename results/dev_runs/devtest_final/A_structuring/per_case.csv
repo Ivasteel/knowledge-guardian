@@ -1,0 +1,7 @@
+case_id,domain,seconds,prompt_tokens,generation_tokens,finish_reason,parse_status,completeness,recall_facts,recall_causes,recall_actions,recall_outcomes,recall_recommendations,recall_missing_information,lenient_content_recall,uncertainty_rate,uncertainty_violated,forbidden_matched,novel_specifics,novel_tokens
+DEV-IT-01,it,24.3,1421,598,stop,ok,1.0,0.6666666666666666,0.0,0.5,0.0,1.0,1.0,0.6923076923076923,,0,0,0,[]
+DEV-IT-02,it,28.57,1448,787,stop,ok,1.0,1.0,0.0,0.6666666666666666,0.5,1.0,0.5,0.7857142857142857,,0,0,0,[]
+DEV-IT-03,it,36.83,1445,1076,stop,ok,1.0,1.0,1.0,0.0,1.0,1.0,0.6666666666666666,0.8333333333333334,1.0,0,0,0,[]
+DEV-IT-04,it,37.13,1523,1066,stop,ok,1.0,0.75,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.5714285714285714,,0,0,1,"[""python""]"
+DEV-FOOD-01,food,37.15,1435,1178,stop,ok,1.0,1.0,1.0,0.6666666666666666,0.0,1.0,0.6666666666666666,1.0,1.0,0,0,0,[]
+DEV-MET-01,metal,34.69,1440,1009,stop,ok,1.0,1.0,1.0,0.6666666666666666,0.5,0.75,0.6666666666666666,0.8571428571428571,,0,0,0,[]

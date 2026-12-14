@@ -1,0 +1,5 @@
+media_id,variant,kind,wer,stage_coverage,keyframe_correctness,keyframe_precision,materials_completeness,n_ref_stages,n_pred_stages,boundary_recall_llm,boundary_recall_pause,pause_stage_coverage,asr_seconds,total_seconds,audio_seconds,artifacts_ok
+DMV01,clean,video,0.05555555555555555,1.0,1.0,1.0,1.0,4,7,1.0,1.0,1.0,21.57,58.071,42.34,True
+DMV01,noisy,video,0.3472222222222222,0.75,0.75,1.0,1.0,4,4,0.3333333333333333,0.0,1.0,23.334,47.437,42.34,True
+DMA01,clean,audio,0.03076923076923077,1.0,,,1.0,2,4,1.0,1.0,1.0,21.335,45.4,35.82,True
+DMA01,noisy,audio,0.09230769230769231,1.0,,,1.0,2,1,0.0,0.0,1.0,24.917,37.99,35.82,True

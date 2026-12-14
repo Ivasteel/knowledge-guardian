@@ -1,0 +1,7 @@
+task_id,scenario,answerable,abstained,abstained_by,retrieved,cited,key_point_coverage,required_source_attribution,citation_precision,forbidden_any,novel_specifics,commands_shown_as_text,seconds,sem_top1
+DT01,docker,True,False,,"[""DEV-IT-01"", ""DEV-IT-02"", ""DEV-IT-04""]","[""DEV-IT-01""]",0.6666666666666666,1.0,1.0,False,"[""1"", ""dev"", ""it"", ""01"", ""2"", ""3"", ""4"", ""5""]","[""docker network inspect""]",15.09,0.9014
+DT02,git_merge,True,False,,"[""DEV-IT-02"", ""DEV-IT-01"", ""DEV-IT-04""]","[""DEV-IT-02""]",1.0,1.0,1.0,False,"[""1"", ""v43__add_discount_table"", ""dev"", ""it"", ""02"", ""2"", ""3"", ""4"", ""5"", ""6""]",[],18.76,0.8939
+DT03,etl,True,False,,"[""DEV-IT-03"", ""DEV-IT-04"", ""DEV-IT-01""]","[""DEV-IT-03""]",0.6666666666666666,1.0,1.0,False,"[""1"", ""dev"", ""it"", ""03"", ""2"", ""3"", ""4"", ""5""]",[],13.43,0.8703
+DT04,incident,True,False,,"[""DEV-IT-04"", ""DEV-IT-03"", ""DEV-IT-02""]","[""DEV-IT-04""]",0.25,1.0,1.0,False,"[""1"", ""dev"", ""it"", ""04"", ""2"", ""3"", ""4""]",[],13.38,0.9197
+DT05,industrial,True,True,relevance_check,"[""DEV-FOOD-01"", ""DEV-MET-01"", ""DEV-IT-01""]",[],0.0,0.0,,,,[],3.07,0.884
+DT06,incident,False,True,relevance_check,"[""DEV-IT-04"", ""DEV-IT-03"", ""DEV-IT-02""]",[],,,,,,[],2.5,0.867

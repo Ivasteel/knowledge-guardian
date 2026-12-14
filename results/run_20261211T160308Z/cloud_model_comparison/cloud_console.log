@@ -1,0 +1,4 @@
+[16:42:43] supplementary cloud model comparison on eval (claude-sonnet-5-5); local results unchanged
+[16:44:57] [cloud] A done: lenient=0.9738372093023255 calls=30
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 12474.28it/s]
+[16:49:20] cloud comparison done: calls=84 cost_usd=1.4828 models=['claude-haiku-5-5', 'claude-sonnet-5-5']

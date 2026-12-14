@@ -1,0 +1,27 @@
+# Python and OS
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.venv/
+venv/
+
+# secrets and local settings (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# generated locally
+demo/state/
+demo/certs/
+results/test_logs/
+management_models/out/
+# new experiment runs stay local; the frozen run and the demo source run are tracked
+results/run_*/
+!results/run_20261211T160308Z/
+results/dev_runs/*
+!results/dev_runs/devtest_final/
+!results/dev_runs/assistant_variants_dev.json
+!results/dev_runs/segmentation_variants_dev.txt

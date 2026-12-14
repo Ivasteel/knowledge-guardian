@@ -1,0 +1,45 @@
+{
+ "media_id": "MA01",
+ "kind": "audio",
+ "case_id": "IT-14",
+ "synthetic": true,
+ "voice": "Lesya",
+ "sample_rate": 22050,
+ "lead_in_s": 0.6,
+ "stage_pause_s": 1.2,
+ "tail_s": 0.8,
+ "noise": {
+  "type": "white_gaussian",
+  "snr_db": 10.0,
+  "seed": 0
+ },
+ "stage_intervals": [
+  [
+   0.6,
+   17.54
+  ],
+  [
+   18.74,
+   35.22
+  ]
+ ],
+ "duration_s": 36.02,
+ "files": {
+  "audio_clean": "results/run_20261211T160308Z/C_media/MA01/fixture/audio_clean.wav",
+  "audio_noisy": "results/run_20261211T160308Z/C_media/MA01/fixture/audio_noisy.wav"
+ },
+ "tts": [
+  {
+   "stage_id": 1,
+   "tts_seconds": 7.186
+  },
+  {
+   "stage_id": 2,
+   "tts_seconds": 1.225
+  }
+ ],
+ "sha256": {
+  "audio_clean": "8988872f5d1e25058936d395dfb635df93d437f7d17d1979d06c0455f5465829",
+  "audio_noisy": "c792ab4a09adcc3ca601dffb6ff262ecbe2bf8b82b006f0a44a7d53ed67c4ab5"
+ }
+}

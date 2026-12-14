@@ -1,0 +1,45 @@
+{
+ "media_id": "MA02",
+ "kind": "audio",
+ "case_id": "FOOD-06",
+ "synthetic": true,
+ "voice": "Lesya",
+ "sample_rate": 22050,
+ "lead_in_s": 0.6,
+ "stage_pause_s": 1.2,
+ "tail_s": 0.8,
+ "noise": {
+  "type": "white_gaussian",
+  "snr_db": 10.0,
+  "seed": 0
+ },
+ "stage_intervals": [
+  [
+   0.6,
+   14.62
+  ],
+  [
+   15.82,
+   35.76
+  ]
+ ],
+ "duration_s": 36.56,
+ "files": {
+  "audio_clean": "results/run_20261211T160308Z/C_media/MA02/fixture/audio_clean.wav",
+  "audio_noisy": "results/run_20261211T160308Z/C_media/MA02/fixture/audio_noisy.wav"
+ },
+ "tts": [
+  {
+   "stage_id": 1,
+   "tts_seconds": 1.949
+  },
+  {
+   "stage_id": 2,
+   "tts_seconds": 1.469
+  }
+ ],
+ "sha256": {
+  "audio_clean": "0a5f752aa9c08f1d3b0e0032e54e7d0c1da03d7e687772e53cfc2cf3885ed92d",
+  "audio_noisy": "a2b8a3a8443f2f2d3b7370ba18d17b8361de64b4c7c771c5e2fb17cb38dad30c"
+ }
+}

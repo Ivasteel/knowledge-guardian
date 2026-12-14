@@ -1,0 +1,61 @@
+{
+ "n": 28,
+ "n_answerable": 24,
+ "n_answers_given": 20,
+ "key_point_coverage_mean": 0.5555555555555556,
+ "key_point_micro_coverage": 0.5555555555555556,
+ "required_source_attribution_mean": 0.8333333333333334,
+ "any_acceptable_source_rate": 0.8333333333333334,
+ "citation_precision_mean": 1.0,
+ "forbidden_advice_rate": 0.1,
+ "novel_specifics_rate_mean": 0.6106567617165444,
+ "answers_without_novel_specifics_share": 0.0,
+ "abstention_correct_rate": 0.8571428571428571,
+ "abstention": {
+  "tp": 4,
+  "fp": 4,
+  "fn": 0,
+  "tn": 20,
+  "precision": 0.5,
+  "recall": 1.0,
+  "f1": 0.6666666666666666
+ },
+ "by_scenario": {
+  "docker": {
+   "n_answerable": 4,
+   "key_point_coverage_mean": 0.6666666666666666
+  },
+  "etl": {
+   "n_answerable": 4,
+   "key_point_coverage_mean": 0.5208333333333334
+  },
+  "git_merge": {
+   "n_answerable": 4,
+   "key_point_coverage_mean": 0.6041666666666666
+  },
+  "incident": {
+   "n_answerable": 4,
+   "key_point_coverage_mean": 0.7708333333333333
+  },
+  "industrial": {
+   "n_answerable": 5,
+   "key_point_coverage_mean": 0.3833333333333333
+  },
+  "onboarding": {
+   "n_answerable": 3,
+   "key_point_coverage_mean": 0.38888888888888884
+  }
+ },
+ "seconds_per_task": {
+  "mean": 12.001897906161114,
+  "median": 13.534497354063205,
+  "max": 21.417096207966097
+ },
+ "answers_with_commands_shown_as_text": 4,
+ "index": {
+  "bm25_index_seconds": 0.005101750022731721,
+  "semantic_index_seconds": 3.5002590420190245,
+  "n_docs": 30,
+  "n_vectors": 195
+ }
+}

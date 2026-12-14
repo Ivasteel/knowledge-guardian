@@ -1,0 +1,68 @@
+{
+ "clean": {
+  "n": 2,
+  "audio": {
+   "n": 1,
+   "wer_micro": 0.03076923076923077,
+   "wer_macro": 0.03076923076923077,
+   "stage_coverage_mean": 1.0,
+   "keyframe_correctness_mean": null,
+   "materials_completeness_mean": 1.0
+  },
+  "video": {
+   "n": 1,
+   "wer_micro": 0.05555555555555555,
+   "wer_macro": 0.05555555555555555,
+   "stage_coverage_mean": 1.0,
+   "keyframe_correctness_mean": 1.0,
+   "materials_completeness_mean": 1.0
+  },
+  "all": {
+   "n": 2,
+   "wer_micro": 0.043795620437956206,
+   "wer_macro": 0.04316239316239316,
+   "stage_coverage_mean": 1.0,
+   "keyframe_correctness_mean": 1.0,
+   "materials_completeness_mean": 1.0
+  },
+  "pause_stage_coverage_mean": 1.0,
+  "boundary_recall_llm_mean": 1.0,
+  "boundary_recall_pause_mean": 1.0,
+  "artifacts_all_ok_share": 1.0,
+  "asr_realtime_factor_mean": 0.5525321524433167,
+  "keyframe_slide_identity_mean": 1.0
+ },
+ "noisy": {
+  "n": 2,
+  "audio": {
+   "n": 1,
+   "wer_micro": 0.09230769230769231,
+   "wer_macro": 0.09230769230769231,
+   "stage_coverage_mean": 1.0,
+   "keyframe_correctness_mean": null,
+   "materials_completeness_mean": 1.0
+  },
+  "video": {
+   "n": 1,
+   "wer_micro": 0.3472222222222222,
+   "wer_macro": 0.3472222222222222,
+   "stage_coverage_mean": 0.75,
+   "keyframe_correctness_mean": 0.75,
+   "materials_completeness_mean": 1.0
+  },
+  "all": {
+   "n": 2,
+   "wer_micro": 0.22627737226277372,
+   "wer_macro": 0.21976495726495726,
+   "stage_coverage_mean": 0.875,
+   "keyframe_correctness_mean": 0.75,
+   "materials_completeness_mean": 1.0
+  },
+  "pause_stage_coverage_mean": 1.0,
+  "boundary_recall_llm_mean": 0.16666666666666666,
+  "boundary_recall_pause_mean": 0.0,
+  "artifacts_all_ok_share": 1.0,
+  "asr_realtime_factor_mean": 0.6233635175826648,
+  "keyframe_slide_identity_mean": 0.5
+ }
+}

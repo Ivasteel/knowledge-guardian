@@ -1,0 +1,298 @@
+[
+ {
+  "query_id": "DQ01",
+  "ranked": [
+   "DEV-IT-01",
+   "DEV-FOOD-01",
+   "DEV-IT-03"
+  ],
+  "scores": [
+   8.2589,
+   0.0,
+   0.0
+  ],
+  "abstained": false,
+  "top_score": 8.258891853845174,
+  "latency_ms": 0.5746249807998538
+ },
+ {
+  "query_id": "DQ02",
+  "ranked": [
+   "DEV-IT-02"
+  ],
+  "scores": [
+   10.1784
+  ],
+  "abstained": false,
+  "top_score": 10.178411827882176,
+  "latency_ms": 0.18687499687075615
+ },
+ {
+  "query_id": "DQ03",
+  "ranked": [
+   "DEV-IT-03",
+   "DEV-IT-04",
+   "DEV-FOOD-01",
+   "DEV-MET-01"
+  ],
+  "scores": [
+   10.5106,
+   0.7927,
+   0.6117,
+   0.6106
+  ],
+  "abstained": false,
+  "top_score": 10.510585369057745,
+  "latency_ms": 0.2535840030759573
+ },
+ {
+  "query_id": "DQ04",
+  "ranked": [
+   "DEV-IT-04",
+   "DEV-FOOD-01"
+  ],
+  "scores": [
+   5.5988,
+   0.8306
+  ],
+  "abstained": false,
+  "top_score": 5.598825526635403,
+  "latency_ms": 0.16808300279080868
+ },
+ {
+  "query_id": "DQ05",
+  "ranked": [
+   "DEV-FOOD-01",
+   "DEV-MET-01",
+   "DEV-IT-04",
+   "DEV-IT-01"
+  ],
+  "scores": [
+   10.2092,
+   0.8295,
+   0.5715,
+   0.5571
+  ],
+  "abstained": false,
+  "top_score": 10.209164707424314,
+  "latency_ms": 0.20654196850955486
+ },
+ {
+  "query_id": "DQ06",
+  "ranked": [
+   "DEV-MET-01",
+   "DEV-IT-01"
+  ],
+  "scores": [
+   10.0037,
+   0.5571
+  ],
+  "abstained": false,
+  "top_score": 10.003710805940422,
+  "latency_ms": 0.20183296874165535
+ },
+ {
+  "query_id": "DQ07",
+  "ranked": [
+   "DEV-IT-01",
+   "DEV-IT-04",
+   "DEV-MET-01",
+   "DEV-IT-02"
+  ],
+  "scores": [
+   1.9844,
+   1.8349,
+   0.6106,
+   0.0
+  ],
+  "abstained": true,
+  "top_score": 1.9844174583675689,
+  "latency_ms": 0.16841699834913015
+ },
+ {
+  "query_id": "DQ08",
+  "ranked": [
+   "DEV-IT-02",
+   "DEV-IT-04",
+   "DEV-IT-01",
+   "DEV-IT-03",
+   "DEV-FOOD-01"
+  ],
+  "scores": [
+   1.8904,
+   1.2633,
+   1.2314,
+   0.8112,
+   0.0
+  ],
+  "abstained": true,
+  "top_score": 1.8904330794107784,
+  "latency_ms": 0.22841698955744505
+ },
+ {
+  "query_id": "DQ09",
+  "ranked": [
+   "DEV-IT-02",
+   "DEV-IT-03",
+   "DEV-IT-04",
+   "DEV-IT-01"
+  ],
+  "scores": [
+   2.4793,
+   1.3063,
+   0.7927,
+   0.5571
+  ],
+  "abstained": true,
+  "top_score": 2.4792660757292744,
+  "latency_ms": 0.18691702280193567
+ },
+ {
+  "query_id": "DQ10",
+  "ranked": [
+   "DEV-IT-04"
+  ],
+  "scores": [
+   4.8881
+  ],
+  "abstained": false,
+  "top_score": 4.888145150804015,
+  "latency_ms": 0.15633401926606894
+ },
+ {
+  "query_id": "DQ11",
+  "ranked": [
+   "DEV-FOOD-01",
+   "DEV-MET-01",
+   "DEV-IT-02",
+   "DEV-IT-04"
+  ],
+  "scores": [
+   2.2358,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "abstained": true,
+  "top_score": 2.2358017207780954,
+  "latency_ms": 0.2299170009791851
+ },
+ {
+  "query_id": "DQ12",
+  "ranked": [
+   "DEV-MET-01"
+  ],
+  "scores": [
+   2.6994
+  ],
+  "abstained": true,
+  "top_score": 2.6993931019088975,
+  "latency_ms": 0.16875006258487701
+ },
+ {
+  "query_id": "DQ13",
+  "ranked": [
+   "DEV-IT-01",
+   "DEV-IT-02",
+   "DEV-MET-01",
+   "DEV-IT-04"
+  ],
+  "scores": [
+   5.0043,
+   1.8904,
+   1.3497,
+   0.0
+  ],
+  "abstained": false,
+  "top_score": 5.004260935386292,
+  "latency_ms": 0.19883294589817524
+ },
+ {
+  "query_id": "DQ14",
+  "ranked": [
+   "DEV-IT-03"
+  ],
+  "scores": [
+   5.7119
+  ],
+  "abstained": false,
+  "top_score": 5.711851350535594,
+  "latency_ms": 0.17529097385704517
+ },
+ {
+  "query_id": "DQ15",
+  "ranked": [
+   "DEV-MET-01",
+   "DEV-IT-03"
+  ],
+  "scores": [
+   11.7353,
+   0.5909
+  ],
+  "abstained": false,
+  "top_score": 11.73529751194808,
+  "latency_ms": 0.17654197290539742
+ },
+ {
+  "query_id": "DQ16",
+  "ranked": [
+   "DEV-IT-01",
+   "DEV-IT-04"
+  ],
+  "scores": [
+   1.9844,
+   0.5715
+  ],
+  "abstained": true,
+  "top_score": 1.984416510624546,
+  "latency_ms": 0.27929095085710287
+ },
+ {
+  "query_id": "DQ17",
+  "ranked": [],
+  "scores": [],
+  "abstained": true,
+  "top_score": 0.0,
+  "latency_ms": 0.14483300037682056
+ },
+ {
+  "query_id": "DQ18",
+  "ranked": [
+   "DEV-IT-03"
+  ],
+  "scores": [
+   1.3063
+  ],
+  "abstained": true,
+  "top_score": 1.3062531094176675,
+  "latency_ms": 0.1627919264137745
+ },
+ {
+  "query_id": "DQ19",
+  "ranked": [
+   "DEV-FOOD-01",
+   "DEV-MET-01",
+   "DEV-IT-02"
+  ],
+  "scores": [
+   2.7044,
+   0.0,
+   0.0
+  ],
+  "abstained": true,
+  "top_score": 2.7043909624430773,
+  "latency_ms": 0.1746250782161951
+ },
+ {
+  "query_id": "DQ20",
+  "ranked": [
+   "DEV-MET-01"
+  ],
+  "scores": [
+   1.8336
+  ],
+  "abstained": true,
+  "top_score": 1.8335997489050675,
+  "latency_ms": 0.17675000708550215
+ }
+]

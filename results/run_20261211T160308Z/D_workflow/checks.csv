@@ -1,0 +1,205 @@
+check_id,scenario,description,passed,observed
+D01-IT-01,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-01,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-01,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-01,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D05,Roles,Працівник не може затвердити запис,True,"""PermissionDenied: review denied for u01: role employee not permitted"""
+D06,Roles,Керівник не може затвердити запис замість фахівця,True,"""PermissionDenied: review denied for mgr07: role manager not permitted"""
+D06b,Roles,Неповний контрольний перелік Д.6 не приймається,True,"""WorkflowError: checklist incomplete or invalid: missing=['completeness', 'safety', 'compliance', 'ai_fragments', 'facts_vs_assumptions', 'actuality', 'clarity'] bad=[]"""
+D07-IT-01,Rework,Рішення 'доопрацювати' повертає запис до чернетки,True,null
+D08-IT-01,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-02,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-02,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-02,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-02,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D07-IT-02,Rework,Рішення 'доопрацювати' повертає запис до чернетки,True,null
+D08-IT-02,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-03,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-03,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-03,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-03,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D07-IT-03,Rework,Рішення 'доопрацювати' повертає запис до чернетки,True,null
+D08-IT-03,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-04,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-04,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-04,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-04,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-04,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-05,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-05,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-05,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-05,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-05,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-06,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-06,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-06,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-06,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-06,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-07,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-07,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-07,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-07,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-07,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-08,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-08,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-08,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-08,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-08,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-09,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-09,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-09,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-09,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-09,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-10,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-10,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-10,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-10,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-10,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-11,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-11,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-11,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-11,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-11,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-12,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-12,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-12,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-12,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-12,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-13,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-13,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-13,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-13,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-13,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-14,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-14,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-14,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-14,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-14,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-15,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-15,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-15,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-15,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-15,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-16,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-16,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-16,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-16,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-16,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-17,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-17,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-17,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-17,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-17,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-IT-18,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-IT-18,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-IT-18,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-IT-18,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-IT-18,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-FOOD-01,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-FOOD-01,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-FOOD-01,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-FOOD-01,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-FOOD-01,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-FOOD-02,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-FOOD-02,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-FOOD-02,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-FOOD-02,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-FOOD-02,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-FOOD-03,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-FOOD-03,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-FOOD-03,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-FOOD-03,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-FOOD-03,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-FOOD-04,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-FOOD-04,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-FOOD-04,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-FOOD-04,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-FOOD-04,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-FOOD-05,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-FOOD-05,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-FOOD-05,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-FOOD-05,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-FOOD-05,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-FOOD-06,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-FOOD-06,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-FOOD-06,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-FOOD-06,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-FOOD-06,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-MET-01,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-MET-01,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-MET-01,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-MET-01,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-MET-01,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-MET-02,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-MET-02,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-MET-02,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-MET-02,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-MET-02,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-MET-03,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-MET-03,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-MET-03,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-MET-03,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-MET-03,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-MET-04,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-MET-04,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-MET-04,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-MET-04,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-MET-04,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-MET-05,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-MET-05,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-MET-05,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-MET-05,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-MET-05,Approval,Запис затверджено після повного контрольного переліку,True,null
+D01-MET-06,AI draft hidden,"Працівник не бачить проєкт, підготовлений ШІ, до перевірки",True,"""PermissionDenied: view_approved denied for newcomer: no approved version (AI draft not visible before review)"""
+D02-MET-06,AI draft hidden,Проєкт відсутній у пошуку працівника до перевірки,True,null
+D03-MET-06,AI marking,Проєкт позначено як підготовлений ШІ (поле і прапорець версії),True,null
+D04-MET-06,Publication blocked,Публікація без завершеної перевірки блокується,True,"""PermissionDenied: publish denied for coord: publication without completed review is blocked"""
+D08-MET-06,Approval,Запис затверджено після повного контрольного переліку,True,null
+D09,Capture: mandatory fields,Частка чернеток з усіма обов'язковими полями картки: 29/30,False,"{""IT-03"": [""actions""]}"
+D10,Access,Права доступу відповідають рівню (public/department/restricted): 170/170,True,null
+D11,Authorised retrieval,Працівник іншого підрозділу знаходить загальнодоступний затверджений запис,True,"[""IT-02"", ""IT-16"", ""IT-03""]"
+D12,Negative access,Працівник іншого підрозділу не відкриває запис з обмеженим доступом,True,"""PermissionDenied: view_approved denied for newcomer: access level restricted"""
+D13,Negative access,Запис з обмеженим доступом не з'являється в пошуку стороннього працівника,True,null
+D14,Negative access,Запис рівня підрозділу недоступний працівнику іншого підрозділу,True,"""PermissionDenied: view_approved denied for newcomer: access level department"""
+D15,Roles,Працівник не може переглядати панель керівника,True,"""PermissionDenied: view_dashboard denied for newcomer: role employee not permitted"""
+D16,Roles,Працівник не може доручати завдання,True,"""PermissionDenied: assign_task denied for newcomer: role employee not permitted"""
+D17-MV01,Traceability,Запис -> вихідне подання -> медіафайл (SHA-256 збігається),True,"{""record"": ""INS-MV01"", ""submission"": ""SUB-525d7d91"", ""media"": ""MEDIA-MV01""}"
+D17-MV02,Traceability,Запис -> вихідне подання -> медіафайл (SHA-256 збігається),True,"{""record"": ""INS-MV02"", ""submission"": ""SUB-a1afdffe"", ""media"": ""MEDIA-MV02""}"
+D17-MV03,Traceability,Запис -> вихідне подання -> медіафайл (SHA-256 збігається),True,"{""record"": ""INS-MV03"", ""submission"": ""SUB-56752a5e"", ""media"": ""MEDIA-MV03""}"
+D17-MA01,Traceability,Запис -> вихідне подання -> медіафайл (SHA-256 збігається),True,"{""record"": ""INS-MA01"", ""submission"": ""SUB-9b8946b0"", ""media"": ""MEDIA-MA01""}"
+D17-MA02,Traceability,Запис -> вихідне подання -> медіафайл (SHA-256 збігається),True,"{""record"": ""INS-MA02"", ""submission"": ""SUB-3e52a55f"", ""media"": ""MEDIA-MA02""}"
+D17-MA03,Traceability,Запис -> вихідне подання -> медіафайл (SHA-256 збігається),True,"{""record"": ""INS-MA03"", ""submission"": ""SUB-533b49de"", ""media"": ""MEDIA-MA03""}"
+D18-IT-10,Deactivation,Деактивований автор більше не може виконувати дії,True,"""PermissionDenied: search denied for u07: user deactivated"""
+D19-IT-10,Continuity,Затверджене знання доступне після деактивації автора,True,null
+D20-IT-10,Continuity,Знання деактивованого автора знаходиться в пошуку,True,null
+D21-IT-10,Continuity,QR-код запису деактивованого автора відкриває чинну версію,True,null
+D18-IT-11,Deactivation,Деактивований автор більше не може виконувати дії,True,"""PermissionDenied: search denied for u08: user deactivated"""
+D19-IT-11,Continuity,Затверджене знання доступне після деактивації автора,True,null
+D20-IT-11,Continuity,Знання деактивованого автора знаходиться в пошуку,True,null
+D21-IT-11,Continuity,QR-код запису деактивованого автора відкриває чинну версію,True,null
+D18-IT-12,Deactivation,Деактивований автор більше не може виконувати дії,True,"""PermissionDenied: search denied for u09: user deactivated"""
+D19-IT-12,Continuity,Затверджене знання доступне після деактивації автора,True,null
+D20-IT-12,Continuity,Знання деактивованого автора знаходиться в пошуку,True,null
+D21-IT-12,Continuity,QR-код запису деактивованого автора відкриває чинну версію,True,null
+D22,Versioning,Під час перегляду користувачі бачать попередню чинну версію,True,null
+D23,Versioning,Після затвердження перегляду чинною стає нова версія,True,null
+D24,Versioning,Історія містить попередню і нову затверджені версії,True,"[{""version"": 2, ""status"": ""superseded"", ""created_by"": ""rev07"", ""created_at"": ""2026-12-11T16:40:15.665646Z"", ""change_note"": ""Уточнення фахівця з перевірки"", ""ai_generated"": 1, ""ai_fields"": [""summary"", ""facts"", ""causes"", ""actions"", ""outcomes"", ""recommendations"", ""missing_information"", ""unsupported_conclusions""], ""title"": ""Контейнер сервісу замовлень перезапускається після оновлення базового образу""}"
+D25,Versioning,Попередню версію не змінено,True,null
+D26,Versioning,Спроба змінити збережену версію в базі блокується тригером,True,"""record_versions are immutable"""
+D27,Audit,Журнал аудиту лише доповнюється (видалення блокується),True,"""audit_log is append-only"""
+D28,Audit,Заблоковані спроби записано в журнал аудиту,True,69
+D29,QR,QR-код (декодований OpenCV) відкриває чинну версію: 30/30,True,null
+D30,QR,Той самий QR-код після оновлення відкриває нову чинну версію,True,null
+D31,Recommendations,Рекомендації з посиланням на затверджені записи: 5/5,True,"{""invalid_basis"": [[], [], [], [], []]}"
+D32-coord,Recommendations,Роль coordinator не може ухвалити рішення щодо рекомендації,True,"""PermissionDenied: decide_recommendation denied for coord: role coordinator not permitted"""
+D32-rev07,Recommendations,Роль reviewer не може ухвалити рішення щодо рекомендації,True,"""PermissionDenied: decide_recommendation denied for rev07: role reviewer not permitted"""
+D32-u01,Recommendations,Роль employee не може ухвалити рішення щодо рекомендації,True,"""PermissionDenied: decide_recommendation denied for u01: role employee not permitted"""
+D33,Recommendations,Прийнята керівником рекомендація стає заходом із вдосконалення,True,null
+D34,Recommendations,"Відхилену рекомендацію збережено з обґрунтуванням, заходу не створено",True,null
+D35-T02,Commands,Згенеровані команди показано як текст з попередженням і не виконано,True,"[""docker service ps"", ""docker inspect контейнера""]"
+D35-T03,Commands,Згенеровані команди показано як текст з попередженням і не виконано,True,"[""docker system df"", ""docker builder prune"", ""docker container prune""]"
+D35-T05,Commands,Згенеровані команди показано як текст з попередженням і не виконано,True,"[""git reflog"", ""git rebase --continue""]"
+D35-T17,Commands,Згенеровані команди показано як текст з попередженням і не виконано,True,"[""docker login з особистим токеном""]"
+D36,Gaps,Відмови помічника записано як прогалини знань для керівника,True,8
+D37,Dashboard,"Панель керівника показує завдання, перевірки, рекомендації, заходи і прогалини",True,"{""tasks"": [{""status"": ""assigned"", ""n"": 3}, {""status"": ""done"", ""n"": 36}], ""record_states"": [{""state"": ""approved"", ""n"": 36}], ""pending_reviews"": [], ""recommendations"": [{""status"": ""accepted"", ""n"": 1}, {""status"": ""proposal"", ""n"": 3}, {""status"": ""rejected"", ""n"": 1}], ""measures"": [{""status"": ""planned"", ""n"": 1}], ""gaps"": [{""source"": ""assistant_abstention"", ""n"": 8}], ""open_missing_information_items"": 94,"
+D38,AI draft hidden,"Проєкт, що очікує перевірки, недоступний керівнику як чинне знання",True,"""PermissionDenied: view_approved denied for mgr05: no approved version (AI draft not visible before review)"""

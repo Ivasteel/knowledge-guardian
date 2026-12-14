@@ -1,0 +1,11 @@
+file 'results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_1.png'
+duration 15.720
+file 'results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_2.png'
+duration 21.180
+file 'results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_3.png'
+duration 12.340
+file 'results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_4.png'
+duration 13.680
+file 'results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_5.png'
+duration 15.440
+file 'results/run_20261211T160308Z/C_media/MV02/fixture/ref_slide_5.png'

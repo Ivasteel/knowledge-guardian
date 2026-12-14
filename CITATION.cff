@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this research prototype or its synthetic data, please cite it as below."
+title: "Knowledge Guardian: research prototype of an AI-supported operational knowledge management mechanism"
+type: software
+authors:
+  - family-names: "Ivchyk"
+    given-names: "Vasyl"
+    affiliation: "National Technical University \"Kharkiv Polytechnic Institute\""
+version: "1.0.0-research"
+repository-code: "https://github.com/Ivasteel/knowledge-guardian"
+abstract: >-
+  Functioning research prototype developed in connection with a PhD dissertation in Management
+  (specialty 073, NTU "Kharkiv Polytechnic Institute"). It implements an organisational and managerial
+  mechanism of operational knowledge management: capture of employees' experience in text, voice or video,
+  AI-prepared drafts that stay hidden until a designated reviewer approves them, versioned and access-controlled
+  knowledge, an assistant restricted to approved records, and improvement recommendations decided only by a
+  manager. Local models only; synthetic data; controlled experiments without human participants.
+  Not a production system.
+keywords:
+  - knowledge management
+  - operational knowledge
+  - business transformation
+  - artificial intelligence
+  - small and medium-sized enterprises
+  - research prototype
+  - management

@@ -1,0 +1,38 @@
+[15:52:46] run devtest_final split=dev cases=6 queries=20 tasks=6 media=2 errors=6
+[15:52:46] --- A_structuring start
+[15:53:17] A 1/6 DEV-IT-01: 24.3s parse=ok compl=1.00
+[15:53:46] A 2/6 DEV-IT-02: 28.6s parse=ok compl=1.00
+[15:54:23] A 3/6 DEV-IT-03: 36.8s parse=ok compl=1.00
+[15:55:00] A 4/6 DEV-IT-04: 37.1s parse=ok compl=1.00
+[15:55:37] A 5/6 DEV-FOOD-01: 37.1s parse=ok compl=1.00
+[15:56:12] A 6/6 DEV-MET-01: 34.7s parse=ok compl=1.00
+[15:56:12] --- A_review_support start
+[15:56:23] A-review 1/6 DE01: llm=(False, False) rules=(True, False)
+[15:56:34] A-review 2/6 DE02: llm=(True, False) rules=(True, False)
+[15:56:48] A-review 3/6 DE03: llm=(True, False) rules=(True, True)
+[15:57:02] A-review 4/6 DE04: llm=(True, False) rules=(False, False)
+[15:57:13] A-review 5/6 DE05: llm=(True, False) rules=(True, False)
+[15:57:23] A-review 6/6 DE06: llm=(True, False) rules=(True, False)
+[15:57:23] --- B_retrieval start
+[15:57:32] B B1: top1=0.882 top3=0.941 mrr=0.912 abstF1=0.462
+[15:57:32] B B2: top1=0.941 top3=1.000 mrr=0.961 abstF1=0.500
+[15:57:32] B B3: top1=0.941 top3=1.000 mrr=0.971 abstF1=0.353
+[15:57:32] --- E_assistant start
+[15:57:48] E 1/6 DT01: abst=False cited=['DEV-IT-01'] kp=0.6666666666666666 15.1s
+[15:58:07] E 2/6 DT02: abst=False cited=['DEV-IT-02'] kp=1.0 18.8s
+[15:58:20] E 3/6 DT03: abst=False cited=['DEV-IT-03'] kp=0.6666666666666666 13.4s
+[15:58:33] E 4/6 DT04: abst=False cited=['DEV-IT-04'] kp=0.25 13.4s
+[15:58:36] E 5/6 DT05: abst=True cited=[] kp=0.0 3.1s
+[15:58:39] E 6/6 DT06: abst=True cited=[] kp=None 2.5s
+[15:58:39] --- F_comparison start
+[15:58:40] F done: F1 top3=0.941 kp=0.26666666666666666; F2 top3=1.000 kp=0.6666666666666666; F3 top3=1.000 kp=0.5166666666666666
+[15:58:40] --- C_media start
+[15:58:47] C fixture DMV01: 42.34s, stages=[[0.6, 9.84], [11.04, 18.12], [19.32, 31.64], [32.84, 41.54]]
+[15:59:58] C DMV01-clean: WER=0.056 cov=1.0 kf=1.0 compl=1.0 t=58.1s
+[16:00:45] C DMV01-noisy: WER=0.347 cov=0.75 kf=0.75 compl=1.0 t=47.4s
+[16:00:50] C fixture DMA01: 35.82s, stages=[[0.6, 16.48], [17.68, 35.02]]
+[16:01:36] C DMA01-clean: WER=0.031 cov=1.0 kf=None compl=1.0 t=45.4s
+[16:02:14] C DMA01-noisy: WER=0.092 cov=1.0 kf=None compl=1.0 t=38.0s
+[16:02:14] --- D_workflow start
+[16:02:43] D: 67/67 checks passed
+[16:02:46] finished in 600s; status: {"A_structuring": "ok", "A_review_support": "ok", "B_retrieval": "ok", "E_assistant": "ok", "F_comparison": "ok", "C_media": "ok", "D_workflow": "ok"}

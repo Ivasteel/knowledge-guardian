@@ -1,0 +1,10 @@
+{
+ "freeze_record": "config/FROZEN_CONFIG_SHA256.txt",
+ "exists": true,
+ "recorded": {
+  "config/frozen_params.json": "85f2c9a68fab7f208250b36791aea5bd0b890b27eb91104010cc8630d662862f",
+  "app/kg/prompts.py": "6756ac0e850fd140b887df9175e1d3dd6012ba2e0dc60c069ceee0afaa175545"
+ },
+ "mismatch": [],
+ "freeze_time_line": "# frozen_at 2026-12-11T16:02:58Z"
+}

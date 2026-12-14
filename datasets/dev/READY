@@ -1,0 +1,3 @@
+dev split complete (synthetic): cases 6, queries 20 (3 unanswerable), assistant_tasks 6 (1 unanswerable), media_scripts 2 (1 audio, 1 video), injected_errors 6
+validated with datasets/validate_datasets.py dev: 0 errors, 0 warnings
+ready at 2026-12-11T15:03:41Z

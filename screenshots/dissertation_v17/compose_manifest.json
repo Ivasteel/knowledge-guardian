@@ -1,0 +1,95 @@
+{
+ "E1_training_materials_from_video.png": {
+  "size_px": [
+   1044,
+   433
+  ],
+  "panels": [
+   {
+    "source": "09_video_materials.png",
+    "crop_box": [
+     180,
+     1133,
+     1220,
+     1562
+    ],
+    "label": null,
+    "source_sha256": "1b3d9d11c5ca1cdf9549b5f02ebca6c7100bfd1b4000d440d5a3613132bb1901"
+   }
+  ],
+  "sha256": "d62877f5845cda6c59f21b5f5c0496bdfa09fbfd06c357aa2da241e33726175b"
+ },
+ "E2_case_card_draft_review_approved.png": {
+  "size_px": [
+   1044,
+   1285
+  ],
+  "panels": [
+   {
+    "source": "05_ai_structuring_flags.png",
+    "crop_box": [
+     180,
+     418,
+     1220,
+     934
+    ],
+    "label": "а)",
+    "source_sha256": "25fe58215d77a40bb4382c06237e701a8cd458304e2763421a3ca8ab05496e54"
+   },
+   {
+    "source": "05_ai_structuring_flags.png",
+    "crop_box": [
+     180,
+     1405,
+     1220,
+     1772
+    ],
+    "label": "б)",
+    "source_sha256": "25fe58215d77a40bb4382c06237e701a8cd458304e2763421a3ca8ab05496e54"
+   },
+   {
+    "source": "11_history_versions_qr.png",
+    "crop_box": [
+     180,
+     418,
+     1220,
+     652
+    ],
+    "label": "в)",
+    "source_sha256": "6e9f9782c8257e68e5cda49ce04bc537c68ec97675b749c039446e813c446d14"
+   }
+  ],
+  "sha256": "19598f7ce42e194e6509199daee5a1dd9fec204a059323df16307fd5413909bf"
+ },
+ "E3_recommendations_manager_decision.png": {
+  "size_px": [
+   1044,
+   595
+  ],
+  "panels": [
+   {
+    "source": "10_recommendations_decision.png",
+    "crop_box": [
+     180,
+     338,
+     1220,
+     697
+    ],
+    "label": "а)",
+    "source_sha256": "02ae4c28556f17fe45889105da7937b0bf57c87d08674d37490f8951f137ee82"
+   },
+   {
+    "source": "10_recommendations_decision.png",
+    "crop_box": [
+     180,
+     1210,
+     1220,
+     1334
+    ],
+    "label": "б)",
+    "source_sha256": "02ae4c28556f17fe45889105da7937b0bf57c87d08674d37490f8951f137ee82"
+   }
+  ],
+  "sha256": "a88ef44bf0117c589f60398ab169ebda23decc3dfc9ffb698b9297d06536b041"
+ }
+}

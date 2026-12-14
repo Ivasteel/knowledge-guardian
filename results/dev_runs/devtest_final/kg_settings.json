@@ -1,0 +1,24 @@
+{
+  "llm": {
+    "repo_id": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+    "revision": "c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+    "license": "apache-2.0",
+    "base_model": "Qwen/Qwen2.5-7B-Instruct (4-bit MLX conversion by mlx-community)",
+    "backend": "mlx-lm"
+  },
+  "embeddings": {
+    "repo_id": "intfloat/multilingual-e5-base",
+    "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "license": "mit",
+    "backend": "sentence-transformers"
+  },
+  "asr": {
+    "model": "openai-whisper medium",
+    "checkpoint": "~/.cache/whisper/medium.pt",
+    "license": "MIT (code and weights)",
+    "backend": "openai-whisper"
+  },
+  "tts_voice": "Lesya",
+  "network_policy": "Models are downloaded once (safetensors only, pinned revisions); all inference runs offline with HF_HUB_OFFLINE=1. No cloud AI endpoint is called.",
+  "user_agent": "academic-reference-checker/1.0 (generic client)"
+}

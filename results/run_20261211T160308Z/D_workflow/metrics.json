@@ -1,0 +1,109 @@
+{
+ "n_checks": 204,
+ "passed": 203,
+ "failed": [
+  {
+   "check_id": "D09",
+   "scenario": "Capture: mandatory fields",
+   "description": "Частка чернеток з усіма обов'язковими полями картки: 29/30",
+   "passed": false,
+   "observed": {
+    "IT-03": [
+     "actions"
+    ]
+   }
+  }
+ ],
+ "by_scenario": {
+  "AI draft hidden": {
+   "n": 61,
+   "passed": 61
+  },
+  "AI marking": {
+   "n": 30,
+   "passed": 30
+  },
+  "Publication blocked": {
+   "n": 30,
+   "passed": 30
+  },
+  "Roles": {
+   "n": 5,
+   "passed": 5
+  },
+  "Rework": {
+   "n": 3,
+   "passed": 3
+  },
+  "Approval": {
+   "n": 30,
+   "passed": 30
+  },
+  "Capture: mandatory fields": {
+   "n": 1,
+   "passed": 0
+  },
+  "Access": {
+   "n": 1,
+   "passed": 1
+  },
+  "Authorised retrieval": {
+   "n": 1,
+   "passed": 1
+  },
+  "Negative access": {
+   "n": 3,
+   "passed": 3
+  },
+  "Traceability": {
+   "n": 6,
+   "passed": 6
+  },
+  "Deactivation": {
+   "n": 3,
+   "passed": 3
+  },
+  "Continuity": {
+   "n": 9,
+   "passed": 9
+  },
+  "Versioning": {
+   "n": 5,
+   "passed": 5
+  },
+  "Audit": {
+   "n": 2,
+   "passed": 2
+  },
+  "QR": {
+   "n": 2,
+   "passed": 2
+  },
+  "Recommendations": {
+   "n": 6,
+   "passed": 6
+  },
+  "Commands": {
+   "n": 4,
+   "passed": 4
+  },
+  "Gaps": {
+   "n": 1,
+   "passed": 1
+  },
+  "Dashboard": {
+   "n": 1,
+   "passed": 1
+  }
+ },
+ "mandatory_fields_complete_share": 0.9666666666666667,
+ "media_instruction_records": [
+  "INS-MV01",
+  "INS-MV02",
+  "INS-MV03",
+  "INS-MA01",
+  "INS-MA02",
+  "INS-MA03"
+ ],
+ "simulation_note": "Рішення змодельованої ролі в дослідницькому сценарії, не людська перевірка змісту"
+}
