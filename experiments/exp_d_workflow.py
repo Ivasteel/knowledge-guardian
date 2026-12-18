@@ -18,6 +18,7 @@ from kg import qr as kgqr
 from kg import recommendations as kgrec
 from kg.roles import PermissionDenied
 from kg.safety import mark_commands
+from kg.config import portable_derived, resolve_path
 from kg.workflow import CHECKLIST, MANDATORY_DRAFT_FIELDS, KnowledgeGuardian, WorkflowError
 
 ALL_YES = {k: "так" for k in CHECKLIST}
@@ -192,9 +193,9 @@ def run(run, data, models, params, a_res, c_res=None, e_res=None) -> dict:
             fixture_dir = Path(res["documents"]["md"]).parents[1] / "fixture"
             src = fixture_dir / (f"video_clean.mp4" if script["kind"] == "video" else "audio_clean.wav")
             mid = kg.register_media(src, script["kind"], duration_s=None,
-                                    derived={"transcript": res["transcript"]["text"], "materials": res["materials"],
+                                    derived=portable_derived({"transcript": res["transcript"]["text"], "materials": res["materials"],
                                              "pptx": res["pptx"], "documents": res["documents"],
-                                             "keyframe_times": res["keyframe_times"]}, media_id=f"MEDIA-{script['media_id']}")
+                                             "keyframe_times": res["keyframe_times"]}), media_id=f"MEDIA-{script['media_id']}")
             if kg.user(author)["active"] == 0:
                 continue
             sub = kg.submit(author, task, script["kind"], res["transcript"]["text"], media_id=mid,
@@ -217,7 +218,8 @@ def run(run, data, models, params, a_res, c_res=None, e_res=None) -> dict:
             s = kg.submission(v["source_submission_id"])
             row = kg.conn.execute("SELECT * FROM media_files WHERE media_id=?", (s["media_id"],)).fetchone()
             import hashlib
-            ok = row is not None and hashlib.sha256(Path(row["path"]).read_bytes()).hexdigest() == row["sha256"]
+            fp = resolve_path(row["path"]) if row is not None else None
+            ok = fp is not None and fp.exists() and hashlib.sha256(fp.read_bytes()).hexdigest() == row["sha256"]
             ck.add(f"D17-{script['media_id']}", "Traceability", "Запис -> вихідне подання -> медіафайл (SHA-256 збігається)", ok,
                    {"record": rid, "submission": s["submission_id"], "media": s["media_id"]})
 

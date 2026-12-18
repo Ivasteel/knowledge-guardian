@@ -15,8 +15,10 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import shutil
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -24,11 +26,31 @@ sys.path.insert(0, str(ROOT / "app"))
 sys.path.insert(0, str(ROOT / "experiments"))
 
 from kg import qr as kgqr  # noqa: E402
+from kg.config import portable_path  # noqa: E402
 from kg.workflow import CHECKLIST, KnowledgeGuardian, WorkflowError  # noqa: E402
 
 YES = {k: "так" for k in CHECKLIST}
 NOTE = "Демонстраційне рішення змодельованої ролі (синтетичні дані)"
 LEFT_OUT = "DEV-FOOD-01"
+
+
+CONFIRM_ENV = "KG_CONFIRM_RESEARCH_DEMO_RESET"
+
+
+def guard_existing_state(state: Path, env=os.environ) -> Path | None:
+    """Захист дослідницької демонстраційної бази (версія 1.1): наявну теку demo/state не видаляють. Без явного
+    підтвердження (KG_CONFIRM_RESEARCH_DEMO_RESET=yes) робота зупиняється; з підтвердженням теку переносять у
+    demo/state_previous_<час> (нічого не видаляється). Повертає нове місце попередньої теки або None."""
+    if not state.exists() and not state.is_symlink():
+        return None
+    if state.is_symlink():
+        raise SystemExit(f"{state} є символьним посиланням: скидання скасовано")
+    if env.get(CONFIRM_ENV) != "yes":
+        raise SystemExit(f"Дослідницька демонстраційна база {state.name}/ уже існує і не скидається. Щоб навмисно "
+                         f"створити нову (попередню буде перенесено, не видалено), задайте {CONFIRM_ENV}=yes.")
+    keep = state.with_name(f"state_previous_{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')}")
+    state.rename(keep)
+    return keep
 
 
 def load_jsonl(p):
@@ -42,8 +64,9 @@ def main():
     dev_run = Path(args.dev_run)
     demo = ROOT / "demo"
     state = demo / "state"
-    if state.exists():
-        shutil.rmtree(state)
+    moved = guard_existing_state(state)
+    if moved:
+        print("Попередню демонстраційну базу перенесено:", moved.name)
     (state / "media").mkdir(parents=True)
     cases = load_jsonl(ROOT / "datasets" / "dev" / "cases.jsonl")
     outs = {r["case_id"]: r for r in load_jsonl(dev_run / "A_structuring" / "outputs.jsonl")}
@@ -83,7 +106,7 @@ def main():
     shutil.copytree(vsrc / "clean", vdst / "clean")
     shutil.copy(vsrc / "fixture" / "video_clean.mp4", vdst / "video_clean.mp4")
     res = json.loads((vdst / "clean" / "pipeline_result.json").read_text(encoding="utf-8"))
-    remap = lambda p: str(vdst / "clean" / Path(p).name) if p else p  # noqa: E731
+    remap = lambda p: portable_path(vdst / "clean" / Path(p).name) if p else p  # noqa: E731  (stored relative to KG_ROOT)
     mats = [dict(mm, clip=remap(mm.get("clip")), slide=remap(mm.get("slide")), keyframe=remap(mm.get("keyframe")))
             for mm in res["materials"]]
     docs = {k: remap(v) for k, v in res["documents"].items()}
