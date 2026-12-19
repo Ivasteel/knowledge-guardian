@@ -2,6 +2,13 @@
 
 ## [Unreleased] - 1.1.0 local release candidate (not published), prepared 2026-12-18/19
 
+### Fixed (2026-12-19, final review)
+- The two economics charts (cumulative discounted flow, sensitivity of the financial NPV) were empty: their
+  Vega-Lite field name "тис. грн" contains a period, which Vega-Lite reads as a nested field. Fields now use safe
+  identifiers with Ukrainian axis titles; a browser check verifies the drawn marks and plotted values. Calculations
+  unchanged.
+- `CITATION.cff` describes version 1.1.0 and keeps the research release 1.0.0-research under `references`.
+
 ### Interface (2026-12-19, no change to calculations or workflow rules)
 - One visual system (`app/kg_style.py`, `.streamlit/config.toml`): light theme, dark blue, white and neutral greys,
   one icon style, cards, status pills, workflow progress indicator (capture -> AI draft -> expert review -> owner

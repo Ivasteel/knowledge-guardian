@@ -345,6 +345,9 @@ Please cite the software using [CITATION.cff](CITATION.cff) or the entry below.
 }
 ```
 
+The entry above cites the research release used for the experiments A-F; cite it for the scientific results.
+Version 1.1.0 (prototype development) has its own metadata in [CITATION.cff](CITATION.cff), which also lists the research release.
+
 Author: Vasyl Ivchyk, ORCID [0009-0005-2997-8488](https://orcid.org/0009-0005-2997-8488), [Google Scholar profile](https://scholar.google.com/citations?user=eb42rKcAAAAJ).
 
 ## Use of generative AI

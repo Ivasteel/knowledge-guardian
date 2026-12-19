@@ -532,12 +532,18 @@ def economics(kg, uid, inv, from_db, managed, link):
     m[2].metric("Окупність фінансова, років", num(e["pb_fin"]) if e["pb_fin"] is not None else "не досягнуто")
     m[3].metric("Рентабельність фінансова, %", pc(e["roi_fin"]) if e["roi_fin"] is not None else "-")
     st.caption("Значення округлено лише для показу; правила рішення використовують неокруглені значення.")
-    cum = pd.DataFrame({"рік": list(range(len(e["fin"]))) * 2,
-                        "тис. грн": [v / 1000 for v in e["cum_fin"]] + [v / 1000 for v in e["cum_eco"]],
-                        "потік": ["фінансовий"] * len(e["fin"]) + ["економічний"] * len(e["eco"])})
+    # назви полів Vega-Lite - лише безпечні ідентифікатори: крапка в назві ("тис. грн") читається як доступ до
+    # вкладеного поля, і графік лишається порожнім; українські назви - у заголовках осей, легенди і підказок
+    cum = pd.DataFrame({"year": list(range(len(e["fin"]))) * 2,
+                        "npv_thousand_uah": [v / 1000 for v in e["cum_fin"]] + [v / 1000 for v in e["cum_eco"]],
+                        "flow": ["фінансовий"] * len(e["fin"]) + ["економічний"] * len(e["eco"])})
     st.altair_chart(alt.Chart(cum).mark_line(point=True, color=UI.NAVY).encode(
-        x="рік:O", y="тис. грн:Q", strokeDash="потік:N").properties(height=260, title="Накопичений дисконтований потік"),
-        use_container_width=True)
+        x=alt.X("year:O", title="Рік", axis=alt.Axis(labelAngle=0)),
+        y=alt.Y("npv_thousand_uah:Q", title="тис. грн"),
+        strokeDash=alt.StrokeDash("flow:N", title="Потік"),
+        tooltip=[alt.Tooltip("year:O", title="Рік"), alt.Tooltip("flow:N", title="Потік"),
+                 alt.Tooltip("npv_thousand_uah:Q", title="Накопичений потік, тис. грн", format=",.1f")])
+        .properties(height=260, title="Накопичений дисконтований потік"), use_container_width=True)
     sw = S.switching_values(a, over, arch=arch, sc=sc)
     st.caption(f"Граничні значення для фінансової NPV = 0 (сценарій \"{sc}\", поточні припущення): коефіцієнт реалізації "
                f"{pc(sw['rho']) + ' %' if sw['rho'] is not None else 'немає в [0; 1]'}, скорочення пошуку "
@@ -548,12 +554,15 @@ def economics(kg, uid, inv, from_db, managed, link):
             " з вихідними припущеннями дисертації." if not chg else
             ", з припущеннями цього сеансу (" + "; ".join(lab for lab, _, _ in chg) + ")."))
         tor = S.tornado(a, arch=arch, over=over)
-        tdf = pd.DataFrame([{"параметр": r["param"], "тис. грн": r[k] / 1000, "значення": lab}
+        tdf = pd.DataFrame([{"param": r["param"], "npv_thousand_uah": r[k] / 1000, "bound": lab}
                             for r in tor for k, lab in (("npv_lo", "песимістичне"), ("npv_hi", "оптимістичне"))])
         st.altair_chart(alt.Chart(tdf).mark_bar().encode(
-            y=alt.Y("параметр:N", sort=[r["param"] for r in tor], title=None), x="тис. грн:Q",
-            color=alt.Color("значення:N", scale=alt.Scale(range=[UI.NAVY, "#A9B8C9"]))).properties(height=330),
-            use_container_width=True)
+            y=alt.Y("param:N", sort=[r["param"] for r in tor], title="Параметр", axis=alt.Axis(title=None, labelLimit=260)),
+            x=alt.X("npv_thousand_uah:Q", title="Фінансова NPV, тис. грн"),
+            color=alt.Color("bound:N", title="Значення параметра", scale=alt.Scale(range=[UI.NAVY, "#A9B8C9"])),
+            tooltip=[alt.Tooltip("param:N", title="Параметр"), alt.Tooltip("bound:N", title="Значення"),
+                     alt.Tooltip("npv_thousand_uah:Q", title="Фінансова NPV, тис. грн", format=",.1f")])
+            .properties(height=330), use_container_width=True)
     else:
         st.caption("Діаграму чутливості побудовано для базового сценарію: оберіть \"базовий умовний\".")
     st.markdown("**Порогова умова доцільності функцій ШІ (формула (6) статті 3)**")

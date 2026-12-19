@@ -112,6 +112,36 @@ def main():
             def body():
                 return pg.inner_text("body")
 
+            def chart(i):
+                """Відмальовані елементи i-го графіка Vega (SVG) і значення з їхніх aria-підписів."""
+                return pg.evaluate("""(i) => { const c = [...document.querySelectorAll('[data-testid="stVegaLiteChart"]')][i];
+                    if (!c) return null;
+                    return {lines: c.querySelectorAll('g.mark-line.role-mark path').length,
+                            symbols: c.querySelectorAll('g.mark-symbol.role-mark path').length,
+                            rects: c.querySelectorAll('g.mark-rect.role-mark path').length,
+                            aria: [...c.querySelectorAll('g.role-mark [aria-label]')].map(p => p.getAttribute('aria-label'))}; }""", i)
+
+            def cum_value(c, year, flow):
+                for lab in c["aria"]:
+                    m = re.match(r"Рік: (\d+); тис\. грн: ([−\-\d.]+); Потік: ([^;]+)", lab)
+                    if m and int(m.group(1)) == year and m.group(3) == flow:
+                        return float(m.group(2).replace("−", "-"))
+                return None
+
+            def tor_value(c, param, bound):
+                for lab in c["aria"]:
+                    m = re.match(r"Параметр: (.+?); Фінансова NPV, тис\. грн: ([−\-\d.]+); Значення параметра: ([^;]+)", lab) or \
+                        re.match(r"Фінансова NPV, тис\. грн: ([−\-\d.]+); Параметр: (.+?); Значення параметра: ([^;]+)", lab)
+                    if not m:
+                        continue
+                    if lab.startswith("Параметр"):
+                        p_, v, b = m.group(1), m.group(2), m.group(3)
+                    else:
+                        v, p_, b = m.group(1), m.group(2), m.group(3)
+                    if p_ == param and b == bound:
+                        return float(v.replace("−", "-"))
+                return None
+
             def shot(n):
                 if shots:
                     pg.screenshot(path=str(shots / f"an_{n}.png"), full_page=True)
@@ -180,6 +210,25 @@ def main():
             check("економіка: фінансова NPV Б базовий (реєстр)", REG["fin_B_base"], metric("Фінансова NPV, тис. грн"))
             check("економіка: економічна NPV Б базовий (реєстр)", REG["eco_B_base"], metric("Економічна NPV, тис. грн"))
             check("економіка: позначено вихідні припущення", True, "Вихідні припущення дисертації" in body())
+            # графіки: відмальовані елементи і значення (не лише відсутність винятків)
+            e_ref = S.econ("B", S.BASE)
+            c0 = chart(0)
+            check("графік потоку: 2 лінії і 12 точок (роки 0-5, два потоки)", (2, 12),
+                  (c0["lines"], c0["symbols"]) if c0 else None)
+            check("графік потоку: фінансовий потік у рік 5 = фінансова NPV (реєстр -5,8 тис. грн)", "-5.8",
+                  f'{cum_value(c0, 5, "фінансовий"):.1f}' if c0 and cum_value(c0, 5, "фінансовий") is not None else None)
+            check("графік потоку: економічний потік у рік 5 = економічна NPV (реєстр 454,4 тис. грн)", "454.4",
+                  f'{cum_value(c0, 5, "економічний"):.1f}' if c0 and cum_value(c0, 5, "економічний") is not None else None)
+            check("графік потоку: рік 0 фінансовий = модуль розрахунків", f'{e_ref["cum_fin"][0] / 1000:.3f}',
+                  f'{cum_value(c0, 0, "фінансовий"):.3f}' if c0 and cum_value(c0, 0, "фінансовий") is not None else None)
+            c1 = chart(1)
+            tor = {r["param"]: r for r in S.tornado("B")}
+            check("графік чутливості: 20 смуг (10 параметрів x 2 значення)", 20, c1["rects"] if c1 else None)
+            kp = "Коефіцієнт реалізації вивільненого часу"
+            check("графік чутливості: коефіцієнт реалізації, песимістичне = модуль розрахунків",
+                  f'{tor[kp]["npv_lo"] / 1000:.3f}', f'{tor_value(c1, kp, "песимістичне"):.3f}' if c1 and tor_value(c1, kp, "песимістичне") is not None else None)
+            check("графік чутливості: коефіцієнт реалізації, оптимістичне = модуль розрахунків",
+                  f'{tor[kp]["npv_hi"] / 1000:.3f}', f'{tor_value(c1, kp, "оптимістичне"):.3f}' if c1 and tor_value(c1, kp, "оптимістичне") is not None else None)
             inp = pg.get_by_role("spinbutton", name="Скорочення часу пошуку, хв на зміну")
             inp.fill("10")
             inp.press("Enter")
@@ -188,6 +237,9 @@ def main():
             check("економіка: фінансова NPV після ds 5 -> 10 (незалежна формула)", fmt_k(nf), metric("Фінансова NPV, тис. грн"))
             check("економіка: позначено змінені припущення", True, "Змінені в цьому сеансі припущення" in body())
             check("економіка: точка відліку чутливості названа", True, "з припущеннями цього сеансу" in body())
+            c0b = chart(0)
+            check("графік потоку оновився: фінансовий потік у рік 5 після ds 5 -> 10 (незалежна формула)", f"{nf / 1000:.1f}",
+                  f'{cum_value(c0b, 5, "фінансовий"):.1f}' if c0b and cum_value(c0b, 5, "фінансовий") is not None else None)
             shot("economics_changed")
             seg("Рішення")
             e_now = S.econ("B", S.BASE, {"rho": .4, "alpha": .5, "ds": 10.0, "cost_mult": 1.0})
