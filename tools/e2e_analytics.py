@@ -128,18 +128,80 @@ def main():
                         return float(m.group(2).replace("−", "-"))
                 return None
 
+            def tornado_geometry(expected_rows):
+                """Смуги чутливості: кожна починається від нуля, значення одного параметра не перекриваються,
+                масштаб однаковий (без накопичення); повертає (перевірки пройдено, пар одного знака)."""
+                g = pg.evaluate("""() => { const c = [...document.querySelectorAll('[data-testid="stVegaLiteChart"]')][1];
+                    if (!c) return null;
+                    const z = [...c.querySelectorAll('g.role-axis-label text')].find(t => t.textContent.trim() === '0');
+                    const zr = z ? z.getBoundingClientRect() : null;
+                    return {zx: zr ? zr.left + zr.width / 2 : null,
+                            bars: [...c.querySelectorAll('g.mark-rect.role-mark path')].map(p => { const r = p.getBoundingClientRect();
+                                return {l: r.left, r: r.right, t: r.top, b: r.bottom, a: p.getAttribute('aria-label')}; })}; }""")
+                if not g or g["zx"] is None or len(g["bars"]) != 20:
+                    return False, None
+                zx, rows = g["zx"], {}
+                for bar in g["bars"]:
+                    f = aria_fields(bar["a"])
+                    if not {"Параметр", "Значення параметра", "Фінансова NPV, тис. грн"} <= set(f):
+                        return False, None
+                    rows.setdefault(f["Параметр"], {})[f["Значення параметра"]] = dict(
+                        bar, v=float(f["Фінансова NPV, тис. грн"].replace("−", "-")))
+                ok, same = True, 0
+                scales, why = [], []
+                for prm, d in rows.items():
+                    lo, hi = d.get("песимістичне"), d.get("оптимістичне")
+                    if not lo or not hi:
+                        return False, None
+                    for b_ in (lo, hi):
+                        b_["far"] = b_["l"] if abs(b_["r"] - zx) <= 1.5 else b_["r"]
+                        if min(abs(b_["l"] - zx), abs(b_["r"] - zx)) > 1.5:              # від нуля
+                            ok = False
+                            why.append(f"not from zero: {prm[:25]} {b_['v']:.1f} l={b_['l']:.1f} r={b_['r']:.1f} zx={zx:.1f}")
+                        if abs(b_["v"]) > 100:
+                            scales.append(abs(b_["far"] - zx) / abs(b_["v"]))
+                    if not (lo["b"] <= hi["t"] + 0.5 or hi["b"] <= lo["t"] + 0.5):     # не перекриваються
+                        ok = False
+                        why.append(f"overlap: {prm[:25]}")
+                    if (lo["v"] < 0) == (hi["v"] < 0):
+                        same += 1
+                    exp = expected_rows.get(prm)
+                    if not (exp is not None and abs(exp["npv_lo"] / 1000 - lo["v"]) < 0.01 and abs(exp["npv_hi"] / 1000 - hi["v"]) < 0.01):
+                        ok = False
+                        why.append(f"value: {prm[:25]} got {lo['v']:.2f}/{hi['v']:.2f}")
+                # однаковий масштаб без накопичення: кінець кожної смуги в межах 2 px від масштабу, оціненого за довгими
+                # смугами; для пар одного знака накопичення зсунуло б кінець на довжину іншої смуги (перевіряється, що
+                # цей зсув більший за допуск, тобто перевірка розрізняє накопичення)
+                if not scales:
+                    ok = False
+                    why.append("no long bars for scale")
+                else:
+                    sc_ = sorted(scales)[len(scales) // 2]
+                    for prm, d in rows.items():
+                        lo, hi = d["песимістичне"], d["оптимістичне"]
+                        for b_ in (lo, hi):
+                            if abs(abs(b_["far"] - zx) - sc_ * abs(b_["v"])) > 2.0:
+                                ok = False
+                                why.append(f"scale: {prm[:25]} {abs(b_['far'] - zx):.1f}px vs {sc_ * abs(b_['v']):.1f}px")
+                        if (lo["v"] < 0) == (hi["v"] < 0) and sc_ * min(abs(lo["v"]), abs(hi["v"])) <= 2.0:
+                            why.append(f"same-sign pair too short to discriminate stacking: {prm[:25]}")
+                print("tornado geometry:", "ok" if ok else why[:6], flush=True)
+                return ok, same
+
+            def aria_fields(lab):
+                """aria-підпис Vega "ключ: значення; ..." -> словник (порядок полів не має значення)."""
+                out = {}
+                for part in (lab or "").split("; "):
+                    k, sep, v = part.partition(": ")
+                    if sep:
+                        out.setdefault(k.strip(), v.strip())
+                return out
+
             def tor_value(c, param, bound):
                 for lab in c["aria"]:
-                    m = re.match(r"Параметр: (.+?); Фінансова NPV, тис\. грн: ([−\-\d.]+); Значення параметра: ([^;]+)", lab) or \
-                        re.match(r"Фінансова NPV, тис\. грн: ([−\-\d.]+); Параметр: (.+?); Значення параметра: ([^;]+)", lab)
-                    if not m:
-                        continue
-                    if lab.startswith("Параметр"):
-                        p_, v, b = m.group(1), m.group(2), m.group(3)
-                    else:
-                        v, p_, b = m.group(1), m.group(2), m.group(3)
-                    if p_ == param and b == bound:
-                        return float(v.replace("−", "-"))
+                    f = aria_fields(lab)
+                    if f.get("Параметр") == param and f.get("Значення параметра") == bound and "Фінансова NPV, тис. грн" in f:
+                        return float(f["Фінансова NPV, тис. грн"].replace("−", "-"))
                 return None
 
             def shot(n):
@@ -237,6 +299,13 @@ def main():
             check("економіка: фінансова NPV після ds 5 -> 10 (незалежна формула)", fmt_k(nf), metric("Фінансова NPV, тис. грн"))
             check("економіка: позначено змінені припущення", True, "Змінені в цьому сеансі припущення" in body())
             check("економіка: точка відліку чутливості названа", True, "з припущеннями цього сеансу" in body())
+            exp_b = {r["param"]: r for r in S.tornado("B", over={"rho": .4, "alpha": .5, "ds": 10.0, "cost_mult": 1.0})}
+            exp_same = sum((r["npv_lo"] < 0) == (r["npv_hi"] < 0) for r in exp_b.values())
+            okg, same = tornado_geometry(exp_b)
+            check("чутливість (Б, змінені припущення): смуги від нуля, без накопичення, без перекриття, значення = модуль",
+                  True, okg)
+            check("чутливість (Б, змінені припущення): пари одного знака показано окремо", exp_same, same)
+            check("чутливість (Б, змінені припущення): у сценарії є пари одного знака", True, exp_same > 0)
             c0b = chart(0)
             check("графік потоку оновився: фінансовий потік у рік 5 після ds 5 -> 10 (незалежна формула)", f"{nf / 1000:.1f}",
                   f'{cum_value(c0b, 5, "фінансовий"):.1f}' if c0b and cum_value(c0b, 5, "фінансовий") is not None else None)
@@ -272,6 +341,12 @@ def main():
             pg.locator("[data-testid=stRadio]").get_by_text("базовий умовний", exact=True).click()
             idle()
             check("економіка: підприємство А, базовий (реєстр)", REG["fin_A_base"], metric("Фінансова NPV, тис. грн"))
+            exp_a = {r["param"]: r for r in S.tornado("A")}
+            exp_same_a = sum((r["npv_lo"] < 0) == (r["npv_hi"] < 0) for r in exp_a.values())
+            okg, same = tornado_geometry(exp_a)
+            check("чутливість (А): смуги від нуля, без накопичення, без перекриття, значення = модуль", True, okg)
+            check("чутливість (А): пари одного знака показано окремо", exp_same_a, same)
+            check("чутливість (А): у сценарії є пари одного знака", True, exp_same_a > 0)
             seg("Рішення")
             check("рішення: при виборі А використано Б (без змішування)", REG["fin_B_base"], metric("Фінансова NPV, тис. грн"))
             check("рішення: пояснення щодо підприємства А", True, "пілот і правила рішення розділу 3 описано для умовного" in body())

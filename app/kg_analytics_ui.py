@@ -558,8 +558,12 @@ def economics(kg, uid, inv, from_db, managed, link):
                             for r in tor for k, lab in (("npv_lo", "песимістичне"), ("npv_hi", "оптимістичне"))])
         st.altair_chart(alt.Chart(tdf).mark_bar().encode(
             y=alt.Y("param:N", sort=[r["param"] for r in tor], title="Параметр", axis=alt.Axis(title=None, labelLimit=260)),
-            x=alt.X("npv_thousand_uah:Q", title="Фінансова NPV, тис. грн"),
-            color=alt.Color("bound:N", title="Значення параметра", scale=alt.Scale(range=[UI.NAVY, "#A9B8C9"])),
+            # без накопичення: кожна смуга - окреме значення NPV від нуля; два значення параметра - поруч (yOffset),
+            # тож однакові за знаком значення не складаються і не перекриваються
+            x=alt.X("npv_thousand_uah:Q", title="Фінансова NPV, тис. грн", stack=None),
+            yOffset=alt.YOffset("bound:N", sort=["песимістичне", "оптимістичне"], title="Значення параметра"),
+            color=alt.Color("bound:N", title="Значення параметра", sort=["песимістичне", "оптимістичне"],
+                            scale=alt.Scale(range=["#A9B8C9", UI.NAVY])),
             tooltip=[alt.Tooltip("param:N", title="Параметр"), alt.Tooltip("bound:N", title="Значення"),
                      alt.Tooltip("npv_thousand_uah:Q", title="Фінансова NPV, тис. грн", format=",.1f")])
             .properties(height=330), use_container_width=True)

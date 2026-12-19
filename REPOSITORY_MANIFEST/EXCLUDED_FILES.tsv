@@ -5,7 +5,7 @@ path	bytes	sha256_of_original	reason
 .pytest_cache/README.md	302	73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad	pytest cache
 .pytest_cache/v/cache/lastfailed	2	44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a	pytest cache
 .pytest_cache/v/cache/nodeids	15629	9f22bd3c37737ee64d14f5fbc35850a105018564a8c41764d8104b3f869103a4	pytest cache
-README.md	19555	f8a4b2fd065ac92d176b9205cde622d58e0d5c3dabd6ca192021aeedec5b2347	replaced by README.md and README.uk.md written for the repository
+README.md	19592	4fe711e7267a93fb4b88abf546eb531c26fc7068a09e8a55f56104de17674776	replaced by README.md and README.uk.md written for the repository
 demo/state/README.md	320	4ec4b1cbf07747bc95459bf912d557fdeb3f64e1f8c8c8b8dd538b346fd119bc	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
 demo/state/app_llm_calls.jsonl	21032	e8716058c641ee33be4c18875c2be90ceb3ed274acb051089b7fa6a27ee5552d	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
 demo/state/kg_demo.sqlite	274432	45914986c0c85f38141c32f2c615740797213ce7062797bafcf3c2dc6bfb2868	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py

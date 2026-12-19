@@ -53,7 +53,7 @@ deployed at any enterprise.
 
 ## Version 1.1.0: prototype development after the research release
 
-> **Status.** Release candidate on the branch `release/v1.1.0`, not yet a GitHub release. The published research
+> **Status.** Released as [`v1.1.0`](https://github.com/Ivasteel/knowledge-guardian/releases/tag/v1.1.0) on 2026-12-19. The published research
 > release [`v1.0.0-research`](https://github.com/Ivasteel/knowledge-guardian/releases/tag/v1.0.0-research) remains the
 > scientific baseline: the evaluation results below were obtained with it, and the functions added in 1.1.0 were
 > **not** used in experiments A-F. The frozen data sets, experiment code, parameters and results are unchanged.

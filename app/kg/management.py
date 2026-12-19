@@ -20,7 +20,7 @@ from .methodology import scenarios as S
 from .roles import PermissionDenied
 from .workflow import KnowledgeGuardian, WorkflowError
 
-VERSION = "1.1.0"   # локальний кандидат; не опубліковано
+VERSION = "1.1.0"   # випуск GitHub v1.1.0 (19.12.2026)
 
 SCHEMA_V11 = r"""
 CREATE TABLE IF NOT EXISTS kg_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);

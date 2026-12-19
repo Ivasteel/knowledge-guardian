@@ -1,8 +1,14 @@
 # Changelog
 
-## [Unreleased] - 1.1.0 local release candidate (not published), prepared 2026-12-18/19
+## [1.1.0] - 2026-12-19
+
+Prototype development after the research release. The functions added in 1.1.0 were not used in experiments
+A-F; `v1.0.0-research` remains the scientific baseline. Includes the maintenance changes listed under 1.0.1-research below.
 
 ### Fixed (2026-12-19, final review)
+- Sensitivity chart of the financial NPV: bars are no longer stacked (`stack=None`); the two parameter bounds are
+  drawn side by side (`yOffset`), so bounds with the same sign are shown separately. A browser check verifies that
+  every bar starts at zero, bars do not overlap and the scale is the same (enterprise A and a modified scenario B).
 - The two economics charts (cumulative discounted flow, sensitivity of the financial NPV) were empty: their
   Vega-Lite field name "тис. грн" contains a period, which Vega-Lite reads as a nested field. Fields now use safe
   identifiers with Ukrainian axis titles; a browser check verifies the drawn marks and plotted values. Calculations
@@ -91,7 +97,7 @@ by the expert reviewer publishes a record) stays the default; the new behaviour 
   `tools/e2e_defence_demo.py` now asserts every step, including negative steps and assistant refusal; the assistant
   without live models is labelled "no live model" and shows only approved sources found by keyword search.
 
-## [Unreleased] - maintenance candidate (suggested version 1.0.1-research), prepared 2026-12-17
+## 1.0.1-research maintenance changes, prepared 2026-12-17 (never released separately; included in 1.1.0)
 
 Maintenance only. The research release `v1.0.0-research` remains the scientific baseline and is not changed or
 re-tagged. Synthetic data sets, the frozen evaluation run, prompts, model identifiers and frozen parameters are
