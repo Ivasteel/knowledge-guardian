@@ -13,6 +13,7 @@ import sqlite3
 from pathlib import Path
 
 from . import db
+from .config import portable_path
 from .roles import PermissionDenied, can_view_approved, role_allows
 
 # Knowledge card (tables Д.3/Д.4): fields that must be present in every draft
@@ -139,12 +140,13 @@ class KnowledgeGuardian:
         p = Path(path)
         h = hashlib.sha256(p.read_bytes()).hexdigest()
         media_id = media_id or self._new_id("MEDIA")
+        stored = portable_path(p)  # relative to the prototype folder when inside it
         self.conn.execute(
             "INSERT OR REPLACE INTO media_files(media_id,kind,path,sha256,duration_s,synthetic,derived_json,created_at) "
             "VALUES (?,?,?,?,?,1,?,?)",
-            (media_id, kind, str(p), h, duration_s, db.dumps(derived or {}), db.utcnow()))
+            (media_id, kind, stored, h, duration_s, db.dumps(derived or {}), db.utcnow()))
         self.conn.commit()
-        self.audit("kg_system", "register_media", "media", media_id, details={"sha256": h, "path": str(p)})
+        self.audit("kg_system", "register_media", "media", media_id, details={"sha256": h, "path": stored})
         return media_id
 
     def submit(self, author_id, task_id, kind, text, media_id=None, source_case_id=None) -> str:
@@ -338,7 +340,7 @@ class KnowledgeGuardian:
         self.conn.commit()
         self.audit(reviewer_id, "review", "record", record_id, details={"version": version, "decision": decision})
         if decision == "approve":
-            self._publish(reviewer_id, record_id, version)
+            self._after_expert_approval(reviewer_id, record_id, version)
         elif decision == "rework":
             self.conn.execute("UPDATE record_versions SET status='rework' WHERE record_id=? AND version=?",
                               (record_id, version))
@@ -352,6 +354,11 @@ class KnowledgeGuardian:
                               ("draft" if rec["current_version"] is None else "approved", record_id))
             self.conn.commit()
         return decision
+
+    def _after_expert_approval(self, reviewer_id, record_id, version):
+        """Research version 1.0: the expert's approval publishes the version. Version 1.1 (kg.management)
+        overrides this step to require the process owner's approval as well."""
+        self._publish(reviewer_id, record_id, version)
 
     def publish(self, actor_id, record_id):
         """Explicit publication request: allowed only if the latest version has an approving review."""

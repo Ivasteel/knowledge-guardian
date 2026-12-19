@@ -1,5 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this research prototype or its synthetic data, please cite it as below."
+message: >-
+  If you use this research prototype or its synthetic data, please cite it as below. The scientific results
+  (controlled experiments A-F, frozen data sets and results) were obtained with version 1.0.0-research
+  (tag v1.0.0-research); cite that version, listed under references, for those results. Version 1.1.0 is
+  subsequent prototype development; its functions were not used in experiments A-F.
 title: "Knowledge Guardian: research prototype for AI-supported management of operational knowledge"
 type: software
 authors:
@@ -7,8 +11,8 @@ authors:
     given-names: "Vasyl"
     orcid: "https://orcid.org/0009-0005-2997-8488"
     affiliation: "National Technical University \"Kharkiv Polytechnic Institute\""
-version: "1.0.0-research"
-date-released: "2026-12-14"
+version: "1.1.0"
+date-released: "2026-12-19"
 repository-code: "https://github.com/Ivasteel/knowledge-guardian"
 url: "https://github.com/Ivasteel/knowledge-guardian"
 abstract: >-
@@ -16,10 +20,12 @@ abstract: >-
   University "Kharkiv Polytechnic Institute") on business transformation management based on artificial
   intelligence. It implements an organisational and managerial mechanism of operational knowledge management
   in small and medium-sized enterprises: capture of employees' experience in text, voice or video; drafts
-  prepared by local AI models that stay hidden until a designated reviewer approves them; versioned,
-  access-controlled knowledge; an assistant restricted to approved records; and improvement proposals decided
-  only by a manager. The repository contains synthetic data sets, controlled experiments without human
-  participants and their frozen results. It is not a production system.
+  prepared by local AI models that stay hidden until they are approved; versioned, access-controlled knowledge;
+  an assistant restricted to approved records; and improvement proposals decided only by a manager. Version
+  1.1.0 adds two-stage approval (expert review and process owner), management analytics based on the
+  dissertation's methodology with illustrative data, and a defence demonstration. The repository contains
+  synthetic data sets, controlled experiments without human participants and their frozen results. It is not
+  a production system.
 keywords:
   - knowledge management
   - operational knowledge
@@ -28,3 +34,17 @@ keywords:
   - small and medium-sized enterprises
   - management research
   - research prototype
+references:
+  - type: software
+    title: "Knowledge Guardian: research prototype for AI-supported management of operational knowledge"
+    authors:
+      - family-names: "Ivchyk"
+        given-names: "Vasyl"
+        orcid: "https://orcid.org/0009-0005-2997-8488"
+        affiliation: "National Technical University \"Kharkiv Polytechnic Institute\""
+    version: "1.0.0-research"
+    date-released: "2026-12-14"
+    commit: "af424c6629bcb12dfe036a4cdb46276ed34e65eb"
+    repository-code: "https://github.com/Ivasteel/knowledge-guardian"
+    url: "https://github.com/Ivasteel/knowledge-guardian/releases/tag/v1.0.0-research"
+    notes: "Research release used for the controlled experiments A-F; immutable tag v1.0.0-research."

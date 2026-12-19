@@ -28,7 +28,7 @@
 
 <p align="center"><b>English</b> · <a href="README.uk.md">Українська</a></p>
 
-**Contents:** [About](#about) · [Managerial directions](#managerial-directions) ·
+**Contents:** [About](#about) · [Version 1.1.0](#version-110-prototype-development-after-the-research-release) · [Managerial directions](#managerial-directions) ·
 [Interface](#interface) · [Architecture](#architecture) · [Evaluation](#evaluation) ·
 [Quick start](#quick-start) · [Reproducibility](#reproducibility) ·
 [Repository structure](#repository-structure) · [Limitations](#limitations) · [Citation](#citation) ·
@@ -50,6 +50,86 @@ managerial decisions, rather than the software.
 The application runs locally with open models and sends no data to external services; the only exception
 is an optional cloud-model comparison in the experiments. All data in this repository are synthetic, the experiments involved no human participants, and the prototype has not been
 deployed at any enterprise.
+
+## Version 1.1.0: prototype development after the research release
+
+> **Status.** Released as [`v1.1.0`](https://github.com/Ivasteel/knowledge-guardian/releases/tag/v1.1.0) on 2026-12-19. The published research
+> release [`v1.0.0-research`](https://github.com/Ivasteel/knowledge-guardian/releases/tag/v1.0.0-research) remains the
+> scientific baseline: the evaluation results below were obtained with it, and the functions added in 1.1.0 were
+> **not** used in experiments A-F. The frozen data sets, experiment code, parameters and results are unchanged.
+
+**Research objectives supported by the prototype.** The dissertation develops an organisational and managerial
+mechanism of operational knowledge management for industrial small and medium-sized enterprises. The prototype
+serves three purposes: to show how critical operational knowledge is captured and preserved, to implement the
+roles and rules of the mechanism, and to apply the dissertation's method for evaluating the effectiveness and
+economic feasibility of the transformation.
+
+**Scientific contribution.** The contribution is the managerial mechanism and its evaluation method, not the
+software: (1) preservation of critical operational knowledge, prioritised by a knowledge criticality index;
+(2) an organisational mechanism with expert review, approval by the process owner and managerial decisions;
+(3) an integral index of transformation effectiveness with financial and economic net present value and ordered
+decision rules (Chapter 3 of the dissertation).
+
+**Knowledge capture and two-stage approval.**
+
+```mermaid
+flowchart LR
+  C(["Employee records experience<br/>text, voice or video"]) --> D["AI draft<br/>marked, hidden from others"]
+  D --> R{"Expert review<br/>checklist D.6"}
+  R -- "rework" --> D
+  R -- "approve" --> O{"Process owner<br/>approval"}
+  O -- "return" --> D
+  O -- "approve" --> K[("Knowledge base<br/>current version, history, QR code")]
+```
+
+A draft never becomes visible without both decisions. Only the active process owner can publish; an archived
+record cannot return to use through earlier approvals and is not counted as verified knowledge. In this mode the
+assistant shows an answer only when every reference points to an approved record that the user may see and that
+was given to the model; otherwise it abstains and records the reason. This checks the sources, not the factual
+correctness of the answer.
+
+**Management analytics and economic evaluation.** Process priority (need and feasibility), knowledge criticality
+with Fréchet bounds, a preservation portfolio within a working-time budget, the integral effectiveness index with
+bounds for incomplete data, financial and economic NPV with switching values and sensitivity, and the ordered
+decision rules. The calculation module is a byte-identical copy of the verified Chapter 3 module, and regression
+tests compare it with the published reference values. All enterprise values are illustrative (conditional
+metalworking enterprise B), not measured data; inputs changed in the interface apply only to the current session.
+
+<p align="center"><img src="screenshots/v11_design/macbook_1512x982/02_analytics_overview.png" alt="Management analytics overview" width="760"></p>
+<p align="center"><sub><b>Management analytics.</b> Critical knowledge, loss risk, holders, transformation results and the decision rule (illustrative data).</sub></p>
+
+<p align="center"><img src="screenshots/v11_design/macbook_1512x982/10_capture_result.png" alt="Knowledge capture with workflow progress" width="760"></p>
+<p align="center"><sub><b>Knowledge capture.</b> Synthetic voice recording, transcript and AI draft; the progress bar shows the next step (labelled recorded model output).</sub></p>
+
+<p align="center"><img src="screenshots/v11_design/macbook_1512x982/13_owner_approval.png" alt="Process owner approval after expert review" width="760"></p>
+<p align="center"><sub><b>Two-stage approval.</b> The process owner decides after the expert review.</sub></p>
+
+<p align="center"><img src="screenshots/v11_design/macbook_1512x982/15_knowledge_card.png" alt="Approved knowledge card with history and QR code" width="760"></p>
+<p align="center"><sub><b>Knowledge base.</b> Approved card with source, version history and QR code.</sub></p>
+
+<p align="center"><img src="screenshots/v11_design/macbook_1512x982/07_analytics_decision.png" alt="Economic evaluation and managerial decision" width="760">
+<img src="screenshots/v11_design/iphone_390x844/01_home_manager.png" alt="Manager home screen on a smartphone" width="200"></p>
+<p align="center"><sub><b>Decision and mobile view.</b> Ordered decision rules with unrounded inputs; the manager's start screen on a smartphone.</sub></p>
+
+**Launch (1.1.0).** After `./setup_env.sh`:
+
+```bash
+./run_demo.sh --defence                     # demonstration of enterprise B on a separate disposable database
+KG_LIVE_MODELS=0 ./run_demo.sh --defence    # without models: prepared recording uses labelled recorded model output
+./run_demo.sh --defence --reset             # reset only the disposable demonstration database
+```
+
+On macOS, `Knowledge_Guardian_Demo.command` starts the same demonstration by double-click (recorded mode,
+no reset) and opens the browser; `Knowledge_Guardian_Stop.command` stops it. The guided page
+"Демонстрація для захисту" walks through the three contributions in about three minutes; the script is in
+[DEMO_DEFENCE.md](DEMO_DEFENCE.md) (Ukrainian). The application listens on localhost only.
+
+**Verification of 1.1.0.** 226 unit and integration tests, including regression tests against the reference values
+of the dissertation, plus browser checks with Playwright: `tools/e2e_defence_demo.py` (the full workflow with
+negative access checks, live or recorded), `tools/e2e_analytics.py` and `tools/ui_smoke.py`.
+
+**Roles are simulated.** The role selector in the profile chooses a research identity; it is not authentication,
+and the prototype is not a production access-control system.
 
 ## Managerial directions
 
@@ -195,6 +275,7 @@ cd knowledge-guardian
 ./setup_env.sh                  # virtual environment, pinned packages, local models, Chromium
 ./run_demo.sh                   # demonstration at http://localhost:8501
 KG_LIVE_MODELS=0 ./run_demo.sh  # browse the demonstration without loading the models
+./run_demo.sh --defence         # version 1.1.0: defence demonstration on a disposable database
 ```
 
 `setup_env.sh` downloads about 6.5 GB of model files once and keeps the runtime outside the repository, by
@@ -242,6 +323,8 @@ REPOSITORY_MANIFEST/   files excluded from or edited for this public copy
   not that it is correct, and finding no prohibited statements does not prove that none exist.
 - Machine time is not working time. The results say nothing about productivity, time savings, decision
   quality or economic effects at any enterprise, and they are not pilot or implementation results.
+- Version 1.1.0 uses illustrative enterprise values; its management analytics show the method, not results of any
+  enterprise. Live model output varies between runs.
 - The prototype has no authentication, user administration or security hardening and runs only on macOS with
   Apple Silicon.
 
@@ -261,6 +344,9 @@ Please cite the software using [CITATION.cff](CITATION.cff) or the entry below.
   note    = {Research prototype, PhD research in Management, National Technical University "Kharkiv Polytechnic Institute"}
 }
 ```
+
+The entry above cites the research release used for the experiments A-F; cite it for the scientific results.
+Version 1.1.0 (prototype development) has its own metadata in [CITATION.cff](CITATION.cff), which also lists the research release.
 
 Author: Vasyl Ivchyk, ORCID [0009-0005-2997-8488](https://orcid.org/0009-0005-2997-8488), [Google Scholar profile](https://scholar.google.com/citations?user=eb42rKcAAAAJ).
 

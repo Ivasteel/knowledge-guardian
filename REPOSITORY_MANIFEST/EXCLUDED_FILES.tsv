@@ -1,8 +1,14 @@
 path	bytes	sha256_of_original	reason
-README.md	12369	1e21e65e89d51f274e893c03a836798dacf0d9af7f6b156e6c3af619d1698447	replaced by README.md and README.uk.md written for the repository
+.git	105	4569fe86ab6ee74ab1d6fd9ebef199d9bcd843b2c7c170d357d044248dc5325e	pointer to the local working-copy history kept outside the synced working folder (not part of the release)
+.pytest_cache/.gitignore	37	3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd	pytest cache
+.pytest_cache/CACHEDIR.TAG	191	37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4	pytest cache
+.pytest_cache/README.md	302	73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad	pytest cache
+.pytest_cache/v/cache/lastfailed	2	44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a	pytest cache
+.pytest_cache/v/cache/nodeids	15629	9f22bd3c37737ee64d14f5fbc35850a105018564a8c41764d8104b3f869103a4	pytest cache
+README.md	19592	4fe711e7267a93fb4b88abf546eb531c26fc7068a09e8a55f56104de17674776	replaced by README.md and README.uk.md written for the repository
 demo/state/README.md	320	4ec4b1cbf07747bc95459bf912d557fdeb3f64e1f8c8c8b8dd538b346fd119bc	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
 demo/state/app_llm_calls.jsonl	21032	e8716058c641ee33be4c18875c2be90ceb3ed274acb051089b7fa6a27ee5552d	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
-demo/state/kg_demo.sqlite	266240	28dc05362d4990f62c96ea0d5fd39c4c1a156d0f45e8b3c4c6ca52f742df1047	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state/kg_demo.sqlite	274432	45914986c0c85f38141c32f2c615740797213ce7062797bafcf3c2dc6bfb2868	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
 demo/state/media/DMV01/clean/checklist.md	1278	c475978e1fac5cb73ab673765462c3b1e6cf132c2e02d789fcb630fa91d6a1c9	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
 demo/state/media/DMV01/clean/clip_1.mp4	165597	a3e8077af494fc79a3b7f9b9113b25593c327dea3fbebc07b4625d9cc916dede	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
 demo/state/media/DMV01/clean/clip_2.mp4	105708	95c48249c869b9cce18e76b4ac632db145dff68db897d63771fedf91f90788d5	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
@@ -45,6 +51,9 @@ demo/state/qr/INS-DEMO-DMV01.png	522	498f6e9262a6c67bbbbbf130eb96e9072099076ddaa
 demo/state/streamlit_demo_continue.log	1375	721bbb9a7263a1d050776db4361b397bc4c0c099f72cd691cb17ddb48024faad	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
 demo/state/streamlit_demo_screenshots.log	1226	a41963130c0cdb46de701af079c340b9aa0fffd1062effe5d53d2e9c7a8df184	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
 demo/state/streamlit_m5.log	399	39a735203691880c5ceb2d3b11969c58046f4ce9a06ff1b9c083ac8d6826e197	generated demonstration state: database, uploads, local-model call log and Streamlit logs with local network addresses; rebuilt by demo/seed_demo.py
+demo/state_defence/.disposable	166	e2585e4cd14c4e2bae9ffa32e2faa33f48f15b079299e84d142ebd7a8e52dde9	disposable defence demonstration database (rebuilt by demo/seed_defence.py)
+demo/state_defence/kg_defence.sqlite	217088	0419dbe8f643e4c4d9d210658d97f8745377c1f52f9737dac2455e56bd9926a9	disposable defence demonstration database (rebuilt by demo/seed_defence.py)
+demo/state_defence/media/press_voice_synthetic.wav	2115068	284795206b477d6a2ececd152901520fd37ea0972f1506af877771dd3f294fbf	disposable defence demonstration database (rebuilt by demo/seed_defence.py)
 results/dev_runs/devtest_B/B_retrieval/B1_results.json	4579	812c44f0b4105b1d91e0155305f714e68a98a8146b5d2db3f481961f345309c6	intermediate development run (tuning), not reported
 results/dev_runs/devtest_B/B_retrieval/B1_scores.json	6722	5b2fd1b7240f85ffb0dbd949614a05a45efdb1b73656f8a00550606429f04d71	intermediate development run (tuning), not reported
 results/dev_runs/devtest_B/B_retrieval/B2_results.json	6173	161de810d4db29acd8f2347c30724dd6fdda3276d2ba32ffd35945f38640c76b	intermediate development run (tuning), not reported
